@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>5분 롱폼 공장 — 6칸 지도·화면 틀 58종·지시 파일 뼈대 · 113 자료실</title><meta name="description" content="5분 롱폼 한 편을 대본·목소리·재료·장면·검사·렌더 여섯 칸으로 나눠 그렸어요. 화면은 편집 프로그램 없이 코드(웹페이지)로 짜고, 브라우저가 1초에 서른 장씩 찍어요. 지난 편은 화면 종류가 22가지라 같은 화면이 자꾸 나왔어요. 이번 편에 쓴 58가지를 전부 적어"><meta name="theme-color" content="#F0F9FF">
+<link rel="canonical" href="https://113kong.github.io/longform"><meta property="og:type" content="website"><meta property="og:site_name" content="113 자료실">
+<meta property="og:locale" content="ko_KR"><meta property="og:title" content="5분 롱폼 공장 — 6칸 지도·화면 틀 58종·지시 파일 뼈대 · 113 자료실"><meta property="og:description" content="5분 롱폼 한 편을 대본·목소리·재료·장면·검사·렌더 여섯 칸으로 나눠 그렸어요. 화면은 편집 프로그램 없이 코드(웹페이지)로 짜고, 브라우저가 1초에 서른 장씩 찍어요. 지난 편은 화면 종류가 22가지라 같은 화면이 자꾸 나왔어요. 이번 편에 쓴 58가지를 전부 적어">
+<meta property="og:url" content="https://113kong.github.io/longform"><meta name="twitter:card" content="summary"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23082F49'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' fill='%23F0F9FF' text-anchor='middle'%3E113%3C/text%3E%3C/svg%3E"><style>
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Bold.woff2) format("woff2");font-weight:600 800;font-display:swap}
+:root{--canvas:#F0F9FF;--canvas-2:#F8FCFF;--tray:#DBE7EF;--tray-2:#E4EFF6;--card:#FFFFFF;--line:#C2D1DB;--line-soft:#DDE9F0;
+--ink:#082F49;--ink-2:#32536A;--mute:#557285;--faint:#98ACBA;--accent:#0369A1;--accent-strong:#035E90;--tint:#BAE6FD;--wash:#D8F0FE;
+--pos:#2A7A3B;--neg:#B0263F;--code:#0A1B27;
+--sh1:0 1px 3px rgba(8,47,73,.08);--sh2:0 15px 35px -12px rgba(8,47,73,.18),0 5px 15px -6px rgba(8,47,73,.08);
+--ease:cubic-bezier(.16,1,.3,1);--gut:16px}
+@media(min-width:720px){:root{--gut:32px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--canvas);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--gut)}
+.nav{position:sticky;top:0;z-index:10;background:rgba(240,249,255,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line-soft)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.logo i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--ink);color:var(--canvas);font-style:normal;font-size:12px;letter-spacing:0}
+.nav nav{display:flex;gap:6px;align-items:center}
+.nav nav a{font-size:14px;font-weight:600;color:var(--ink-2);text-decoration:none;padding:7px 12px;border-radius:999px}
+.nav nav a.on{background:var(--ink);color:var(--canvas)}
+.mesh{background:var(--canvas)}
+.hero{padding-top:56px;padding-bottom:36px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);background:var(--card);
+border:1px solid var(--line-soft);border-radius:999px;padding:5px 12px;box-shadow:var(--sh1)}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(30px,6.4vw,46px);font-weight:800;line-height:1.2;letter-spacing:-.035em;margin:16px 0 12px}
+.sub{font-size:17px;color:var(--ink-2);max-width:620px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.stat{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;padding:10px 14px;box-shadow:var(--sh1);font-size:13px;color:var(--mute)}
+.stat b{display:block;font-size:20px;color:var(--ink);letter-spacing:-.02em}
+.keys{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 22px;font-size:14px;color:var(--mute)}
+.chip{font-size:14px;font-weight:600;color:var(--ink-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;transition:color .25s var(--ease),border-color .25s var(--ease)}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+button.chip{font-family:inherit;cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--canvas)}
+.chip small{font-size:12px;font-weight:500;opacity:.7;margin-left:4px}
+.card[hidden]{display:none}
+.grid{display:grid;grid-template-columns:1fr;gap:18px;padding-bottom:56px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line-soft);border-radius:20px;overflow:hidden;
+box-shadow:var(--sh1);text-decoration:none;color:inherit;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.thumb{position:relative;aspect-ratio:16/10;background:var(--ink);color:var(--canvas);padding:18px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.thumb .kw{font-size:12px;font-weight:700;letter-spacing:.12em;color:#7DD3FC}
+.thumb .big{position:relative;z-index:1;font-size:24px;font-weight:800;line-height:1.2;letter-spacing:-.03em}
+.thumb .tools{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:5px}
+.thumb .tools span{font-size:11px;font-weight:600;background:rgba(240,249,255,.12);border:1px solid rgba(240,249,255,.18);border-radius:999px;padding:3px 8px}
+.cbody{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cmeta{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--mute)}
+.tag{font-size:12px;font-weight:700;color:var(--accent);background:var(--wash);border-radius:6px;padding:2px 8px}
+.ctitle{font-size:19px;font-weight:700;line-height:1.35;letter-spacing:-.02em}
+.cdesc{font-size:14px;color:var(--ink-2);flex:1}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:6px;margin-top:6px;font-size:15px;font-weight:700;color:#fff;
+background:var(--accent);border-radius:12px;padding:12px 16px;text-decoration:none}
+article{max-width:740px;margin:0 auto;padding:40px var(--gut) 24px}
+.meta{font-size:14px;color:var(--mute);margin-bottom:24px}
+.box{background:var(--card);border:1px solid var(--line-soft);border-radius:18px;padding:18px 20px;box-shadow:var(--sh1);margin:18px 0}
+.box h3{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-bottom:8px}
+.box ul{padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.kv{width:100%;border-collapse:collapse;font-size:15px}
+.kv th{text-align:left;font-weight:700;color:var(--ink-2);white-space:nowrap;padding:10px 14px 10px 0;vertical-align:top;width:1%}
+.kv td{padding:10px 0;color:var(--ink)}
+.kv tr+tr th,.kv tr+tr td{border-top:1px solid var(--line-soft)}
+@media(max-width:480px){.kv th,.kv td{display:block;width:auto;padding:0}.kv th{padding-top:10px;font-size:13px;color:var(--mute)}.kv td{padding-bottom:10px}.kv tr+tr td{border-top:0}}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px}
+.toc a{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--tray-2);border-radius:999px;padding:6px 12px;text-decoration:none}
+.toc a:hover{background:var(--wash);color:var(--accent)}
+h2{font-size:24px;font-weight:800;letter-spacing:-.025em;line-height:1.35;margin:52px 0 6px;scroll-margin-top:76px}
+h2 small{display:block;font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.02em;margin-bottom:4px}
+.lead{color:var(--ink-2);margin-bottom:14px}
+h4{font-size:15px;font-weight:700;margin:20px 0 8px}
+ol.steps{padding-left:22px;display:flex;flex-direction:column;gap:6px}
+ul.plain{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+figure{margin:18px 0}
+figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:var(--sh2);background:var(--card)}
+figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+figcaption b{color:var(--ink-2);font-weight:700}
+.cmd{position:relative;margin:8px 0}
+.cmd pre{font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#E0F2FE;background:var(--code);border-radius:12px;padding:14px 78px 14px 16px;white-space:pre-wrap;word-break:break-all}
+.cmd.say pre{font-family:Pretendard,-apple-system,sans-serif;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--line)}
+button.cp{position:absolute;top:9px;right:9px;font:600 12px Pretendard,-apple-system,sans-serif;color:var(--accent);background:var(--wash);border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
+.cmd:not(.say) button.cp{color:#E0F2FE;background:rgba(224,242,254,.12)}
+.warn{font-size:14px;color:var(--ink-2);background:var(--tray-2);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 14px;margin-top:14px}
+.rd{display:inline-block;font-weight:600;font-size:14px;margin:6px 0}
+table.rt{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;background:var(--card);border:1px solid var(--line-soft);border-radius:14px;overflow:hidden}
+table.rt td{padding:12px 14px;vertical-align:top}
+table.rt tr+tr td{border-top:1px solid var(--line-soft)}
+table.rt td:first-child{font-weight:700;color:var(--accent);width:34%}
+@media(max-width:480px){table.rt td{display:block;width:auto!important}table.rt td:first-child{padding-bottom:0}table.rt td:last-child{padding-top:4px}}
+details.faq{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;margin-bottom:8px}
+details.faq summary{cursor:pointer;list-style:none;padding:14px 44px 14px 16px;font-weight:700;position:relative}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";position:absolute;right:16px;top:12px;font-size:20px;color:var(--accent);transition:transform .3s var(--ease)}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{padding:0 16px 16px;color:var(--ink-2)}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line-soft);text-decoration:none;color:var(--ink)}
+.links a span{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cta{margin-top:56px;padding:26px 22px;border-radius:22px;background:var(--ink);color:var(--canvas)}
+.cta h2{margin:0 0 6px;color:var(--canvas)}
+.cta p{color:#B6CEDF;font-size:15px}
+.cgrid{display:grid;gap:10px;margin-top:18px}
+@media(min-width:640px){.cgrid{grid-template-columns:repeat(3,1fr)}}
+.cgrid a{display:block;background:rgba(240,249,255,.07);border:1px solid rgba(240,249,255,.14);border-radius:14px;padding:14px;color:var(--canvas);text-decoration:none;transition:background .3s var(--ease)}
+.cgrid a:hover{background:rgba(240,249,255,.13)}
+.cgrid b{display:block;font-size:15px;margin-bottom:2px}
+.cgrid span{font-size:13px;color:#B6CEDF}
+details.grp{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;margin-bottom:8px}
+details.grp summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:700;display:flex;justify-content:space-between}
+details.grp summary::-webkit-details-marker{display:none}
+details.grp summary span{color:var(--mute);font-weight:500;font-size:14px}
+.row{border-top:1px solid var(--line-soft);padding:14px 16px}
+.row a.nm{font-weight:700;text-decoration:none}
+.row .does{font-size:14px;color:var(--ink-2);margin:2px 0 6px}
+footer{border-top:1px solid var(--line-soft);margin-top:40px;padding:26px 0 40px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+code{font:13px ui-monospace,Menlo,monospace;background:var(--tray-2);border-radius:5px;padding:1px 5px}
+.yt-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#DC2626;background:#FEF2F2;border:1px solid #FECACA;border-radius:999px;padding:4px 12px;text-decoration:none;transition:color .2s var(--ease),background-color .2s var(--ease);vertical-align:middle;margin-left:8px}
+.yt-btn:hover{background:#FEE2E2;border-color:#F87171;color:#B91C1C}
+.yt-btn svg{width:14px;height:14px;fill:currentColor}
+.tag.yt{background:#FEF2F2;color:#DC2626;border:1px solid #FECACA}
+</style></head>
+<body><header class="nav"><div class="wrap"><a class="logo" href="./"><i>113</i>113 자료실</a>
+<nav><a class="" href="./">자료실</a><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타그램</a></nav></div></header>
+<div class="mesh"><article><span class="eyebrow">AI 자동화</span>
+<h1>5분 롱폼 공장 — 6칸 지도·화면 틀 58종·지시 파일 뼈대</h1>
+<p class="meta">공개 준비 중</p>
+<div class="box"><ul><li>5분 롱폼 한 편을 대본·목소리·재료·장면·검사·렌더 여섯 칸으로 나눠 그렸어요.</li><li>화면은 편집 프로그램 없이 코드(웹페이지)로 짜고, 브라우저가 1초에 서른 장씩 찍어요.</li><li>지난 편은 화면 종류가 22가지라 같은 화면이 자꾸 나왔어요. 이번 편에 쓴 58가지를 전부 적어 뒀어요.</li></ul></div></article></div>
+<article style="padding-top:0">
+<figure><img src="img/longform/01-longform-map.jpg" alt="Claude Code 공식 문서 공식 화면" loading="lazy" width="1920" height="928"></figure>
+<h2>지시 파일 뼈대</h2>
+<h4>AGENTS.md — 프로젝트 폴더 맨 위에 두고, 칸 이름과 기준은 내 것으로 바꾸세요</h4><div class="cmd"><pre># AGENTS.md — 롱폼 운영팀
+
+## 순서
+1. 대본: 쓰고 나면 검사를 돌린다
+2. 목소리: 문장마다 네 번 뽑아 고른다
+3. 재료: 실제 작업 기록만 긁어 온다
+4. 장면: 화면은 코드로 짠다
+5. 검사: 컷 길이·종류·멈춤을 잰다
+6. 렌더: 조각으로 나눠 빌린 컴퓨터에서
+
+## 기준
+- 화면은 3초 안팎마다 바뀐다
+- 한 종류가 열 중 하나를 넘지 않는다
+- 화면 숫자는 재료에 있는 것만
+
+## 고친 것은 규칙으로
+- 들어올 때 0.7초만 움직이고 멈춘다
+- 노란 바탕에 노란 글자를 올리지 않는다
+- 지도는 기울이지 않는다
+- 굽는 중엔 외장 디스크를 건드리지 않는다</pre><button class="cp" type="button">복사</button></div>
+<h2>체크리스트</h2>
+<ol class="steps"><li>롱폼은 긴 쇼츠가 아니에요. 쇼츠 만들던 대로 길이만 늘리면 발표 자료가 돼요.</li><li>화면은 3초 안팎마다 바꿔요. 5분이면 여든 개쯤 필요해요.</li><li>화면 종류부터 늘려요. 한 종류가 열 중 하나를 넘지 않게 검사에 넣어요.</li><li>화면에 나오는 숫자는 실제 작업 기록에서만 가져와요.</li><li>목소리는 문장마다 네 번 뽑아 고르고, 다시 받아써서 씹힌 문장을 찾아요.</li><li>음악은 분위기 따라 세 곡을 갈아 끼우고, 중요한 말 앞에서는 0.8초 꺼요.</li><li>움직임은 들어올 때 0.7초만. 아주 느리게 밀면 사진 한 장에 1픽셀을 못 가서 툭툭 튀어요.</li><li>영상 뽑기는 조각으로 잘라 빌린 컴퓨터에서 해요. 맥에서 하면 맥이 멈춰요.</li><li>자동으로 돌아도 마지막 판정은 틀어 보고 사람이 해요. 한 번 고친 건 규칙으로 남겨요.</li></ol>
+<h2>화면 틀 58종</h2>
+<ul style="padding-left:22px"><li><b>와플</b> — 칸이 격자로 차오르고 옆에서 큰 숫자가 같이 올라가요</li><li><b>도넛</b> — 고리가 값만큼 그려지고 가운데 큰 값이 떠요</li><li><b>가로막대</b> — 이름 옆 막대가 위에서부터 자라고 한 줄만 노랗게 튀어나와요</li><li><b>막대</b> — 세로 막대 두 개로 앞뒤를 견줘요</li><li><b>비교표</b> — 두 열을 나란히 놓고 줄이 뒤집히며 들어와요</li><li><b>스탯</b> — 큰 수치 타일 두세 개가 차례로 떠요</li><li><b>플립숫자</b> — 공항 전광판처럼 자리마다 넘어가다 값에 멈춰요</li><li><b>게이지</b> — 반원 계기 바늘이 값까지 가고 한계를 넘으면 빨강이에요</li><li><b>스톱워치</b> — 초침이 돌고 숫자가 올라가다 걸린 시간에 멈춰요</li><li><b>픽토그램</b> — 작은 그림 여러 개 가운데 몇 개만 빨갛게 바뀌어요</li><li><b>깔때기</b> — 큰 수가 깔때기를 지나 두 갈래로 나뉘어요</li><li><b>타임라인</b> — 가로 시간줄에 점이 찍히고 재생 머리가 훑어요</li><li><b>달력</b> — 한 주 칸에 도장이 떨어지고 긴 막대가 이틀을 덮어요</li><li><b>판쌓기</b> — 카드가 한 장씩 쌓이는 더미 두 개예요</li><li><b>두배</b> — 이름 칩 격자가 갈라지며 두 배로 늘어요</li><li><b>순위판</b> — 순위 줄이 차례로 뜨고 한 줄이 튀어나와요</li><li><b>플레이어</b> — 영상 플레이어 모양에 재생 막대가 끝까지 가요</li><li><b>브라우저</b> — 주소가 쳐지고 웹페이지가 열려요</li><li><b>코드편집기</b> — 왼쪽에 코드가 쳐지면 오른쪽 미리보기가 따라 바뀌어요</li><li><b>촬영</b> — 셔터가 터질 때마다 사진이 띠로 쌓여요</li><li><b>조각병렬</b> — 긴 막대가 여덟 조각으로 잘려 따로 채워진 뒤 합쳐져요</li><li><b>수집</b> — 창 셋에서 줄이 빨려 나와 파일 하나로 들어가요</li><li><b>출처선</b> — 화면 속 숫자에서 기록의 한 줄로 선이 그어져요</li><li><b>diff</b> — 빨간 줄이 빠지고 초록 줄이 들어가요</li><li><b>터미널</b> — 검은 창에 명령과 결과가 한 줄씩 찍혀요</li><li><b>알림</b> — 알림 카드가 오른쪽 위에 차례로 쌓여요</li><li><b>원격문</b> — 문 넷에 작업 꾸러미가 차례로 들르고 상태등이 켜져요</li><li><b>채팅피드백</b> — 내 말풍선이 뜨고 답 쪽에 고침 표시가 붙어요</li><li><b>판정</b> — 영상 한 장을 눈금 선이 훑고 버튼 하나가 눌려요</li><li><b>지시</b> — 지시 파일 한 장이 펼쳐지고 한 줄이 강조돼요</li><li><b>구조</b> — 시간줄에 컷 자리가 눈금으로 찍혀요</li><li><b>공장판</b> — 여섯 칸 지도예요. 지금 이야기하는 칸으로 화면이 들어가요</li><li><b>레이어분해</b> — 겹친 판 셋이 벌어지며 목소리·음악·효과음이 갈라져요</li><li><b>파형</b> — 목소리 물결이 문장 길이만큼 그려져요</li><li><b>받아쓰기</b> — 쓴 문장과 기계가 다시 받아쓴 글을 나란히 놓고 틀린 조각만 빨갛게 해요</li><li><b>무드띠</b> — 시간줄이 곡별 구간으로 나뉘고 음반이 갈아 끼워져요</li><li><b>덕킹</b> — 목소리 밑에서 음악 선이 내려갔다 빈틈에서 올라와요</li><li><b>무음</b> — 춤추던 막대가 뚝 꺼졌다가 큰 막대 하나가 서요</li><li><b>효과음핀</b> — 화면이 움직일 때마다 핀이 꽂히고 물결이 번져요</li><li><b>장머리</b> — 장 번호를 아주 크게, 그 옆에 물음 한 줄</li><li><b>큰글</b> — 한 문장을 화면 가득 크게</li><li><b>질문벽</b> — 질문 칩 벽에서 몇 개만 노랗게 튀어나와요</li><li><b>휴지통</b> — 영상 카드가 날아가 통에 들어가고 뚜껑이 닫혀요</li><li><b>늘리기</b> — 세로 쇼츠 카드가 옆으로 늘어나다 금이 가요</li><li><b>생각구름</b> — 캐릭터 머리 위 구름에 생각이 그려져요</li><li><b>헨리</b> — 캐릭터가 표정과 말풍선으로 받아 줘요</li><li><b>버튼</b> — 버튼 하나가 눌려요</li><li><b>멈춤</b> — 화면이 그대로 굳어요</li><li><b>반전</b> — 앞 숫자가 지워지고 새 숫자로 바뀌어요</li><li><b>카드</b> — 카드 석 장이 차례로 켜져요</li><li><b>스튜디오</b> — 작업실 화면에 수익 숫자가 떠요</li><li><b>댓글창</b> — 댓글 입력창에 글이 쳐지고 올라가요</li><li><b>슬라이드쇼</b> — 실제 옛 화면이 발표 자료처럼 한 장씩 넘어가요</li><li><b>삼분할</b> — 세로 판 셋에 실제 화면과 횟수 도장</li><li><b>그림</b> — 그림 한 장이 들어오며 살짝 줄고 멈춰요</li><li><b>픽셀확대</b> — 화면을 돋보기로 키워 픽셀 한 칸만 노랗게</li><li><b>키프레임곡선</b> — 아주 완만한 속도 곡선과 그 속도로 가는 상자</li><li><b>프레임띠</b> — 사진 띠에서 튀는 장만 빨갛게 흔들려요</li></ul>
+<p class="warn">지난 편 한 편에 이틀 걸렸고 사고가 세 번 났어요. 이 채널은 아직 수익 창출 전이에요.</p>
+<div class="links"><a href="https://code.claude.com/docs" target="_blank" rel="noopener">Claude Code 공식 문서 <span>code.claude.com/docs ↗</span></a></div>
+<section class="cta"><div class="cgrid"><a href="./"><b>다른 자료 보기</b><span>자료실 전체 목록</span></a></div></section></article>
+<footer><div class="wrap"><span>113일 수익화 일지 · AI 자동화를 싸게 하는 법</span><span>전부 무료예요</span></div></footer><script>document.addEventListener('click',ev=>{const b=ev.target.closest('button.cp');if(!b)return;
+const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard&&navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';
+setTimeout(()=>b.textContent='복사',1200)})})</script></body></html>
