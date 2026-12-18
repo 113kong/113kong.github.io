@@ -185,35 +185,41 @@ details.more summary{cursor:pointer;list-style:none;padding:14px 16px;font-weigh
 details.more summary::-webkit-details-marker{display:none}details.more summary::after{content:" +";color:var(--accent)}
 details.more[open] summary::after{content:" −"}details.more>div{padding:0 16px 14px}
 .cgrid a b{color:var(--canvas)}
-/* 부업놀이 디자인 시스템(Henry 12-18 "D05번 거기다가 하이라이트 2개 섞은 거, 그걸로 다 통일"): D05 무채 리퀴드 글래스
-   + 딥 블루 #1E4FA3(구조·강조) + 오렌지 #FF9500(돈·결재 순간에만 한 점). 부업놀이 페이지에만 들어간다(자료실 다른 페이지는 기존 판). */
+/* 부업놀이 디자인 시스템(정본 channels/113/브랜딩/부업놀이-디자인-시스템.md, Henry 12-18): D05 무채 리퀴드 글래스 + 딥 블루 #1E4FA3
+   (주 버튼·링크) + 오렌지 #FF9500("새로·지금 숫자" 배지 하나, 면만·글자 잉크). 팀은 뮤트 점. 굵기 700·300. 부업놀이 페이지에만 들어간다. */
+@font-face{font-family:Pretendard;src:url(fonts/Pretendard-Light.woff2) format("woff2");font-weight:300;font-display:swap}
 :root{--canvas:#F5F5F7;--canvas-2:#FFFFFF;--tray:#E8E8ED;--tray-2:rgba(255,255,255,.55);--card:rgba(255,255,255,.42);--line:#D2D2D7;--line-soft:rgba(255,255,255,.75);
---ink:#1D1D1F;--ink-2:#6E6E73;--mute:#6E6E73;--faint:#86868B;--accent:#1E4FA3;--accent-strong:#173F84;--tint:rgba(30,79,163,.14);--wash:rgba(30,79,163,.08);--code:#1D1D1F;
---money:#FF9500;--sh1:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 8px 22px rgba(20,20,30,.07);
---sh2:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 14px 34px rgba(20,20,30,.10);
---glass:blur(26px) saturate(190%)}
+--ink:#1D1D1F;--ink-2:#6E6E73;--mute:#6E6E73;--faint:#86868B;--accent:#1E4FA3;--accent-strong:#173F84;--tint:rgba(29,29,31,.06);--wash:rgba(29,29,31,.05);--code:#1D1D1F;
+--bn-orange:#FF9500;--sh1:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 8px 22px rgba(20,20,30,.07);
+--sh2:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 14px 34px rgba(20,20,30,.10);--glass:blur(26px) saturate(190%)}
 body{background:radial-gradient(46% 56% at 14% 22%,#FFFFFF 0%,transparent 70%),radial-gradient(50% 60% at 88% 18%,#D2D2D7 0%,transparent 72%),
-radial-gradient(44% 54% at 70% 96%,#BDBDC499 0%,transparent 70%),linear-gradient(160deg,#E8E8ED,#F5F5F7) fixed;
-font-family:-apple-system,"SF Pro Display","Apple SD Gothic Neo",Pretendard,sans-serif;letter-spacing:-.01em}
+radial-gradient(44% 54% at 70% 96%,#BDBDC499 0%,transparent 70%),linear-gradient(160deg,#E8E8ED,#F5F5F7) fixed;font-weight:300;letter-spacing:-.01em}
+h1,h2{letter-spacing:-.035em}
 .mesh{background:transparent}.nav{background:rgba(245,245,247,.62);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border-bottom:1px solid rgba(255,255,255,.75)}
-.logo i{background:#1D1D1F;color:#fff}.nav nav a.on{background:#1D1D1F;color:#fff}
-h1,h2,h4,b,strong,.logo,.nav nav a,.chip,.ctitle,.tag,.eyebrow,summary,th,.rd,.yh,.ysub,.org-c span,.big4 b,.steps5 b,.rules b,button.cp{font-weight:700}
-h2 small,.org-c b,.sum3 li span{font-weight:700;color:var(--accent)}
-.box,.org-c,.pcard,.ytb,.big4 div,table.score,table.rt,details.more,details.faq,.cmd.say pre,.vslot,.chip,.eyebrow,.toc a,.steps5 div,.rules div,.cta{
+.logo i{background:#1D1D1F;color:#fff}.nav nav a.on{background:#1D1D1F;color:#fff}.nav nav a{color:var(--ink-2)}
+h1,h2,h4,b,strong,.logo,.nav nav a,.chip,.ctitle,.tag,.eyebrow,summary,th,.rd,.yh,.ysub,.org-c span,.big4 b,.steps5 b,.rules b,button.cp,.yk,.org-c b,h2 small,.sum3 li span,.labkw{font-weight:700}
+h2 small,.org-c b,.sum3 li span,.ytb .yk{color:var(--ink-2)}
+.box,.org-c,.pcard,.ytb,.big4 div,table.score,table.rt,details.more,details.faq,.cmd.say pre,.chip,.eyebrow,.toc a,.steps5 div,.rules div,.cta,.teams span{
 background:rgba(255,255,255,.42);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid rgba(255,255,255,.75);box-shadow:var(--sh1)}
 .ytb,.box,.cta{border-radius:28px;box-shadow:var(--sh2)}.big4 div,.org-c,.pcard,details.more{border-radius:24px}
-.eyebrow{color:var(--ink)}.eyebrow::before{background:var(--accent)}
-table.score th{background:rgba(255,255,255,.35)}table.score td{border-top:1px solid rgba(29,29,31,.07)}
-.steps5 .done{background:rgba(30,79,163,.08)}.steps5 .now{background:#1D1D1F;border-color:#1D1D1F;color:#C7C7CC}.steps5 .now b{color:#fff}
-.vslot{border:1.5px dashed #C7C7CC;background:rgba(255,255,255,.28)}a.vslot.live{background:rgba(30,79,163,.08);border:1px solid rgba(30,79,163,.35);color:var(--accent)}a.vslot.live b{color:var(--accent)}
-.ytb .yk{color:var(--ink-2)}.ysub{background:var(--accent);border-radius:999px}.ysub:hover{background:var(--accent-strong)}
-.big4 div.money{background:var(--money);border-color:var(--money)}.big4 div.money,.big4 div.money b{color:#1D1D1F}
+.eyebrow{color:var(--ink)}.eyebrow::before{background:var(--ink)}
+table.score th{background:rgba(255,255,255,.35)}table.score td{border-top:1px solid rgba(29,29,31,.07)}table.score td:last-child b{color:var(--ink)}
+.steps5 .done{background:rgba(255,255,255,.6)}.steps5 .done b{color:var(--ink)}.steps5 .now{background:#1D1D1F;border-color:#1D1D1F;color:#C7C7CC}.steps5 .now b{color:#fff}
+.vslot{border:1.5px dashed #C7C7CC;background:rgba(255,255,255,.28)}a.vslot.live{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);color:var(--ink)}a.vslot.live b{color:var(--accent)}
+.ysub{background:var(--accent);border-radius:999px}.ysub:hover{background:var(--accent-strong)}
+.money{display:inline-block;background:var(--bn-orange);color:#1D1D1F;border-radius:999px;padding:0 .32em}
+.new{font-size:12px;font-weight:700;color:#1D1D1F;background:var(--bn-orange);border-radius:999px;padding:2px 9px}
 .big4 div:last-child b{color:var(--ink)}
 .cta{color:var(--ink)}.cta h2{color:var(--ink)}.cta p{color:var(--ink-2)}
 .cgrid a{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);color:var(--ink)}.cgrid a:hover{background:rgba(255,255,255,.8)}.cgrid a b{color:var(--ink)}.cgrid span{color:var(--ink-2)}
-.cmd.say pre{color:var(--ink);border-radius:18px}button.cp{background:rgba(30,79,163,.1);color:var(--accent)}
+.cmd.say pre{color:var(--ink);border-radius:18px}button.cp{background:rgba(29,29,31,.07);color:var(--ink)}
 .pcard.soon{background:rgba(255,255,255,.25);border:1.5px dashed #C7C7CC;box-shadow:none}
-.tag{background:rgba(30,79,163,.08)}figure img{border:1px solid rgba(255,255,255,.75);border-radius:24px}
+.tag{background:rgba(29,29,31,.06);color:var(--ink-2)}figure img{border:1px solid rgba(255,255,255,.75);border-radius:24px}
+.chip{color:var(--ink)}.rd{color:var(--ink)}.toc a{color:var(--ink)}
+.teams{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.teams span{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:7px 14px;font-size:14px}
+.teams i{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+.ta{background:#CEB187}.tb{background:#72A39F}.tc{background:#9082B4}.td{background:#B5947D}.te{background:#96B788}
 footer{border-top:1px solid rgba(255,255,255,.75)}
 </style><div class="mesh"><section class="wrap hero"><span class="eyebrow">부업놀이</span><h1>AI 회사가 0원으로<br>부업을 실측한다</h1></section></div><section class="wrap hz">
 <ul class="sum3">
@@ -221,11 +227,11 @@ footer{border-top:1px solid rgba(255,255,255,.75)}
 <li><span>지금까지</span>찾은 방법 70여 개 중 7일 안에 돈 되는 건 <b>0개</b>였어요.</li>
 <li><span>남은 것</span>후보 10개를 CEO가 결재하면 직접 해 보고, 12월 25일에 결산해요.</li>
 </ul>
-<div class="big4"><div><b>15</b>AI 직원</div><div><b>10</b>후보</div><div><b>8</b>결재</div><div class="money"><b>0원</b>번 돈</div></div>
+<div class="big4"><div><b>15</b>AI 직원</div><div><b>10</b>후보</div><div><b>8</b>결재</div><div><b>0원</b>번 돈</div></div>
 </section>
 <section class="wrap hz"><h2 class="hz-h"><small>진행</small>지금: 고르기</h2><div class="steps5"><div class="done"><b>찾기</b>돈 버는 방법 조사</div><div class="now"><b>고르기</b>후보 10개 · CEO 결재</div><div class="next"><b>해 보기</b>0원으로 직접</div><div class="next"><b>키우기</b>번 돈만 다시 쓰기</div><div class="next"><b>결산</b>12월 25일</div></div><p class="lead">한 걸음 넘어갈 때마다 글이 하나씩 붙어요.</p></section>
 <section class="wrap hz"><div class="ytb"><span class="yk">AI정리 유튜브</span><b class="yh">같은 기록을 영상으로 봐요</b><div class="vs"><div class="vslot"><b>1편 · 회사 설립</b>영상 공개 전이에요</div><div class="vslot"><b>2편 · 첫 결재판 8건</b>영상 공개 전이에요</div></div><a class="ysub" href="https://www.youtube.com/@113kongai?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>AI정리 채널 구독하고 다음 편 받기</a></div></section>
-<section class="wrap hz"><h2 class="hz-h"><small>글</small>단계별 기록</h2><a class="pcard" href="./side-hustle-1-research"><div class="cmeta"><span class="tag">1편 · 찾기·고르기</span>2026-12-18</div><div class="ctitle">AI 15명이 찾은 부업, 7일 안에 돈 되는 건 0개</div><div class="cdesc">돈 버는 방법 70여 개 → 후보 10개 → CEO 결재 8건. AI가 단 출처 9개는 틀렸어요.</div><span class="rd">글 읽기 →</span></a><div class="pcard soon"><div class="ctitle">다음 글 · 0원으로 직접 해 보기</div><div class="cdesc">결재한 것들이 어디서 막히는지, 번 돈과 든 시간으로 올려요.</div></div></section>
+<section class="wrap hz"><h2 class="hz-h"><small>글</small>단계별 기록</h2><a class="pcard" href="./side-hustle-1-research"><div class="cmeta"><span class="tag">1편 · 찾기·고르기</span><span class="new">새로</span>2026-12-18</div><div class="ctitle">AI 15명이 찾은 부업, 7일 안에 돈 되는 건 0개</div><div class="cdesc">돈 버는 방법 70여 개 → 후보 10개 → CEO 결재 8건. AI가 단 출처 9개는 틀렸어요.</div><span class="rd">글 읽기 →</span></a><div class="pcard soon"><div class="ctitle">다음 글 · 0원으로 직접 해 보기</div><div class="cdesc">결재한 것들이 어디서 막히는지, 번 돈과 든 시간으로 올려요.</div></div></section>
 <section class="wrap hz">
 <h2 class="hz-h"><small>회사</small>사람은 결재만 해요</h2>
 <div class="org">
