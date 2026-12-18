@@ -185,12 +185,42 @@ details.more summary{cursor:pointer;list-style:none;padding:14px 16px;font-weigh
 details.more summary::-webkit-details-marker{display:none}details.more summary::after{content:" +";color:var(--accent)}
 details.more[open] summary::after{content:" −"}details.more>div{padding:0 16px 14px}
 .cgrid a b{color:var(--canvas)}
+/* 부업놀이 디자인 시스템(Henry 12-18 "D05번 거기다가 하이라이트 2개 섞은 거, 그걸로 다 통일"): D05 무채 리퀴드 글래스
+   + 딥 블루 #1E4FA3(구조·강조) + 오렌지 #FF9500(돈·결재 순간에만 한 점). 부업놀이 페이지에만 들어간다(자료실 다른 페이지는 기존 판). */
+:root{--canvas:#F5F5F7;--canvas-2:#FFFFFF;--tray:#E8E8ED;--tray-2:rgba(255,255,255,.55);--card:rgba(255,255,255,.42);--line:#D2D2D7;--line-soft:rgba(255,255,255,.75);
+--ink:#1D1D1F;--ink-2:#6E6E73;--mute:#6E6E73;--faint:#86868B;--accent:#1E4FA3;--accent-strong:#173F84;--tint:rgba(30,79,163,.14);--wash:rgba(30,79,163,.08);--code:#1D1D1F;
+--money:#FF9500;--sh1:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 8px 22px rgba(20,20,30,.07);
+--sh2:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 14px 34px rgba(20,20,30,.10);
+--glass:blur(26px) saturate(190%)}
+body{background:radial-gradient(46% 56% at 14% 22%,#FFFFFF 0%,transparent 70%),radial-gradient(50% 60% at 88% 18%,#D2D2D7 0%,transparent 72%),
+radial-gradient(44% 54% at 70% 96%,#BDBDC499 0%,transparent 70%),linear-gradient(160deg,#E8E8ED,#F5F5F7) fixed;
+font-family:-apple-system,"SF Pro Display","Apple SD Gothic Neo",Pretendard,sans-serif;letter-spacing:-.01em}
+.mesh{background:transparent}.nav{background:rgba(245,245,247,.62);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border-bottom:1px solid rgba(255,255,255,.75)}
+.logo i{background:#1D1D1F;color:#fff}.nav nav a.on{background:#1D1D1F;color:#fff}
+h1,h2,h4,b,strong,.logo,.nav nav a,.chip,.ctitle,.tag,.eyebrow,summary,th,.rd,.yh,.ysub,.org-c span,.big4 b,.steps5 b,.rules b,button.cp{font-weight:700}
+h2 small,.org-c b,.sum3 li span{font-weight:700;color:var(--accent)}
+.box,.org-c,.pcard,.ytb,.big4 div,table.score,table.rt,details.more,details.faq,.cmd.say pre,.vslot,.chip,.eyebrow,.toc a,.steps5 div,.rules div,.cta{
+background:rgba(255,255,255,.42);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid rgba(255,255,255,.75);box-shadow:var(--sh1)}
+.ytb,.box,.cta{border-radius:28px;box-shadow:var(--sh2)}.big4 div,.org-c,.pcard,details.more{border-radius:24px}
+.eyebrow{color:var(--ink)}.eyebrow::before{background:var(--accent)}
+table.score th{background:rgba(255,255,255,.35)}table.score td{border-top:1px solid rgba(29,29,31,.07)}
+.steps5 .done{background:rgba(30,79,163,.08)}.steps5 .now{background:#1D1D1F;border-color:#1D1D1F;color:#C7C7CC}.steps5 .now b{color:#fff}
+.vslot{border:1.5px dashed #C7C7CC;background:rgba(255,255,255,.28)}a.vslot.live{background:rgba(30,79,163,.08);border:1px solid rgba(30,79,163,.35);color:var(--accent)}a.vslot.live b{color:var(--accent)}
+.ytb .yk{color:var(--ink-2)}.ysub{background:var(--accent);border-radius:999px}.ysub:hover{background:var(--accent-strong)}
+.big4 div.money{background:var(--money);border-color:var(--money)}.big4 div.money,.big4 div.money b{color:#1D1D1F}
+.big4 div:last-child b{color:var(--ink)}
+.cta{color:var(--ink)}.cta h2{color:var(--ink)}.cta p{color:var(--ink-2)}
+.cgrid a{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);color:var(--ink)}.cgrid a:hover{background:rgba(255,255,255,.8)}.cgrid a b{color:var(--ink)}.cgrid span{color:var(--ink-2)}
+.cmd.say pre{color:var(--ink);border-radius:18px}button.cp{background:rgba(30,79,163,.1);color:var(--accent)}
+.pcard.soon{background:rgba(255,255,255,.25);border:1.5px dashed #C7C7CC;box-shadow:none}
+.tag{background:rgba(30,79,163,.08)}figure img{border:1px solid rgba(255,255,255,.75);border-radius:24px}
+footer{border-top:1px solid rgba(255,255,255,.75)}
 </style><article><a class="chip" href="./side-hustle">← 부업놀이</a><h1>AI 15명이 찾은 부업, 7일 안에 돈 되는 건 0개</h1><p class="meta">1편 · 찾기·고르기 · 2026-12-18 · 숫자는 실험 기록 그대로예요</p><ul class="sum3">
 <li><span>한 일</span>AI 15명이 반나절 동안 돈 버는 방법 70여 개를 찾았어요.</li>
 <li><span>결과</span>7일 안에 1원이라도 버는 방법은 <b>0개</b>였어요.</li>
 <li><span>남은 것</span>후보 10개 모두 사람 본인 인증과 통장이 있어야 해요. 그래서 CEO 결재 8건이 남았어요.</li>
 </ul>
-<div class="big4"><div><b>15</b>AI 직원</div><div><b>10</b>후보</div><div><b>8</b>결재</div><div><b>0원</b>번 돈</div></div>
+<div class="big4"><div><b>15</b>AI 직원</div><div><b>10</b>후보</div><div><b>8</b>결재</div><div class="money"><b>0원</b>번 돈</div></div>
 <div class="ytb"><span class="yk">AI정리 유튜브</span><b class="yh">이 글은 2편 · 첫 결재판 8건 영상과 짝이에요</b><div class="vs"><div class="vslot"><b>1편 · 회사 설립</b>영상 공개 전이에요</div><div class="vslot"><b>2편 · 첫 결재판 8건</b>영상 공개 전이에요</div></div><a class="ysub" href="https://www.youtube.com/@113kongai?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>AI정리 채널 구독하고 다음 편 받기</a></div>
 
 <h2><small>찾은 방법</small>폰 5대, 팀 5개</h2>
