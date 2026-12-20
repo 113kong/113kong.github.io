@@ -1,0 +1,82 @@
+# 113 자료실 (AI정리 · 1인 1스튜디오)
+
+> 유튜브 「AI정리」 영상에서 고른 AI 도구의 설치 명령·바로 쓰는 요청문·공식 화면, 그리고 AI 회사 0원 부업 실측 기록을 모은 무료 한국어 실전 자료실.
+
+모든 페이지는 같은 주소에 `.md`를 붙이면 깨끗한 Markdown 사본이 나옵니다(예: index.md).
+기계가 읽는 목록·편마다 해야 할 일(_agent.task)·붙여 넣을 요청문(_agent.prompt): https://113kong.github.io/feed.json
+
+## 실전 가이드
+
+- [제미나이 에이전트 복붙 문장 20개 — 회사·살림·재미](https://113kong.github.io/gemini-agent.md): 날씨만 묻고 닫았다면, 내 처지에 맞는 문장 하나를 그대로 붙여 넣어 보세요. 회사 7개, 살림 7개, 재미 6개예요. 전화·결제 없이 지메일·캘린더·드라이브·웹 검색만 써요. 셋은 헨리 계정에서 직접 돌려 봤어요(아침 브리핑·구독료 시트·좋아하는 팀 소식). 오늘 딱 (HTML: https://113kong.github.io/gemini-agent)
+- [클로드 코드 한도가 빨리 닳을 때 — /context로 칸마다 지우기](https://113kong.github.io/claude-context.md): 클로드 코드는 말을 걸 때마다 앞 대화를 다시 읽어요. 대화가 길수록 한 번에 닳는 양이 커져요. /context를 치면 시스템 프롬프트·시스템 도구·MCP 도구·메모리 파일·메시지·빈칸이 칸별 토큰과 퍼센트로 나와요. 큰 칸부터 줄이세요. 일이 바뀌면 /clear, (HTML: https://113kong.github.io/claude-context)
+- [폰 AI 첫걸음 — 사기 문자 한 줄과 질문 세 칸](https://113kong.github.io/phone-ai-1.md): 가족 이름으로 돈·비밀번호를 달라는 문자가 오면 AI보다 먼저 원래 저장된 번호로 전화해요. AI는 「가능성이 높다」까지만 말해요. AI에게는 누구에게·무엇을·어떻게 세 칸을 채워 물어요. 칸이 비면 AI가 먼저 되물어요. 거기에 답만 하면 돼요. EBS AI이솦 챗G (HTML: https://113kong.github.io/phone-ai-1)
+- [공짜 AI 다섯, 나눠 맡기기 — EBS AI이솦 네 칸 카드](https://113kong.github.io/ebsai-five.md): EBS AI이솦에서 챗GPT·제미나이·클로드·엑사원·솔라를 무료로 써요. 다섯 개 가운데 제일 좋은 하나는 없어요. 쓰기는 챗GPT, 그리기는 제미나이, 검사는 클로드, 날짜 확인은 챗GPT에 「맞아?」로 따로 물어요. 이 네 칸이 카드예요. 날짜를 잘못 적어 넣었더니 (HTML: https://113kong.github.io/ebsai-five)
+- [모두의 AI — 12월 15일 공식 입구 셋과 가짜 문자 구별법](https://113kong.github.io/modu-ai.md): 정부의 전 국민 무료 AI '모두의 AI'가 12월 15일(화)에 SKT 에이닷올·카카오 톡톡박사·KT 이음큐브 세 곳으로 열려요. 일반인 사전신청은 없어요. 15일 전에 '사전신청'·'앱 설치'·'이용권 결제'를 하라는 문자나 링크는 누르지 마세요. 기본 대화는 무료 (HTML: https://113kong.github.io/modu-ai)
+- [사장님 전용 AI — 소상공인 AI 도우미 제대로 묻기](https://113kong.github.io/sbiz-ai-helper.md): 중소벤처기업부가 12월 2일 소상공인365에 '소상공인 AI 도우미'를 열었어요. 지원사업 공고와 동네 상권을 말로 물으면 정리해 줘요. 이용료는 없어요. 대충 물으면 다른 지역·자격 안 맞는 공고가 섞여요. 동네·업종·몇 년째인지와 '오늘 신청되는 것만, 신청 기간과 (HTML: https://113kong.github.io/sbiz-ai-helper)
+- [사장님 편 — 가게 영상 폴더 받기](https://113kong.github.io/shop-video-folder.md): 이 폴더를 받으면 가게 사진을 넣고 말로 부탁해서 30초 홍보 영상을 만들 수 있어요. 올린 날과 영상 주소, 사흘 뒤 조회수가 기록표에 쌓이고, 클로드가 다음 편에서 바꿀 것 하나를 골라 줘요. 첫 주 비용은 클로드 한 달 20달러예요. 글꼴과 영상 프로그램은 무료이 (HTML: https://113kong.github.io/shop-video-folder)
+- [쇼츠 공장 6일 차 — 유튜브 연결하고 세 편 비공개 예약](https://113kong.github.io/shorts-factory-day6.md): 오늘 끝나면 내 유튜브 채널에 쇼츠 세 편이 비공개 예약으로 줄을 서고, 완성본 폴더에 업로드 기록 표가 생겨요. 할 일은 복사해서 붙여 넣기, 구글 클라우드에서 몇 번 누르기, 시험 실행 표 한 번 보기예요. 바로 공개하지 않아요. 올려 두고 시각만 정해요. 공개 전 (HTML: https://113kong.github.io/shorts-factory-day6)
+- [쇼츠 공장 5일 차 — 화면 틀과 첫 쇼츠 한 편](https://113kong.github.io/shorts-factory-day5.md): 오늘 끝나면 화면 폴더에 화면 틀이 생기고, 완성본 폴더에 첫 쇼츠 영상 한 편이 생겨요. 할 일은 복사해서 붙여 넣기, 색과 글꼴 하나씩 고르기, 완성본 한 번 보기예요. 편집 프로그램은 켜지 않아요. 예쁘게 말고 매번 같게 만들어요. 고칠 곳이 보이면 영상이 아니라 (HTML: https://113kong.github.io/shorts-factory-day5)
+- [쇼츠 공장 4일 차 — 목소리 하나와 음성 5개](https://113kong.github.io/shorts-factory-day4.md): 오늘 끝나면 채널.md에 목소리 한 줄이 생기고, 음성 폴더에 대본 다섯 편의 음성 파일 다섯 개가 생겨요. 할 일은 복사해서 붙여 넣기, 견본 듣고 하나 고르기, 확인용 파일 한 번 듣기예요. 내 목소리는 녹음하지 않아요. 좋은 목소리보다 같은 목소리가 먼저예요. 한 (HTML: https://113kong.github.io/shorts-factory-day4)
+- [쇼츠 공장 3일 차 — 대본 틀과 대본 5편](https://113kong.github.io/shorts-factory-day3.md): 오늘 끝나면 대본 폴더에 틀 파일과 검사 파일, 쇼츠 대본 다섯 편이 생겨요. 할 일은 복사해서 붙여 넣기와 첫 줄 다섯 개 읽기예요. 대본은 클로드 코드가 틀에 맞춰 쓰고, 다른 AI가 시청자가 되어 검사해요. 대본은 직접 쓰지 않아요. 사람은 첫 줄만 봐요. (HTML: https://113kong.github.io/shorts-factory-day3)
+- [쇼츠 공장 2일 차 — 주제 한 줄과 소재 30개](https://113kong.github.io/shorts-factory-day2.md): 오늘 끝나면 채널.md에 주제 한 줄이, 소재 폴더에 소재 30개가 생겨요. 할 일은 복사해서 붙여 넣기와 질문 다섯 개에 한 줄씩 답하기예요. 30개는 클로드 코드가 채워요. 돈 되는 주제를 찾지 않아도 돼요. 내가 이미 아는 것에서 정해요. (HTML: https://113kong.github.io/shorts-factory-day2)
+- [쇼츠 공장 1일 차 — 작업 폴더와 채널 규칙 한 장](https://113kong.github.io/shorts-factory-day1.md): 오늘 끝나면 내 컴퓨터에 폴더 다섯 개로 나뉜 작업 폴더와 채널 규칙 한 장이 생겨요. 할 일은 복사해서 붙여 넣기뿐이에요. 파일은 클로드 코드가 만들어요. 코딩은 몰라도 돼요. 어느 폴더에 뭐가 있는지만 알면 돼요. (HTML: https://113kong.github.io/shorts-factory-day1)
+- [5분 롱폼 공장 — 6칸 지도·화면 틀 58종·지시 파일 뼈대](https://113kong.github.io/longform.md): 5분 롱폼 한 편을 대본·목소리·재료·장면·검사·렌더 여섯 칸으로 나눠 그렸어요. 화면은 편집 프로그램 없이 코드(웹페이지)로 짜고, 브라우저가 1초에 서른 장씩 찍어요. 지난 편은 화면 종류가 22가지라 같은 화면이 자꾸 나왔어요. 이번 편에 쓴 58가지를 전부 적어 (HTML: https://113kong.github.io/longform)
+- [얼굴 없는 쇼츠 공장 — 7칸 지도·지시 파일 뼈대·체크리스트](https://113kong.github.io/shorts-factory.md): 컴퓨터 한 대와 클로드 프로(월 20달러)로 쇼츠를 만드는 공장을 7칸으로 나눠 그렸어요. 클로드 코드는 일을 시작할 때마다 지시 파일 한 장(순서·기준·하면 안 되는 것)을 먼저 읽어요. 그 뼈대를 그대로 붙여 쓰세요. 이 공장으로 쇼츠 35편을 올렸지만 아직 수익은 (HTML: https://113kong.github.io/shorts-factory)
+- [매달 내던 구독, 무료 오픈소스 5개로 바꾸기](https://113kong.github.io/free-subscription-swap.md): 재피어·감마·팀뷰어·노션·편집 외주를 깃허브 무료 오픈소스로 바꾸는 5개예요. 다섯 저장소 별을 합치면 65만 개가 넘어요. 설치는 클로드 코드에 저장소 주소와 '깔아 줘' 한 줄을 붙여 넣으면 돼요. 내 컴퓨터에 직접 깔면 무료예요. 다만 AI 키 값·클라우드판·상업 (HTML: https://113kong.github.io/free-subscription-swap)
+- [ECC — 클로드 코드를 개발팀처럼 일하게 하는 무료 플러그인](https://113kong.github.io/ecc-ai-dev-team.md): ECC(Everything Claude Code)는 AI 에이전트 72명과 스킬 328개를 클로드 코드에 한 번에 넣는 무료(MIT) 플러그인이에요. 깃허브 별은 31만 개가 넘어요. 바로 코드를 짜지 않고 계획 → 테스트 → 검토 순서로 일하고, 다 만들면 앞 대화를 (HTML: https://113kong.github.io/ecc-ai-dev-team)
+- [클로드 코드 서브에이전트 — 일마다 AI 직원을 따로 두는 법](https://113kong.github.io/subagents-ai-staff.md): 서브에이전트는 클로드 코드에 원래 들어 있는 기능이에요. 일마다 AI 직원을 따로 두고, 클로드가 알아서 맞는 직원에게 일을 넘겨요. 직원마다 기억(대화 창)·쓸 도구·모델이 따로라서 본 대화가 길어져도 흐려지지 않고, 쉬운 일엔 싼 모델을 써요. 만드는 건 클로드한테 (HTML: https://113kong.github.io/subagents-ai-staff)
+- [EBS AI이솦 AI 역량 진단 — 아이 AI 실력을 무료로 재 보는 법](https://113kong.github.io/ebsai-diagnosis.md): EBS 무료 AI 학습 사이트 AI이솦에 약 20분짜리 AI 역량 진단이 있어요. 결과표에 다섯 가지 역량별 강한 부분과 보완할 부분이 나오고, 그에 맞는 강좌를 골라 들으면 돼요. 만 14세 미만은 부모님 휴대폰으로 본인 인증과 개인정보 동의를 먼저 해요. (HTML: https://113kong.github.io/ebsai-diagnosis)
+- [EBS AI이솦 — 챗GPT·제미나이·클로드·엑사원·솔라를 무료로 써 보는 법](https://113kong.github.io/ebsai-free-ai.md): EBS가 2026년 11월 26일 연 무료 AI 학습 사이트예요. 실습창에서 생성형 AI 다섯 가지를 돈 내지 않고 써요. 다섯 모델을 합쳐 1인 하루 4만 토큰까지 쓰고, 다 쓰면 다음 날 다시 돼요. 모델을 바꿔도 앞 대화가 이어져요. 처음 실습할 때 EBS 통합회 (HTML: https://113kong.github.io/ebsai-free-ai)
+- [CLI-Anything — 연동 기능 없는 앱도 클로드에 연결하는 플러그인](https://113kong.github.io/cli-anything.md): 클로드가 앱의 소스 코드를 읽고, 그 앱을 다루는 명령어 도구(CLI)를 직접 만들게 하는 클로드 코드 플러그인이에요. 홍콩대 데이터 지능 연구실(HKUDS)이 공개했고 깃허브 별 6.6만, Apache-2.0 라이선스로 무료예요. 김프·블렌더·리브레오피스·OBS처럼 (HTML: https://113kong.github.io/cli-anything)
+- [LLM 카운슬 스킬 — 큰 결정을 자문 다섯 명에게 돌리는 클로드 스킬](https://113kong.github.io/llm-council.md): 질문 하나를 생각 방식이 다른 자문 다섯 명에게 돌리고, 서로 채점하게 한 뒤 의장이 결론을 내는 클로드 스킬이에요. 오픈AI 창립 멤버 안드레이 카파시의 LLM Council(깃허브 별 2.7만) 방식을 올레 레만이 스킬로 옮겼어요. 클로드 코드와 클로드 코워크 둘 (HTML: https://113kong.github.io/llm-council)
+- [마크잇다운(MarkItDown) — PDF를 클로드가 읽기 쉬운 글자 파일로 바꾸는 무료 도구](https://113kong.github.io/markitdown.md): 마이크로소프트가 공개한 무료 도구예요(MIT). 깃허브 별 19.8만 개. PDF·워드·엑셀·파워포인트·HTML·CSV 같은 문서를 마크다운(.md) 글자 파일로 바꿔요. 제목·목록·표 모양은 살려요. 클로드는 PDF를 쪽마다 글자와 그림으로 함께 읽어서 사용량이 많이 (HTML: https://113kong.github.io/markitdown)
+- [맷 포콕 스킬(mattpocock/skills) — 만들기 전에 질문부터 하게 만드는 무료 클로드 스킬](https://113kong.github.io/mattpocock-skills.md): 개발 강사 맷 포콕이 매일 쓰는 스킬을 통째로 공개한 무료 모음이에요(MIT). 2026-02 공개, 깃허브 별 33만 개 넘음. 가장 인기 있는 /grill-me는 클로드가 바로 만들지 않고, 정해야 할 것을 번호 붙여 한 번에 묻게 해요. 질문마다 추천 답이 붙어서 (HTML: https://113kong.github.io/mattpocock-skills)
+- [언슬롭(unslop) — AI 티 나는 화면을 디자이너처럼 다듬는 무료 클로드 스킬](https://113kong.github.io/unslop.md): AI로 만든 화면에 흔한 AI 티(보라색 그라데이션·빛나는 효과·이모지 아이콘·느낌표 문구·고르지 않은 간격)를 찾아 고쳐 주는 무료 스킬이에요. 2026-10-29 공개, 깃허브 별 2만 개 넘음(CC BY 4.0). /unslop을 치면 먼저 AI 티를 어디 있는지 (HTML: https://113kong.github.io/unslop)
+- [앤트로픽 직무별 플러그인 — 클로드에게 내 일을 매번 설명하지 않게 해 주는 공식 무료 플러그인](https://113kong.github.io/knowledge-work-plugins.md): 앤트로픽이 직접 만들어 무료로 공개한 직무별 플러그인이에요(Apache-2.0, 깃허브 별 3만 6천 개 이상). 영업·마케팅·법무·재무·인사·고객지원·작은 가게까지 플러그인 17개에 일 기술이 181개 들어 있어요. 클로드 데스크톱 앱의 코워크(Cowork)용으로 만 (HTML: https://113kong.github.io/knowledge-work-plugins)
+- [포니테일(Ponytail) — 클로드 코드가 짧은 코드를 쓰게 하는 무료 스킬](https://113kong.github.io/ponytail.md): 포니테일은 클로드 코드가 새 코드를 짜기 전에 이미 있는 기능(저장소 코드·표준 라이브러리·브라우저 기본 기능)부터 찾게 하는 무료 스킬이에요. 깃허브 별 19만 개가 넘어요(MIT). 날짜 입력창 하나를 시키면 스킬 없이는 335줄, 포니테일은 10줄로 끝냈어요. 개 (HTML: https://113kong.github.io/ponytail)
+- [클로드 코드 패스트 모드(/fast) — 켜는 법과 요금](https://113kong.github.io/claude-code-fast-mode.md): 클로드 코드에서 /fast를 켜면 답을 쓰는 속도(토큰 생성)가 최대 2.5배 빨라져요. 2026년 11월 9일 Fable 5.2와 함께 나왔어요. 쓸 수 있는 최신 모델은 Fable 5.2와 Opus 5.5예요. Sonnet·Haiku는 안 돼요. 구독 한도에 들어가 (HTML: https://113kong.github.io/claude-code-fast-mode)
+- [클로드 시트(Claude Sheets) — 말 한 줄로 표 만들기](https://113kong.github.io/claude-sheets.md): 클로드가 탭·수식·서식·드롭다운이 들어간 표를 요청 한 줄로 만들어 주는 새 기능이에요. 2026년 11월 10일에 베타로 나왔어요. 클로드가 칸을 고치면 바뀐 칸마다 테두리를 쳐서 무엇이 달라졌는지 보여 줘요. 팀원과 공유해 같이 고칠 수도 있어요. 유료 요금제(Pr (HTML: https://113kong.github.io/claude-sheets)
+- [에이전트 리치(Agent Reach) — 클로드 코드로 유튜브 자막 조사하기](https://113kong.github.io/agent-reach.md): 클로드 코드 같은 AI 에이전트가 혼자 못 읽던 곳(유튜브 자막, 깃허브, 웹페이지 등)을 읽게 해 주는 무료 오픈소스 도구예요. 깃허브 별이 11만 개를 넘었어요. 유튜브·깃허브·웹페이지는 로그인도 API 키도 없이 바로 돼요. 긴 영상도 자막 전체를 가져와 요약할 (HTML: https://113kong.github.io/agent-reach)
+- [앤트로픽 공식 클로드 스킬 19개 — 한글 정리](https://113kong.github.io/anthropic-skills.md): 클로드를 만든 앤트로픽이 직접 공개한 스킬 저장소예요. 스킬 19개가 들어 있고, 깃허브 별이 19만 개를 넘었어요. 영상에서 고른 다섯 개는 스킬 크리에이터·프런트엔드 디자인·웹앱 테스팅·MCP 빌더·문서 공동 작성이에요. 클로드 코드에서 플러그인 명령 두 줄로 깔고 (HTML: https://113kong.github.io/anthropic-skills)
+- [클로드 멤(claude-mem) — 지난 작업을 기억하는 클로드 코드](https://113kong.github.io/claude-mem.md): 클로드 코드가 작업 중 읽은 파일·고친 내용을 자동으로 요약해 내 컴퓨터(~/.claude-mem)에 저장하고, 새 창에서 불러와 이어서 일하게 해 주는 오픈소스 플러그인이에요(Apache-2.0). "로그인 버그 어떻게 고쳤지?"처럼 물으면 지난 기록에서 찾아 줘요. (HTML: https://113kong.github.io/claude-mem)
+- [레아(raea) — 브라우저 없이 GPU로 영상 렌더](https://113kong.github.io/raea.md): React·TypeScript로 쓴 영상을 크롬 없이 내 컴퓨터 GPU에서 바로 그리는 무료 렌더 엔진이에요(계정 필요 없음). 공식 측정에서 36초 영상이 7.2초에 끝났어요(Remotion 25초, HyperFrames 34.5초, M5 Pro 기준). 설치 한 줄 (HTML: https://113kong.github.io/raea)
+- [옴니라우트 — 한도 끝나면 다른 모델로 자동 전환](https://113kong.github.io/omniroute.md): AI 제공자 380곳을 내 컴퓨터의 주소 하나(localhost:20128)로 묶는 무료 오픈소스 게이트웨이예요(MIT). 구독 → API 키 → 저가 → 무료 순서로 네 층을 두고, 앞 층 한도가 끝나면 다음 층으로 넘겨 작업을 이어 가요. 무료 제공자는 150곳이 (HTML: https://113kong.github.io/omniroute)
+- [클로드 코드 모드 4종 — 캐시·목표·충돌·녹화](https://113kong.github.io/claude-code-mods.md): 클로드 코드 안에서 도는 무료 플러그인(모드) 4개예요(MIT). 프롬프트 위에 정보를 띄우고 새 명령어를 더해 줘요. 캐시 키퍼는 큰 대화의 캐시 비용을, 골 미터는 /goal 진행률을, 콜리전 가드는 창 두 개의 같은 파일 수정을, 레코딩 모드는 녹화 중 개인정보를 (HTML: https://113kong.github.io/claude-code-mods)
+- [인스타그램 에이전트 스킬 13개 — 인스타 운영 반복 작업 맡기기](https://113kong.github.io/instagram-agent.md): 클로드 코드에 링크 하나만 붙여 넣으면 깔리는 무료 인스타 운영 스킬 묶음이에요(MIT). 가입·API 키·계정 연결이 없어요. 릴스 대본(후킹 공식 26개), 캡션, 댓글·답글, 프로필 100점 채점, 주간 계획, 바이럴 리서치까지 13가지를 나눠 맡아요. 스킬은 글 (HTML: https://113kong.github.io/instagram-agent)
+- [클로드 SEO 스킬 26개 — 블로그·쇼핑몰 검색 최적화](https://113kong.github.io/claude-seo.md): 클로드 코드에 깔고 /seo audit 뒤에 내 사이트 주소만 넣으면 되는 무료 SEO 플러그인이에요(MIT). 스킬 26개, 전문 에이전트가 최대 17명까지 동시에 검색 노출·속도·콘텐츠·AI 인용 가능성을 나눠 봐요. 결과는 무엇부터 고칠지 순서를 매긴 실행 계획이 (HTML: https://113kong.github.io/claude-seo)
+- [클로드 코드 영상 효과 51종 — /effects 한 줄로 릴스 편집](https://113kong.github.io/claude-video-effects.md): 클로드 코드에 영상을 넣고 /effects 뒤에 효과 이름만 적으면 되는 무료 스킬이에요(MIT). 효과는 51가지이고, 모두 얼굴을 따라가며 얼굴을 가릴 요소는 머리 뒤로 보내요. 원본은 그대로 두고 효과를 입힌 파일(이름_effects.mp4)을 따로 만들어요. (HTML: https://113kong.github.io/claude-video-effects)
+- [Google EGM — 코끼리와 금붕어로 설계 검토](https://113kong.github.io/google-egm.md): 구글이 무료로 공개한 클로드 코드 플러그인이에요(Apache-2.0). 코끼리는 대화를 기억하며 설계 문서를 쓰고, 금붕어는 문서만 읽고 빠진 곳을 찾아요. 리뷰 명령 하나로 실제 코드와 설계가 맞는지도 확인해요. (HTML: https://113kong.github.io/google-egm)
+- [Cloudflare 보안 감사 스킬 — 배포 전 보안 점검](https://113kong.github.io/cloudflare-security-audit.md): 클라우드플레어가 무료로 공개한 보안 감사 스킬이에요(MIT). 여러 에이전트가 나눠 찾고, 다른 에이전트가 진짜 위험인지 다시 따져요. 위치와 이유를 담은 보고서가 나와요. 여러 번 돌릴수록 더 찾아요. (HTML: https://113kong.github.io/cloudflare-security-audit)
+- [애니메이션 스킬 6종 — 촬영 없이 릴스 만들기](https://113kong.github.io/animation-skills.md): 클로드 코드에 명령 한 줄로 릴스 애니메이션을 만들어요. 그래프·3D 지도·폰 분해도·라인아트·막대 인간·3D 만화, 6종이에요. 인스타 안전 영역 미리보기 시트도 같이 나와요. (HTML: https://113kong.github.io/animation-skills)
+- [보이스 스튜디오 — 무료 AI 음성 앱](https://113kong.github.io/voicestudio.md): 목소리 복제·더빙·받아쓰기를 무료로 해요. 내 컴퓨터에서 돌아가서 계정이 필요 없어요. 남의 목소리는 허락받고만 복제하세요. (HTML: https://113kong.github.io/voicestudio)
+- [클로드 사용량 5배 줄이는 필수 도구 5선](https://113kong.github.io/claude-token-saving-5.md): 문서를 마크다운으로 바꿔 이미지 토큰 낭비를 막아요. 말투와 읽을거리를 줄이고 대화를 제때 정리해요. 사용량을 눈으로 확인하며 낭비되는 구멍을 막으세요. (HTML: https://113kong.github.io/claude-token-saving-5)
+- [자동화 밤새 깔았는데 결과가 없던 이유, 막힌 곳 다섯 군데](https://113kong.github.io/where-i-got-stuck.md): 밤새 깔고 돌려도 결과는 바로 안 나왔어요. 막힌 곳은 돈보다 약관·품질·토큰이었어요. 무료의 대가는 약관과 계정 정지였어요. 쓰기 전에 약관부터 봐요. 기계 검사가 통과라고 해도 마지막은 사람 눈이에요. (HTML: https://113kong.github.io/where-i-got-stuck)
+- [남들 다 추천하는 유튜브 자동화 스킬 3개, 단점까지](https://113kong.github.io/youtube-skills-3-cons.md): 깐다고 바로 되는 도구는 없어요. 설정과 판단은 결국 내 몫이에요. HyperFrames·youtube-agent-skill·OpenMontage는 자동화해 주는 범위가 서로 달라요. 한 번 공들여 셋팅해 두면 셋 다 혼자 하는 영상 제작을 크게 덜어 줘요. (HTML: https://113kong.github.io/youtube-skills-3-cons)
+- [네이버 블로그 글감부터 발행까지 맡기는 법](https://113kong.github.io/blog-auto-publish-5.md): 네이버 데이터랩으로 인기 검색어와 트렌드를 먼저 확인해요. 작성한 글은 humanizer로 다듬고 업리카로 자동 발행해요. 티스토리·워드프레스라면 서치어드바이저로 수집 상태를 점검해요. (HTML: https://113kong.github.io/blog-auto-publish-5)
+- [요즘 뜨는 자동화 도구 5](https://113kong.github.io/verify.md): 반복 작업과 코딩 에러를 줄여주는 도구예요. 설정 복사부터 데이터 수집까지 바로 도와줘요. 비용과 시간을 아끼며 업무 효율을 높여보세요. (HTML: https://113kong.github.io/verify)
+- [클로드 코드 규칙부터 비용까지, 내장 기능 5개](https://113kong.github.io/claude-code-settings-5.md): 프로젝트에 맞는 규칙 파일을 자동으로 만들어줘요. 작업 기억과 낡은 지침을 스스로 검사하고 정리해요. 화면에 비용을 띄우고 생각 깊이를 조절해 요금을 아껴요. (HTML: https://113kong.github.io/claude-code-settings-5)
+- [클로드 스킬 필수 추천 5](https://113kong.github.io/pick.md): 실무에 필요한 핵심 도구를 연결해 작업 효율을 높여요. 마케팅·영상·검색 최적화·디자인까지 혼자서 해결해요. 반복 작업과 세션 단절을 줄여 실행 속도를 끌어올려요. (HTML: https://113kong.github.io/pick)
+- [유튜브 대본부터 예약까지, 무료 도구 5개](https://113kong.github.io/youtube-automation-5.md): 유튜브 대본부터 예약까지 다섯 도구로 끝내요. 모든 도구는 무료나 오픈소스로 시작할 수 있어요. 도구마다 역할을 나누어 자동 파이프라인을 만들어요. (HTML: https://113kong.github.io/youtube-automation-5)
+- [숏폼 비용 줄이는 필수 꿀툴 5](https://113kong.github.io/video.md): 무료 AI 도구로 촬영 없이 숏폼 이미지와 영상을 바로 만들어요. 설치와 접속만 마치면 복잡한 기술 없이 콘텐츠를 완성해요. 고화질 비주얼과 광고 영상 제작 비용을 크게 아껴 보세요. (HTML: https://113kong.github.io/video)
+- [토큰 낭비 방지 무조건 쓸 툴 5](https://113kong.github.io/tip.md): 도구마다 원본을 압축하거나 지도로 만들어 다시 읽는 토큰을 줄여요. 세션 메모리와 외부 무료 모델을 연결해 불필요한 비용을 막아요. 결과를 한 장의 웹 문서로 받아 출력 토큰과 반복 질문을 줄여요. (HTML: https://113kong.github.io/tip)
+
+## 부업놀이 실측 기록
+
+- [AI 15명이 찾은 부업, 7일 안에 돈 되는 건 0개](https://113kong.github.io/side-hustle-1-research.md): 돈 버는 방법 70여 개 → 후보 10개 → CEO 결재 8건. AI가 단 출처 9개는 틀렸어요. (HTML: https://113kong.github.io/side-hustle-1-research)
+- [딸깍 돈벌이 511개 판정표, 매일 돈 되는 건 30개](https://113kong.github.io/side-hustle-3-511.md): 사이트 이름·판정·막힌 곳 전부. 한국 서비스 38곳은 AI 직원이 직접 들어갔어요. (HTML: https://113kong.github.io/side-hustle-3-511)
+- [딸깍 부업 130곳 판정표, 번 돈은 0원](https://113kong.github.io/side-hustle-4-season1.md): 곳 이름·상태·어디서 막혔는지. 문턱에서 멈춘 곳 40곳. (HTML: https://113kong.github.io/side-hustle-4-season1)
+
+## 피클 실전 수익화 연구실
+
+- [구독료 0원 AI 자동화 실전 세팅 — 무료 지원 4종과 상업용 무료 스택](https://113kong.github.io/pickle-lab-zero-cost-ai-stack.md): 심사를 통과하면 몇 달짜리 유료 플랜을 받는 무료 지원 4종과, 가입만 하면 오늘부터 쓰는 0원 스택을 2026-12-06 기준으로 정리했습니다. 카드 등록 없이 되는 것, 무료 산출물을 수익화 채널에 써도 되는 것과 안 되는 것을 표로 나눴습니다. (HTML: https://113kong.github.io/pickle-lab-zero-cost-ai-stack)
+
+## 목록 페이지
+
+- [113 자료실](https://113kong.github.io/index.md): 영상에서 고른 AI 도구의 설치 명령·바로 쓰는 요청문·공식 화면을 모은 무료 실전 가이드. (HTML: https://113kong.github.io/)
+- [피클 실전 수익화 연구실](https://113kong.github.io/pickle-lab.md): 강의팔이 없이, 실제로 굴려보며 수익 만드는 AI 비서 자동화 기록. 무료 AI·자동화 세팅, 블로그·콘텐츠 수익화, 쇼츠·릴스 영상 자동화, 실전 Q&A 4개 트랙을 검증한 사례부터 차례로 올립니다. (HTML: https://113kong.github.io/pickle-lab)
+- [부업놀이 · AI 회사가 0원으로 부업을 실측한다](https://113kong.github.io/side-hustle.md): AI 직원 15명이 7일 동안 0원으로 부업을 직접 해 보는 실험. 찾은 방법·후보·결재·결과를 단계마다 올려요. (HTML: https://113kong.github.io/side-hustle)
+
+## Optional
+
+- [JSON Feed](https://113kong.github.io/feed.json): 위 목록 전체 + 편마다 에이전트 작업
+- [유튜브 AI정리](https://www.youtube.com/@113kongai)
