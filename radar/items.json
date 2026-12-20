@@ -1062,6 +1062,41 @@
   }
  },
  {
+  "id": "0ec99c977d",
+  "title": "코리안메모리 이용 설문",
+  "host": "국립중앙도서관",
+  "form_type": "기관 페이지",
+  "url": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view",
+  "deadline": "2026-12-21T23:59+09:00",
+  "prize": "커피 상품권 100명",
+  "winners": 100,
+  "login_required": false,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "연락처 (weak)"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "누구나, 구글폼 설문, 중복 1건만",
+  "angle": "구글폼",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "status": "new",
+  "sources": [
+   "7538",
+   "seed-r6"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
   "id": "75a3e0d17f",
   "title": "보훈문화포털 12월 퀴즈 풀고 선물",
   "host": "국가보훈부",
@@ -3872,39 +3907,6 @@
   }
  },
  {
-  "id": "0ec99c977d",
-  "title": "코리안메모리 이용 설문",
-  "host": "국립중앙도서관",
-  "form_type": "기관 페이지",
-  "url": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view",
-  "deadline": "2026-12-21T23:59+09:00",
-  "prize": "커피 상품권 100명",
-  "winners": 100,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "미확인"
-  ],
-  "minutes": 5,
-  "quiz_answer": null,
-  "conditions": "마감 임박",
-  "angle": "구글폼",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "seed-r6"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
   "id": "829bc87bd0",
   "title": "조아용TV 용인FC 시즌 결산 댓글",
   "host": "용인시청",
@@ -5140,6 +5142,41 @@
    "minimal_data": false,
    "retention_stated": false,
    "one_per_person": false
+  }
+ },
+ {
+  "id": "0072528379",
+  "title": "국립민속박물관 세계민속관 토크쇼 시청",
+  "host": "국립민속박물관",
+  "form_type": "SNS 댓글",
+  "url": "https://www.youtube.com/watch?v=RJjeKIIDp7w",
+  "deadline": "2026-12-21T23:59+09:00",
+  "prize": "투썸플레이스 1만원 기프티콘 50명",
+  "winners": 50,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "전화번호",
+   "유튜브 닉네임"
+  ],
+  "minutes": 5,
+  "quiz_answer": null,
+  "conditions": "1인 1회",
+  "angle": "박물관·문화재단",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "status": "new",
+  "sources": [
+   "5864"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": true
   }
  },
  {
@@ -7092,6 +7129,39 @@
   "status": "new",
   "sources": [
    "seed-r5"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "cb02ac15fb",
+  "title": "국립부여박물관 상설전시실 부퀴즈 #3",
+  "host": "국립부여박물관",
+  "form_type": "기관 페이지",
+  "url": "https://buyeo.museum.go.kr/sabi/bbs/view.do?key=2302160021&pstSn=2612010001",
+  "deadline": "2026-12-31T23:59+09:00",
+  "prize": "박물관 굿즈 목도리·컵받침 5명",
+  "winners": 5,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "?"
+  ],
+  "minutes": 3,
+  "quiz_answer": null,
+  "conditions": "QR 퀴즈·인스타 팔로우·댓글 3단계",
+  "angle": "박물관·문화재단",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "status": "new",
+  "sources": [
+   "5864"
   ],
   "safety_grade": "B",
   "safety_checks": {
