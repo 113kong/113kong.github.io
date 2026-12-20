@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://113kong.github.io/invites/app.schema.json",
+ "title": "AI 에이전트 초대권·레퍼럴 레이더 app",
+ "description": "One AI agent app and its OFFICIAL invite / waitlist / referral program. Listing only. Apps whose terms ban public code posting are excluded. our_code appears only when code_sharing = 허용 and is labeled as ours. No user-submitted codes, no buying or selling invites.",
+ "type": "object",
+ "required": ["id", "app", "summary", "company", "site_url", "program_type", "referrer_gets", "invitee_gets", "korea", "status",
+              "program_url", "code_sharing", "category", "first_seen", "last_checked"],
+ "additionalProperties": false,
+ "properties": {
+  "id": {"type": "string", "pattern": "^[0-9a-f]{10}$", "description": "sha1(normalized app name)[:10]"},
+  "app": {"type": "string", "minLength": 1},
+  "summary": {"type": "string", "minLength": 2, "description": "One line in our own words (Korean)"},
+  "company": {"type": "string"},
+  "site_url": {"type": "string", "pattern": "^https?://"},
+  "program_type": {"enum": ["초대코드", "대기열", "레퍼럴", "공개가입", "불명"]},
+  "referrer_gets": {"type": "string", "description": "As stated officially; 불명 / 없음 allowed"},
+  "invitee_gets": {"type": "string"},
+  "korea": {"enum": ["예", "아니오", "불명"]},
+  "status": {"enum": ["오픈", "대기열", "초대제", "종료", "불명"]},
+  "program_url": {"type": "string", "pattern": "^https?://", "description": "Official invite / referral / waitlist page"},
+  "code_sharing": {"enum": ["허용", "불명"], "description": "Public code posting allowed by terms. 금지 apps are excluded at merge"},
+  "terms_url": {"type": ["string", "null"]},
+  "category": {"type": "string"},
+  "our_code": {"type": ["string", "null"], "description": "Our own code; shown only if code_sharing = 허용"},
+  "first_seen": {"type": "string", "format": "date"},
+  "last_checked": {"type": "string", "format": "date"},
+  "changed": {"type": ["string", "null"], "format": "date", "description": "Last date status or benefits changed"},
+  "sources": {"type": "array", "items": {"type": "string"}}
+ }
+}
