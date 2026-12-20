@@ -6,16 +6,29 @@
  "language": "ko",
  "description": "로그인·본인인증 없이 1분이면 끝나는 공식 무료 이벤트. 매일 갱신. 각 item._agent에 마감·받는 정보·안전 등급·정답.",
  "schemaVersion": "113kong-radar-feed/1",
- "generatedAt": "2026-12-20T20:28:52+09:00",
+ "generatedAt": "2026-12-20T20:58:27+09:00",
  "_agent": {
   "item_schema": "https://113kong.github.io/radar/item.schema.json",
   "items_json": "https://113kong.github.io/radar/items.json",
   "markdown_url": "https://113kong.github.io/radar.md",
   "task": "Filter items to the user's conditions (login, minutes, data asked, safety grade, deadline) and list them soonest-deadline first with the official url. Listing only: the user enters on the official page.",
+  "entry_mode": {
+   "opt_in": true,
+   "rules": [
+    "오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only)만 다룬다.",
+    "각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.",
+    "한 사람이 한 이벤트에 한 번만 응모한다. 이미 응모한 건 다시 하지 않는다.",
+    "퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).",
+    "개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.",
+    "끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유)."
+   ],
+   "prompt_template": "「AI정리 투데이스 레이더」 오늘 목록에서 내 정보로 응모까지 해 줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 목록)\n\n[내 정보] (내가 직접 적어요. 이 페이지는 저장하지 않아요)\n이름: ___\n전화번호: ___\n\n[시작 전에] 응모할 목록을 먼저 보여 주고, 내가 '진행'이라고 하면 시작해.\n\n[규칙]\n1. 오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only)만 다룬다.\n2. 각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.\n3. 한 사람이 한 이벤트에 한 번만 응모한다. 이미 응모한 건 다시 하지 않는다.\n4. 퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).\n5. 개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.\n6. 끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유).\n\n[오늘 '이름·전화번호만' 목록 · 2026-12-20 · 42건]\n- 방송통계 OX 1문제 퀴즈 | 정보통신정책연구원(방송통계포털) | D-1 | 퀴즈 답 O | https://mediastat.or.kr/kor/event/EventPage.html\n- 보훈문화포털 12월 퀴즈 풀고 선물 | 국가보훈부 | D-2 | 퀴즈 답 비밀결사·김정득 | https://culture.mpva.go.kr/actv/cult/198\n- 인천시 공공디자인 시민 설문 | 인천광역시 | D-3 | https://www.incheon.go.kr/IC010101/view?nttNo=2046398\n- 올해 정책 MVP 투표 | 기획예산처 | D-4 | https://www.instagram.com/p/Dg9XyNMBwJQ/\n- 청년정책 확인 캠페인 | 교육부 | D-7 | https://www.instagram.com/p/DgWaQnhKMXN/\n- 전력퀴즈 2차 | 한국전력공사 | D-11 | 퀴즈 답 평균 11년에 한 번, 연간 약 9분, CES 혁신상 5관왕 | https://kepcoquiz.kr/\n- 노년 자살예방 영상 시청 퀴즈 | 서울시자살예방센터 | D-8 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | SK브로드밴드 | D-11 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 경륜·경정 브랜드 공감도 설문 | 국민체육진흥공단 | D-4 | https://form.naver.com/response/JrXZLp8092S\n- 청년정책 확인하고 이디야 받기 | 교육부 | D-7 | https://campaign.daum-kg.net/shineyouth/\n- 국립현대미술관 나만의 전시 어워즈 | 국립현대미술관 | D-21 | https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503\n- ICT 통계포털 이용자 만족도 | 정보통신정책연구원 | D-2 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- 에어코리아 고객만족도 조사 | 한국환경공단 | D-11 | https://www.airkorea.or.kr/web/eventPopup\n- 지진 행동요령 OX 퀴즈 | 행정안전부 | D-2 | https://www.instagram.com/p/Dg61gwxgCXR/\n- 동학재단 12월 홈페이지 퀴즈 | 동학농민혁명기념재단 | D-5 | https://1894.or.kr/main/?menu=346\n- 소식지 12월 퀴즈 이벤트 | 동학농민혁명기념재단 | D-5 | 퀴즈 답 3번 | https://www.instagram.com/p/DgYpHTOIVTI/\n- 오늘밤 서울은? 온라인 캠페인 3종 | 서울특별시 | D-11 | https://campaign.daum-kg.net/seoul24open\n- 농어촌공사 웹진 독자 퀴즈 | 한국농어촌공사 | D-11 | 퀴즈 답 2번 옥구서부수리조합 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 건강가정진흥원 홍보채널 만족도 | 한국건강가정진흥원 | D-1 | https://forms.gle/pa4QU1EJc1RRc55D7\n- 금천하모니축제 구민 의견조사 | 금천문화재단(금천구) | D-8 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 국가정상화 프로젝트 영상 만족도 | 대한민국 정부 | D-11 | https://form.naver.com/response/ELzF1DEjgGU\n- 해양환경교육센터 이용 만족도 설문 | 해양환경공단 | D-9 | https://form.naver.com/response/AfJ4VwFUBhq\n- 내곁에 국민연금 웹진 초성퀴즈 | 국민연금공단 | D-5 | 퀴즈 답 치매안심재산관리서비스 | https://www.npswebzine.kr/html/vol206/event-02.php\n- 국민연금 웹진 OX 퀴즈 | 국민연금공단 | D-5 | 퀴즈 답 O·O·O | https://www.npswebzine.kr/html/vol206/event-03.php\n- 한박웃음 12월호 소식지 퀴즈 | 국립한글박물관 | D-11 | https://www.hangeul.go.kr/webzine/202612/sub3_1.html\n- 한박웃음 12월호 사진 짝맞추기 | 국립한글박물관 | D-11 | https://www.hangeul.go.kr/webzine/202612/sub3_2.html\n- 월간 통상 12월 퀴즈 | 월간통상·조선비즈위탁 | D-11 | https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform?usp=send_form\n- 소비자원 국정과제 체감도 설문 | 한국소비자원 | D-3 | https://form.naver.com/response/IT7o18tHJUg\n- 소비자원 혁신과제 체감도 설문 | 한국소비자원 | D-3 | https://form.naver.com/response/78Jo0sCkMwQ\n- 장애인과 일터 12월 초성퀴즈 | 한국장애인고용공단 | D-1 | https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html\n- 소식지 녹두꽃 만족도 조사 | 동학농민혁명기념재단 | D-5 | https://1894.or.kr/main/?menu=118&mode=view&no=1537\n- 제주 관광 데이터 5문항 퀴즈 | 제주관광공사 | D-7 | https://form.naver.com/response/6HNYBNx9kx1\n- SPC 가로세로 낱말퍼즐 | SPC그룹 상미당 뉴스룸 | D-11 | https://www.smdnewsroom.co.kr/spc-event-2026-1210/\n- 철길로 미래로 OX 퀴즈 | 국가철도공단 | D-11 | https://kr.enewsstory.com/131/sub3_7.html\n- 광진문화재단 운영 만족도 조사 | 광진문화재단 | D-1 | https://naruart.or.kr/community/notice_view.php?idx=13311\n- 방송통계포털 12월 OX 퀴즈 | 방송통계포털 | D-1 | https://www.mediastat.or.kr/kor/event/EventPrtResultDetail.html\n- 보육교직원 자격증 만족도 | 한국영유아보육·교육진흥원 | D-4 | https://chrd.childcare.go.kr/ctis/community/notice/NoticeSl.jsp?BBSGB=640&BID=220535&clsfccode=&flag=Sl&offset=\n- 군포시청소년재단 SNS 2차 만족도 조사 | 군포시청소년재단 | D-7 | https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n- 강남문화재단 홍보 만족도 조사 | 강남문화재단 | D-7 | https://form.naver.com/response/JWE3vkc5d1B\n- 연안상식 퀴즈 이벤트 | 해양수산부 해양공간정책과 | D-8 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- 행복한교육 겨울호 빈칸 퀴즈 | 교육부 | D-11 | 퀴즈 답 사회정서 | https://happyedu.moe.go.kr/happy/bbs/happyArticlList.do?bbsId=BBSMSTR_000000000191\n- 12월 재정 퀴즈 | 국회예산정책처 | D-11 | 퀴즈 답 3번 2030년 | https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n\n마지막 줄은 이렇게: 모두 응모 마쳤습니다: N건 (목록)\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+   "note": "Only when the user asks and supplies their own name/phone in the conversation. This site never stores or prefills personal data and never submits."
+  },
   "attribution": "출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
-  "new_today": 115,
+  "new_today": 116,
   "sort": "minutes per winner ascending",
-  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-20]\n- S-OIL 50주년 매일 낮12시 퀴즈 | D-11 | 받는 정보 없음 · 로그인 | https://www.s-oilbonus.com/event/mass2026\n- 교육시설 이용자 만족도 | D-6 | 연락처?(weak) | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 하나원큐 놀이터 12월 출석체크 | D-11 | 받는 정보 없음 · 로그인 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 교육시설 만족도 설문 기프티콘 1000명 | D-6 | 양식 미확인 | https://www.pknu.ac.kr/main/163?action=view&no=727323\n- 정책소통K 국민심사 투표 | D-3 | 양식 미확인 | https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n- 동래구 평생학습 수요조사 | D-4 | 연령대·성별·거주동·직업 | https://forms.gle/F9hLTra2UvXDC3FC9\n- 코레일 베스트 서비스 투표 | D-11 | 양식 미확인 · 로그인 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 방송통계 OX 1문제 퀴즈 | D-1 | 이름·전화번호 | https://mediastat.or.kr/kor/event/EventPage.html\n- 성평등가족부 누리집 만족도 조사 | 오늘 마감 | 이름·전화번호·성별 | https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do\n- 코리안메모리·온나루 만족도 조사 | D-1 | 휴대전화?(weak) | https://forms.gle/cV9t8FCJhVwjMgQj8\n- 군포 10대 뉴스 투표 | D-1 | 이름·전화번호 · 로그인 | https://www.ggc.go.kr/site/regional/board/gunpo/19668?sv=&sc=\n- 보훈문화포털 12월 퀴즈 풀고 선물 | D-2 | 이름·전화번호 | https://culture.mpva.go.kr/actv/cult/198\n- 올해 정책 MVP 투표 | D-4 | 이름·전화번호 | https://www.instagram.com/p/Dg9XyNMBwJQ/\n- 청년정책 확인 캠페인 | D-7 | 이름·전화번호 | https://www.instagram.com/p/DgWaQnhKMXN/\n- 원-윈도우 홈페이지 만족도 설문 | D-7 | ? | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- 전력퀴즈 2차 | D-11 | 이름·전화번호 | https://kepcoquiz.kr\n- 카톡채널 친구추가 응모 | D-11 | 이름·전화번호 · 로그인 | https://m.blog.naver.com/preedlife_official/224499442966\n- 나의 경기도 핫 뉴스레터 숨은글자 퀴즈 | D-1 | 양식 미확인 | https://www.gg.go.kr/myggd_hot/user/event26.do\n- 노년 자살예방 영상 시청 퀴즈 | D-8 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | D-11 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 군포시 올해 10대 뉴스 투표 | D-1 | 미확인(안내문: 휴대전화번호 입력 필요) · 로그인 | http://sso.gunpo.go.kr/gunpo1/selectBbsNttView.do?bbsNo=675&key=1442&nttNo=334054\n- 경륜·경정 브랜드 공감도 설문 | D-4 | 이름·전화번호 | https://form.naver.com/response/JrXZLp8092S\n- 기획예산처 정책 MVP 3개 투표 | D-4 | 성함·전화번호 | https://mpb.opentest.kr/\n- 청년정책 확인하고 이디야 받기 | D-7 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 외교부 공공데이터 수요조사 | D-11 | ? | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 후퍼옵틱 12월 초성 퀴즈 | D-11 | SNS 아이디 · 로그인 | https://www.instagram.com/p/Dgq3nDsvRMI/\n- 국립현대미술관 나만의 전시 어워즈 | D-21 | 이름·전화번호 | https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503\n- ICT 통계포털 이용자 만족도 | D-2 | 이름·전화번호 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- 복지 골든벨 퀴즈 댓글 | D-2 | 받는 정보 없음 · 로그인 | https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000\n- 에어코리아 고객만족도 조사 | D-11 | 이름·전화번호 | https://www.airkorea.or.kr/web/eventPopup\n- 인천항만공사 SNS 만족도 조사 | D-7 | 이름·전화번호·SNS 아이디 | https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform\n- 인천항만공사 SNS 만족도 | D-7 | 연령대·거주지 | https://forms.gle/LeHWi9DxRHRkDMss8\n- 국민추천제 첫 문장 공모 | D-11 | 양식 미확인 | https://www.mpm.go.kr/mpm/comm/newsInnoNotice/?cntId=1931&mode=view\n- 지진 행동요령 OX 퀴즈 | D-2 | 이름·전화번호 | https://www.instagram.com/p/Dg61gwxgCXR/\n- 지진안전 누리집 12월 퀴즈 | D-2 | 이름·전화번호 · 로그인 | https://www.facebook.com/withyou3542/posts/pfbid0QWcRnbKxH9jVqNBeR7TxWkZAHYaQkZUsSLUrsP82fu7SK2Rbap34yU9kErKPWn5wl\n- 동학재단 12월 홈페이지 퀴즈 | D-5 | 이름·전화번호 | https://1894.or.kr/main/?menu=346\n- 소식지 12월 퀴즈 이벤트 | D-5 | 이름·전화번호 | https://www.instagram.com/p/DgYpHTOIVTI/\n- 비짓전남광주 SNS 만족도 조사 | D-11 | 이름·전화번호·SNS 아이디 | https://form.naver.com/response/4IyIhfQp9cF\n- 다유 인스타 팔로우 응모 | D-7 | 인스타 아이디·팔로우 캡처 · 로그인 | https://dayu.kr/events/insta-follow\n- 오늘밤 서울은? 온라인 캠페인 3종 | D-11 | 이름·전화번호 | https://campaign.daum-kg.net/seoul24open\n- 용인문화재단 5대 사업 투표 | D-2 | 성함·전화번호 | https://forms.gle/dFvjs1QsS3U5oQm39\n- 안양 올해 잘한 일 댓글 | D-4 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/DhDBVbrBnDd/\n- 더술닷컴 채널 만족도 | D-1 | 이름·휴대전화번호(경품 응모 시 선택) | https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform\n- 농어촌공사 웹진 독자 퀴즈 | D-11 | 이름·전화번호 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 맑은공기 실천 인증 챌린지 | D-7 | 양식 미확인 | https://www.airkorea.or.kr/portal/web/board/10/7392/?pGubun=01&pMENU_NO=165\n- 진천군 SNS 친구맺는 날 | D-11 | 양식 미확인 · 로그인 | https://pf.kakao.com/_xoJCUG/115530671\n- 건강가정진흥원 홍보채널 만족도 | D-1 | 이름·전화번호 | https://forms.gle/pa4QU1EJc1RRc55D7\n- 코리안메모리 이용 설문 | D-1 | 양식 미확인 | https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view\n- 복지 골든벨 인스타 퀴즈 댓글 | D-2 | 양식 미확인 · 로그인 | https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000&tag=\n- 미추홀구에 바란다 댓글 | D-2 | ? · 로그인 | https://www.instagram.com/p/Dg_mm0UT2D4/\n- 인천 공공디자인 시민 설문 | D-3 | 이름·연락처(추첨 응모 시·안내문 기준·폼 미열람) | https://www.incheon.go.kr/build/BU070101/view?curPage=1&nttNo=2046398&srchKey=&srchWord=\n- 슬로건 퀴즈 이벤트 | D-4 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/Dg_6NeMN1i9/\n- 사학연금 홈페이지 설문 | D-6 | 이메일(필수)·이름·연락처(경품 응모 시 별도 동의) | https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform\n- 금천하모니축제 구민 의견조사 | D-8 | 이름·전화번호 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 국가정상화 프로젝트 영상 만족도 | D-11 | 이름·전화번호 | https://form.naver.com/response/ELzF1DEjgGU\n- 양극화 완화 정책 아이디어 공모 | D-11 | 양식 미확인 · 로그인 | https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000215&nttId=131890\n- 해외한류실태조사 보고서 만족도 | D-11 | 양식 미확인 | https://kofice.or.kr/www/bbs/view.do?bbsSn=55697&mnucd=102&scBbsMngSn=1\n- 부산항만공사 홈페이지 만족도 | D-11 | ?(weak) | https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform?usp=send_form\n- 비앤비 국민브랜드 대상 축하 댓글 | D-11 | SNS계정 · 로그인 | https://www.instagram.com/p/DhCNmFcTab_/\n- 해양환경교육센터 이용 만족도 설문 | D-9 | 이름·전화번호 | https://form.naver.com/response/AfJ4VwFUBhq\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-20]\n- S-OIL 50주년 매일 낮12시 퀴즈 | D-11 | 받는 정보 없음 · 로그인 | https://www.s-oilbonus.com/event/mass2026\n- 교육시설 이용자 만족도 | D-6 | 연락처?(weak) | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 하나원큐 놀이터 12월 출석체크 | D-11 | 받는 정보 없음 · 로그인 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 교육시설 만족도 설문 기프티콘 1000명 | D-6 | 양식 미확인 | https://www.pknu.ac.kr/main/163?action=view&no=727323\n- 정책소통K 국민심사 투표 | D-3 | 양식 미확인 | https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n- 동래구 평생학습 수요조사 | D-4 | 연령대·성별·거주동·직업 | https://forms.gle/F9hLTra2UvXDC3FC9\n- 코레일 베스트 서비스 투표 | D-11 | 양식 미확인 · 로그인 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 방송통계 OX 1문제 퀴즈 | D-1 | 이름·전화번호 | https://mediastat.or.kr/kor/event/EventPage.html\n- 성평등가족부 누리집 만족도 조사 | 오늘 마감 | 이름·전화번호·성별 | https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do\n- 코리안메모리·온나루 만족도 조사 | D-1 | 휴대전화?(weak) | https://forms.gle/cV9t8FCJhVwjMgQj8\n- 군포 10대 뉴스 투표 | D-1 | 이름·전화번호 · 로그인 | https://www.ggc.go.kr/site/regional/board/gunpo/19668?sv=&sc=\n- 보훈문화포털 12월 퀴즈 풀고 선물 | D-2 | 이름·전화번호 | https://culture.mpva.go.kr/actv/cult/198\n- 인천시 공공디자인 시민 설문 | D-3 | 이름·전화번호 | https://www.incheon.go.kr/IC010101/view?nttNo=2046398\n- 올해 정책 MVP 투표 | D-4 | 이름·전화번호 | https://www.instagram.com/p/Dg9XyNMBwJQ/\n- 청년정책 확인 캠페인 | D-7 | 이름·전화번호 | https://www.instagram.com/p/DgWaQnhKMXN/\n- 원-윈도우 홈페이지 만족도 설문 | D-7 | ? | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- 전력퀴즈 2차 | D-11 | 전화번호 | https://kepcoquiz.kr/\n- 카톡채널 친구추가 응모 | D-11 | 이름·전화번호 · 로그인 | https://m.blog.naver.com/preedlife_official/224499442966\n- 나의 경기도 핫 뉴스레터 숨은글자 퀴즈 | D-1 | 양식 미확인 | https://www.gg.go.kr/myggd_hot/user/event26.do\n- 노년 자살예방 영상 시청 퀴즈 | D-8 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | D-11 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 군포시 올해 10대 뉴스 투표 | D-1 | 미확인(안내문: 휴대전화번호 입력 필요) · 로그인 | http://sso.gunpo.go.kr/gunpo1/selectBbsNttView.do?bbsNo=675&key=1442&nttNo=334054\n- 경륜·경정 브랜드 공감도 설문 | D-4 | 이름·전화번호 | https://form.naver.com/response/JrXZLp8092S\n- 기획예산처 정책 MVP 3개 투표 | D-4 | 성함·전화번호 | https://mpb.opentest.kr/\n- 청년정책 확인하고 이디야 받기 | D-7 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 외교부 공공데이터 수요조사 | D-11 | ? | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 후퍼옵틱 12월 초성 퀴즈 | D-11 | SNS 아이디 · 로그인 | https://www.instagram.com/p/Dgq3nDsvRMI/\n- 국립현대미술관 나만의 전시 어워즈 | D-21 | 이름·전화번호 | https://www.mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503\n- ICT 통계포털 이용자 만족도 | D-2 | 이름·전화번호 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- 복지 골든벨 퀴즈 댓글 | D-2 | 받는 정보 없음 · 로그인 | https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000\n- 에어코리아 고객만족도 조사 | D-11 | 이름·전화번호 | https://www.airkorea.or.kr/web/eventPopup\n- 인천항만공사 SNS 만족도 조사 | D-7 | 이름·전화번호·SNS 아이디 | https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform\n- 인천항만공사 SNS 만족도 | D-7 | 연령대·거주지 | https://forms.gle/LeHWi9DxRHRkDMss8\n- 국민추천제 첫 문장 공모 | D-11 | 양식 미확인 | https://www.mpm.go.kr/mpm/comm/newsInnoNotice/?cntId=1931&mode=view\n- 지진 행동요령 OX 퀴즈 | D-2 | 이름·전화번호 | https://www.instagram.com/p/Dg61gwxgCXR/\n- 지진안전 누리집 12월 퀴즈 | D-2 | 참여자정보?(weak) | https://forms.gle/3VBYRpbVJTVwHKQz6\n- 동학재단 12월 홈페이지 퀴즈 | D-5 | 이름·전화번호 | https://1894.or.kr/main/?menu=346\n- 소식지 12월 퀴즈 이벤트 | D-5 | 이름·전화번호 | https://www.instagram.com/p/DgYpHTOIVTI/\n- 비짓전남광주 SNS 만족도 조사 | D-11 | 이름·전화번호·SNS 아이디 | https://form.naver.com/response/4IyIhfQp9cF\n- 다유 인스타 팔로우 응모 | D-7 | 인스타 아이디·팔로우 캡처 · 로그인 | https://dayu.kr/events/insta-follow\n- 오늘밤 서울은? 온라인 캠페인 3종 | D-11 | 이름·전화번호 | https://campaign.daum-kg.net/seoul24open\n- 용인문화재단 5대 사업 투표 | D-2 | 성함·전화번호 | https://forms.gle/dFvjs1QsS3U5oQm39\n- 안양 올해 잘한 일 댓글 | D-4 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/DhDBVbrBnDd/\n- 더술닷컴 채널 만족도 | D-1 | 이름·휴대전화번호(경품 응모 시 선택) | https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform\n- 농어촌공사 웹진 독자 퀴즈 | D-11 | 이름·전화번호 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 맑은공기 실천 인증 챌린지 | D-7 | 양식 미확인 | https://www.airkorea.or.kr/portal/web/board/10/7392/?pGubun=01&pMENU_NO=165\n- 진천군 SNS 친구맺는 날 | D-11 | 양식 미확인 · 로그인 | https://pf.kakao.com/_xoJCUG/115530671\n- 건강가정진흥원 홍보채널 만족도 | D-1 | 이름·전화번호 | https://forms.gle/pa4QU1EJc1RRc55D7\n- 코리안메모리 이용 설문 | D-1 | 양식 미확인 | https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view\n- 복지 골든벨 인스타 퀴즈 댓글 | D-2 | 양식 미확인 · 로그인 | https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000&tag=\n- 미추홀구에 바란다 댓글 | D-2 | ? · 로그인 | https://www.instagram.com/p/Dg_mm0UT2D4/\n- 인천 공공디자인 시민 설문 | D-3 | 이름·연락처(추첨 응모 시·안내문 기준·폼 미열람) | https://www.incheon.go.kr/build/BU070101/view?curPage=1&nttNo=2046398&srchKey=&srchWord=\n- 슬로건 퀴즈 이벤트 | D-4 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/Dg_6NeMN1i9/\n- 사학연금 홈페이지 설문 | D-6 | 이메일(필수)·이름·연락처(경품 응모 시 별도 동의) | https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform\n- 금천하모니축제 구민 의견조사 | D-8 | 이름·전화번호 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 국가정상화 프로젝트 영상 만족도 | D-11 | 이름·전화번호 | https://form.naver.com/response/ELzF1DEjgGU\n- 양극화 완화 정책 아이디어 공모 | D-11 | 양식 미확인 · 로그인 | https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000215&nttId=131890\n- 해외한류실태조사 보고서 만족도 | D-11 | 양식 미확인 | https://kofice.or.kr/www/bbs/view.do?bbsSn=55697&mnucd=102&scBbsMngSn=1\n- 부산항만공사 홈페이지 만족도 | D-11 | ?(weak) | https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform?usp=send_form\n- 비앤비 국민브랜드 대상 축하 댓글 | D-11 | SNS계정 · 로그인 | https://www.instagram.com/p/DhCNmFcTab_/\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
   "refresh": "daily, KST"
  },
  "items": [
@@ -331,7 +344,7 @@
    "url": "https://113kong.github.io/radar/#80fa19820f",
    "external_url": "https://mediastat.or.kr/kor/event/EventPage.html",
    "title": "방송통계 OX 1문제 퀴즈",
-   "summary": "정보통신정책연구원(방송통계포털) · 온라인 상품권 3만원 1명·치킨세트 3명·커피 200명 · 마감 12월 21일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "정보통신정책연구원(방송통계포털) · 상품권 3만원 1명·치킨 3명·커피 200명 · 마감 12월 21일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -344,7 +357,7 @@
    "_agent": {
     "host": "정보통신정책연구원(방송통계포털)",
     "deadline": "2026-12-21T23:59+09:00",
-    "prize": "온라인 상품권 3만원 1명·치킨세트 3명·커피 200명",
+    "prize": "상품권 3만원 1명·치킨 3명·커피 200명",
     "winners": 204,
     "login_required": false,
     "id_verify": false,
@@ -354,13 +367,13 @@
     ],
     "minutes": 1,
     "quiz_answer": "O",
-    "conditions": "보유 1년",
+    "conditions": "OX 1문항, 12-23 발표",
     "safety_grade": "A",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
      "minimal_data": true,
-     "retention_stated": true,
+     "retention_stated": false,
      "one_per_person": false
     },
     "form_type": "기관 페이지",
@@ -512,7 +525,7 @@
    "url": "https://113kong.github.io/radar/#75a3e0d17f",
    "external_url": "https://culture.mpva.go.kr/actv/cult/198",
    "title": "보훈문화포털 12월 퀴즈 풀고 선물",
-   "summary": "국가보훈부 · 선물 100명 · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "국가보훈부 · 선물 100명 (weak) · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -525,7 +538,7 @@
    "_agent": {
     "host": "국가보훈부",
     "deadline": "2026-12-22T23:59+09:00",
-    "prize": "선물 100명",
+    "prize": "선물 100명 (weak)",
     "winners": 100,
     "login_required": false,
     "id_verify": false,
@@ -551,6 +564,51 @@
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 보훈문화포털 12월 퀴즈 풀고 선물 (국가보훈부)\n원문: https://culture.mpva.go.kr/actv/cult/198\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#61ecfc513e",
+   "url": "https://113kong.github.io/radar/#61ecfc513e",
+   "external_url": "https://www.incheon.go.kr/IC010101/view?nttNo=2046398",
+   "title": "인천시 공공디자인 시민 설문",
+   "summary": "인천광역시 · 커피 쿠폰 5,000원 100명 · 마감 12월 23일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "date_published": "2026-12-20T00:00:00+09:00",
+   "date_modified": "2026-12-20T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "네이버폼",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "인천광역시",
+    "deadline": "2026-12-23T23:59+09:00",
+    "prize": "커피 쿠폰 5,000원 100명",
+    "winners": 100,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "인천시민·생활인구 대상, 네이버폼(naver.me/F3EywmRs), 12-28 발표",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "d_day": "D-3",
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": 0.01,
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천시 공공디자인 시민 설문 (인천광역시)\n원문: https://www.incheon.go.kr/IC010101/view?nttNo=2046398\n마감 12월 23일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -690,9 +748,9 @@
   {
    "id": "https://113kong.github.io/radar/#2a032fdc8e",
    "url": "https://113kong.github.io/radar/#2a032fdc8e",
-   "external_url": "https://kepcoquiz.kr",
+   "external_url": "https://kepcoquiz.kr/",
    "title": "전력퀴즈 2차",
-   "summary": "한국전력공사 · 투썸 아메리카노 100명 · 마감 12월 31일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "한국전력공사 · 아메리카노 100명 · 마감 12월 31일 · 1분 · 받는 정보 전화번호 · 안전 A",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -705,24 +763,23 @@
    "_agent": {
     "host": "한국전력공사",
     "deadline": "2026-12-31T23:59+09:00",
-    "prize": "투썸 아메리카노 100명",
+    "prize": "아메리카노 100명",
     "winners": 100,
     "login_required": false,
     "id_verify": false,
     "data_collected": [
-     "이름",
      "전화번호"
     ],
     "minutes": 1,
-    "quiz_answer": "11년·약 9분·혁신상 5관왕",
-    "conditions": "1인 1회",
+    "quiz_answer": "평균 11년에 한 번, 연간 약 9분, CES 혁신상 5관왕",
+    "conditions": "3문항, 번호당 1회",
     "safety_grade": "A",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
      "minimal_data": true,
      "retention_stated": false,
-     "one_per_person": true
+     "one_per_person": false
     },
     "form_type": "브랜드 페이지",
     "status": "new",
@@ -730,7 +787,7 @@
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 전력퀴즈 2차 (한국전력공사)\n원문: https://kepcoquiz.kr\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 전력퀴즈 2차 (한국전력공사)\n원문: https://kepcoquiz.kr/\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1539,13 +1596,13 @@
   {
    "id": "https://113kong.github.io/radar/#2bec975941",
    "url": "https://113kong.github.io/radar/#2bec975941",
-   "external_url": "https://www.facebook.com/withyou3542/posts/pfbid0QWcRnbKxH9jVqNBeR7TxWkZAHYaQkZUsSLUrsP82fu7SK2Rbap34yU9kErKPWn5wl",
+   "external_url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
    "title": "지진안전 누리집 12월 퀴즈",
-   "summary": "행정안전부 · 모바일 상품권 5천원 30명 · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 B",
+   "summary": "행정안전부 · 모바일상품권5천원30명 · 마감 12월 22일 · 1분 · 받는 정보 참여자정보?(weak) · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
-    "SNS 댓글",
+    "구글폼",
     "구글폼",
     "안전 B",
     "퀴즈"
@@ -1554,13 +1611,12 @@
    "_agent": {
     "host": "행정안전부",
     "deadline": "2026-12-22T23:59+09:00",
-    "prize": "모바일 상품권 5천원 30명",
+    "prize": "모바일상품권5천원30명",
     "winners": 30,
-    "login_required": true,
+    "login_required": false,
     "id_verify": false,
     "data_collected": [
-     "이름",
-     "전화번호"
+     "참여자정보?(weak)"
     ],
     "minutes": 1,
     "quiz_answer": "O·X·O",
@@ -1569,17 +1625,17 @@
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
-     "minimal_data": true,
+     "minimal_data": false,
      "retention_stated": false,
      "one_per_person": false
     },
-    "form_type": "SNS 댓글",
+    "form_type": "구글폼",
     "status": "new",
     "d_day": "D-2",
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 지진안전 누리집 12월 퀴즈 (행정안전부)\n원문: https://www.facebook.com/withyou3542/posts/pfbid0QWcRnbKxH9jVqNBeR7TxWkZAHYaQkZUsSLUrsP82fu7SK2Rbap34yU9kErKPWn5wl\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 지진안전 누리집 12월 퀴즈 (행정안전부)\n원문: https://forms.gle/3VBYRpbVJTVwHKQz6\n마감 12월 22일 · 받는 정보 참여자정보?(weak) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1946,7 +2002,7 @@
    "url": "https://113kong.github.io/radar/#350af1e2c4",
    "external_url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
    "title": "농어촌공사 웹진 독자 퀴즈",
-   "summary": "한국농어촌공사 · 배달의민족 5만원 2명·투썸 5천원 20명 · 마감 12월 31일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "한국농어촌공사 · 배달의민족 5만원 2명·커피 20명 · 마감 12월 31일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -1959,7 +2015,7 @@
    "_agent": {
     "host": "한국농어촌공사",
     "deadline": "2026-12-31T23:59+09:00",
-    "prize": "배달의민족 5만원 2명·투썸 5천원 20명",
+    "prize": "배달의민족 5만원 2명·커피 20명",
     "winners": 22,
     "login_required": false,
     "id_verify": false,
@@ -1969,13 +2025,13 @@
     ],
     "minutes": 1,
     "quiz_answer": "2번 옥구서부수리조합",
-    "conditions": "보유 1개월",
+    "conditions": "정답자 추첨",
     "safety_grade": "A",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
      "minimal_data": true,
-     "retention_stated": true,
+     "retention_stated": false,
      "one_per_person": false
     },
     "form_type": "기관 페이지",
@@ -2774,7 +2830,7 @@
     ],
     "minutes": 1,
     "quiz_answer": "치매안심재산관리서비스",
-    "conditions": "이벤트 4종 중복당첨 불가",
+    "conditions": "중복당첨 불가",
     "safety_grade": "A",
     "safety_checks": {
      "official_host": true,
@@ -2797,7 +2853,7 @@
    "url": "https://113kong.github.io/radar/#5b16397a21",
    "external_url": "https://www.npswebzine.kr/html/vol206/event-03.php",
    "title": "국민연금 웹진 OX 퀴즈",
-   "summary": "국민연금공단 · 편의점 기프티콘 15명 · 마감 12월 25일 23:30 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "국민연금공단 · 편의점 기프티콘 1만원 15명 · 마감 12월 25일 23:30 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -2810,7 +2866,7 @@
    "_agent": {
     "host": "국민연금공단",
     "deadline": "2026-12-25T23:30+09:00",
-    "prize": "편의점 기프티콘 15명",
+    "prize": "편의점 기프티콘 1만원 15명",
     "winners": 15,
     "login_required": false,
     "id_verify": false,
@@ -2820,7 +2876,7 @@
     ],
     "minutes": 1,
     "quiz_answer": "O·O·O",
-    "conditions": "이벤트 4종 중복당첨 불가",
+    "conditions": "중복당첨 불가, 12-31 발표",
     "safety_grade": "A",
     "safety_checks": {
      "official_host": true,

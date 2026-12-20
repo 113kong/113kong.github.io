@@ -19,6 +19,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -52,6 +53,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -83,6 +85,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -186,6 +189,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -237,7 +241,7 @@
   "form_type": "기관 페이지",
   "url": "https://mediastat.or.kr/kor/event/EventPage.html",
   "deadline": "2026-12-21T23:59+09:00",
-  "prize": "온라인 상품권 3만원 1명·치킨세트 3명·커피 200명",
+  "prize": "상품권 3만원 1명·치킨 3명·커피 200명",
   "winners": 204,
   "login_required": false,
   "id_verify": false,
@@ -247,13 +251,15 @@
   ],
   "minutes": 1,
   "quiz_answer": "O",
-  "conditions": "보유 1년",
+  "conditions": "OX 1문항, 12-23 발표",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse",
    "recheck-claude",
    "seed-claude"
@@ -263,7 +269,7 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": true,
+   "retention_stated": false,
    "one_per_person": false
   }
  },
@@ -291,6 +297,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-제미나이"
   ],
   "safety_grade": "B",
@@ -324,6 +331,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse",
    "seed-r3"
   ],
@@ -359,6 +367,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "B",
@@ -377,7 +386,7 @@
   "form_type": "기관 페이지",
   "url": "https://culture.mpva.go.kr/actv/cult/198",
   "deadline": "2026-12-22T23:59+09:00",
-  "prize": "선물 100명",
+  "prize": "선물 100명 (weak)",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
@@ -393,10 +402,46 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse",
    "recheck-claude",
    "seed-claude"
+  ],
+  "safety_grade": "A",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": true,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "61ecfc513e",
+  "title": "인천시 공공디자인 시민 설문",
+  "host": "인천광역시",
+  "form_type": "기관 페이지",
+  "url": "https://www.incheon.go.kr/IC010101/view?nttNo=2046398",
+  "deadline": "2026-12-23T23:59+09:00",
+  "prize": "커피 쿠폰 5,000원 100명",
+  "winners": 100,
+  "login_required": false,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "전화번호"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "인천시민·생활인구 대상, 네이버폼(naver.me/F3EywmRs), 12-28 발표",
+  "angle": "네이버폼",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "status": "new",
+  "sources": [
+   "4832"
   ],
   "safety_grade": "A",
   "safety_checks": {
@@ -430,6 +475,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "A",
@@ -464,6 +510,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "A",
@@ -497,6 +544,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-제미나이"
   ],
   "safety_grade": "B",
@@ -513,25 +561,26 @@
   "title": "전력퀴즈 2차",
   "host": "한국전력공사",
   "form_type": "브랜드 페이지",
-  "url": "https://kepcoquiz.kr",
+  "url": "https://kepcoquiz.kr/",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "투썸 아메리카노 100명",
+  "prize": "아메리카노 100명",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
   "data_collected": [
-   "이름",
    "전화번호"
   ],
   "minutes": 1,
-  "quiz_answer": "11년·약 9분·혁신상 5관왕",
-  "conditions": "1인 1회",
+  "quiz_answer": "평균 11년에 한 번, 연간 약 9분, CES 혁신상 5관왕",
+  "conditions": "3문항, 번호당 1회",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse",
    "seed-r3",
    "seed-r5",
@@ -543,7 +592,7 @@
    "no_id_verify": true,
    "minimal_data": true,
    "retention_stated": false,
-   "one_per_person": true
+   "one_per_person": false
   }
  },
  {
@@ -844,6 +893,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-제미나이",
    "recheck-claude",
    "seed-claude"
@@ -879,6 +929,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-제미나이"
   ],
   "safety_grade": "B",
@@ -980,6 +1031,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "B",
@@ -1084,6 +1136,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -1152,6 +1205,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "A",
@@ -1167,16 +1221,15 @@
   "id": "2bec975941",
   "title": "지진안전 누리집 12월 퀴즈",
   "host": "행정안전부",
-  "form_type": "SNS 댓글",
-  "url": "https://www.facebook.com/withyou3542/posts/pfbid0QWcRnbKxH9jVqNBeR7TxWkZAHYaQkZUsSLUrsP82fu7SK2Rbap34yU9kErKPWn5wl",
+  "form_type": "구글폼",
+  "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
   "deadline": "2026-12-22T23:59+09:00",
-  "prize": "모바일 상품권 5천원 30명",
+  "prize": "모바일상품권5천원30명",
   "winners": 30,
-  "login_required": true,
+  "login_required": false,
   "id_verify": false,
   "data_collected": [
-   "이름",
-   "전화번호"
+   "참여자정보?(weak)"
   ],
   "minutes": 1,
   "quiz_answer": "O·X·O",
@@ -1186,7 +1239,9 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "4832",
    "4832-Muse",
    "recheck-claude",
    "seed-claude"
@@ -1195,7 +1250,7 @@
   "safety_checks": {
    "official_host": true,
    "no_id_verify": true,
-   "minimal_data": true,
+   "minimal_data": false,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -1223,6 +1278,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "A",
@@ -1257,6 +1313,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse"
   ],
   "safety_grade": "A",
@@ -1427,6 +1484,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "B",
@@ -1480,7 +1538,7 @@
   "form_type": "기관 페이지",
   "url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "배달의민족 5만원 2명·투썸 5천원 20명",
+  "prize": "배달의민족 5만원 2명·커피 20명",
   "winners": 22,
   "login_required": false,
   "id_verify": false,
@@ -1490,13 +1548,15 @@
   ],
   "minutes": 1,
   "quiz_answer": "2번 옥구서부수리조합",
-  "conditions": "보유 1개월",
+  "conditions": "정답자 추첨",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "A",
@@ -1504,7 +1564,7 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": true,
+   "retention_stated": false,
    "one_per_person": false
   }
  },
@@ -1698,6 +1758,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "5864",
    "5864-Muse"
   ],
   "safety_grade": "B",
@@ -1766,6 +1827,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse"
   ],
   "safety_grade": "B",
@@ -1969,6 +2031,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -2002,6 +2065,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2101,13 +2165,15 @@
   ],
   "minutes": 1,
   "quiz_answer": "치매안심재산관리서비스",
-  "conditions": "이벤트 4종 중복당첨 불가",
+  "conditions": "중복당첨 불가",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse",
    "seed-r3",
    "seed-r5",
@@ -2129,7 +2195,7 @@
   "form_type": "브랜드 페이지",
   "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
   "deadline": "2026-12-25T23:30+09:00",
-  "prize": "편의점 기프티콘 15명",
+  "prize": "편의점 기프티콘 1만원 15명",
   "winners": 15,
   "login_required": false,
   "id_verify": false,
@@ -2139,13 +2205,15 @@
   ],
   "minutes": 1,
   "quiz_answer": "O·O·O",
-  "conditions": "이벤트 4종 중복당첨 불가",
+  "conditions": "중복당첨 불가, 12-31 발표",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
+   "5864",
    "5864-Muse",
    "recheck-claude",
    "seed-claude"
@@ -2248,6 +2316,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2281,6 +2350,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2314,6 +2384,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2347,6 +2418,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2380,6 +2452,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2413,6 +2486,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2481,6 +2555,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2619,6 +2694,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -2683,6 +2759,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2716,6 +2793,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2887,6 +2965,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -2954,6 +3033,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -3056,6 +3136,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -3227,6 +3308,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -3258,6 +3340,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -3430,6 +3513,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4832",
    "4832-제미나이"
   ],
   "safety_grade": "A",
@@ -3496,6 +3580,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -3730,6 +3815,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -3764,6 +3850,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse",
    "seed-r3",
    "seed-r6"
@@ -3800,6 +3887,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "4192",
    "4192-Muse"
   ],
   "safety_grade": "A",
@@ -3831,6 +3919,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -3862,6 +3951,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
@@ -3893,6 +3983,7 @@
   "last_seen": "2026-12-20",
   "status": "new",
   "sources": [
+   "2023",
    "2023-제미나이"
   ],
   "safety_grade": "B",
