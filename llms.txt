@@ -76,6 +76,10 @@
 - [피클 실전 수익화 연구실](https://113kong.github.io/pickle-lab.md): 강의팔이 없이, 실제로 굴려보며 수익 만드는 AI 비서 자동화 기록. 무료 AI·자동화 세팅, 블로그·콘텐츠 수익화, 쇼츠·릴스 영상 자동화, 실전 Q&A 4개 트랙을 검증한 사례부터 차례로 올립니다. (HTML: https://113kong.github.io/pickle-lab)
 - [부업놀이 · AI 회사가 0원으로 부업을 실측한다](https://113kong.github.io/side-hustle.md): AI 직원 15명이 7일 동안 0원으로 부업을 직접 해 보는 실험. 찾은 방법·후보·결재·결과를 단계마다 올려요. (HTML: https://113kong.github.io/side-hustle)
 
+## 동적 글 (매일 갱신)
+
+- [AI정리 투데이스 레이더](https://113kong.github.io/radar.md): 로그인·본인인증 없이 1분이면 끝나는 공식 무료 이벤트, 마감 D-day·안전 등급·퀴즈 정답. 기계용 https://113kong.github.io/radar/feed.json (HTML: https://113kong.github.io/radar/)
+
 ## Optional
 
 - [JSON Feed](https://113kong.github.io/feed.json): 위 목록 전체 + 편마다 에이전트 작업
