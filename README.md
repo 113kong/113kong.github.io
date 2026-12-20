@@ -9,6 +9,10 @@ Korean free resource site for the YouTube channel AI정리 (@113kongai). Built f
   - feed (primary): https://113kong.github.io/radar/feed.json
   - feed (raw repo): https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json
   - markdown: https://113kong.github.io/radar.md · item schema in the same folder
+- AI 에이전트 초대권·레퍼럴 레이더 — 새 AI 에이전트 앱의 공식 초대·대기열·레퍼럴 프로그램, 추천인·받는 사람 혜택, 한국 가능 여부
+  - feed (primary): https://113kong.github.io/invites/feed.json
+  - feed (raw repo): https://raw.githubusercontent.com/113kong/113kong.github.io/main/invites/feed.json
+  - markdown: https://113kong.github.io/invites.md · item schema in the same folder
 
 Listing only. Entries are made by the user (or the user's own agent, with the user's own info and consent) on each official page. We never submit, collect personal data, or trade invite codes.
 
