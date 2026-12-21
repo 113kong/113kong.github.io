@@ -2,7 +2,7 @@
 title: 청약, 혼자 찾으면 무순위 빼먹어
 url: https://113kong.github.io/cheongyak/
 tags: [동적 글, 청약, 무순위]
-date_modified: 2026-12-21T13:05:55+09:00
+date_modified: 2026-12-21T15:01:09+09:00
 ---
 
 # 청약, 혼자 찾으면 무순위 빼먹어. 같이 찾으면 다 나와.
