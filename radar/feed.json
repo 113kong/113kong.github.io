@@ -6,7 +6,7 @@
  "language": "ko",
  "description": "로그인·본인인증 없이 1분이면 끝나는 공식 무료 이벤트. 매일 갱신. 각 item._agent에 마감·받는 정보·안전 등급·정답.",
  "schemaVersion": "113kong-radar-feed/1",
- "generatedAt": "2026-12-21T13:06:13+09:00",
+ "generatedAt": "2026-12-21T15:00:59+09:00",
  "_agent": {
   "item_schema": "https://113kong.github.io/radar/item.schema.json",
   "items_json": "https://113kong.github.io/radar/items.json",
