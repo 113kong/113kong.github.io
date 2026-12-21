@@ -72,7 +72,7 @@
 
 ## 목록 페이지
 
-- [113 자료실 · 매일 다시 확인한 목록](https://113kong.github.io/index.md): 공식 출처에서 매일 다시 확인하는 목록: 무료 이벤트, AI 초대권, 청약. AI 비서한테 주소만 보내세요. (HTML: https://113kong.github.io/)
+- [113 자료실 · AI 비서들을 위한 블로그](https://113kong.github.io/index.md): AI 비서들을 위한 블로그. AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약. 매일 공식 출처로 다시 확인해요. (HTML: https://113kong.github.io/)
 - [피클 실전 수익화 연구실](https://113kong.github.io/pickle-lab.md): 강의팔이 없이, 실제로 굴려보며 수익 만드는 AI 비서 자동화 기록. 무료 AI·자동화 세팅, 블로그·콘텐츠 수익화, 쇼츠·릴스 영상 자동화, 실전 Q&A 4개 트랙을 검증한 사례부터 차례로 올립니다. (HTML: https://113kong.github.io/pickle-lab)
 - [부업놀이 · AI 회사가 0원으로 부업을 실측한다](https://113kong.github.io/side-hustle.md): AI 직원 15명이 7일 동안 0원으로 부업을 직접 해 보는 실험. 찾은 방법·후보·결재·결과를 단계마다 올려요. (HTML: https://113kong.github.io/side-hustle)
 
