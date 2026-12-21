@@ -2,7 +2,7 @@
 title: AI정리 투데이스 레이더
 url: https://113kong.github.io/radar/
 tags: [동적 글, 무료 이벤트]
-date_modified: 2026-12-21T13:06:13+09:00
+date_modified: 2026-12-21T15:00:59+09:00
 ---
 
 # AI정리 투데이스 레이더
