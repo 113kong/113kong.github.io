@@ -2,12 +2,12 @@
 title: AI 에이전트 초대권·레퍼럴 레이더
 url: https://113kong.github.io/invites/
 tags: [동적 글, AI 에이전트, 초대 코드]
-date_modified: 2026-12-20T20:39:45+09:00
+date_modified: 2026-12-21T15:01:04+09:00
 ---
 
 # AI 에이전트 초대권·레퍼럴 레이더
 
-새 AI 에이전트 앱의 공식 가입 경로. 2026-12-20 확인, 33개. 기계용: https://113kong.github.io/invites/feed.json
+새 AI 에이전트 앱의 공식 가입 경로. 2026-12-21 확인, 33개. 기계용: https://113kong.github.io/invites/feed.json
 
 ## Base44
 - 말로 설명하면 앱을 만들어 주는 AI 앱 빌더 에이전트
