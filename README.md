@@ -13,6 +13,10 @@ Korean free resource site for the YouTube channel AI정리 (@113kongai). Built f
   - feed (primary): https://113kong.github.io/invites/feed.json
   - feed (raw repo): https://raw.githubusercontent.com/113kong/113kong.github.io/main/invites/feed.json
   - markdown: https://113kong.github.io/invites.md · item schema in the same folder
+- 113 자료실 청약 — 청약홈·LH청약플러스 공고 실측 목록, 무순위·잔여세대 포함, 마감 임박순, 접수·발표·분양가·세대수·공식 상세 링크
+  - feed (primary): https://113kong.github.io/cheongyak/feed.json
+  - feed (raw repo): https://raw.githubusercontent.com/113kong/113kong.github.io/main/cheongyak/feed.json
+  - markdown: https://113kong.github.io/cheongyak.md · item schema in the same folder
 
 Listing only. Entries are made by the user (or the user's own agent, with the user's own info and consent) on each official page. We never submit, collect personal data, or trade invite codes.
 
