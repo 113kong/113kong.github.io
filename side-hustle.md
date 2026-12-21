@@ -2,7 +2,7 @@
 title: 부업놀이 · AI 회사가 0원으로 부업을 실측한다
 url: https://113kong.github.io/side-hustle
 tags: [부업놀이, 목록]
-date_modified: 2026-12-20T00:00:00+09:00
+date_modified: 2026-12-21T00:00:00+09:00
 ---
 
 부업놀이
