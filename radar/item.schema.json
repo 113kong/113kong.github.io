@@ -33,6 +33,26 @@
   "first_seen": {"type": "string", "format": "date"},
   "last_seen": {"type": "string", "format": "date"},
   "status": {"enum": ["new", "active", "revived", "expired"]},
-  "sources": {"type": "array", "items": {"type": "string"}, "description": "Picker ids that reported it"}
+  "sources": {"type": "array", "items": {"type": "string"}, "description": "Picker ids that reported it"},
+  "event_key": {"type": "string", "description": "Normalized final destination (gform:/nform:/msform:/moaform:/boda:/web:). Same key = same entry; one item per key is listed"},
+  "destination_url": {"type": "string", "description": "Final URL after redirects (max 5 hops)"},
+  "redirect_chain": {"type": "array", "items": {"type": "string"}},
+  "event_rep": {"type": "boolean", "description": "Representative of its event_key group (measured)"},
+  "duplicate_of": {"type": ["string", "null"], "description": "id of the representative item with the same event_key"},
+  "login_provider": {"type": ["string", "null"], "description": "naver | kakao | instagram | google when a login wall sits in front of the form"},
+  "sns_action_required": {"type": "boolean", "description": "Entry needs an SNS follow/comment/account"},
+  "automation_forbidden": {"type": "boolean", "description": "Survey forbids AI / automated / proxy answers. Never enter with an agent"},
+  "automation_forbidden_text": {"type": "string"},
+  "address_required": {"type": "boolean", "description": "Form blocks submit without a postal address"},
+  "address_in_consent_only": {"type": "boolean", "description": "'주소' only in the consent text, no address field"},
+  "eligibility_restricted": {"type": "boolean", "description": "A required answer is closed to a region/group"},
+  "eligibility": {"type": "array", "items": {"type": "string"}},
+  "offline_only": {"type": "boolean", "description": "On-site only (visit, venue QR, paper box)"},
+  "captcha": {"type": ["string", "null"], "description": "none | recaptcha_v2 | image | image_numeric. Not none = no agent entry"},
+  "google_one_per_account": {"type": "boolean", "description": "Google Form, one response per Google account"},
+  "video_quiz": {"type": "boolean", "description": "Answer is a moment in a video, no text answer"},
+  "closed": {"type": "boolean", "description": "Closed before the stated deadline"},
+  "deadline_source": {"enum": ["form", "notice", "estimated"], "description": "Form-stated deadline wins"},
+  "note": {"type": "string"}
  }
 }

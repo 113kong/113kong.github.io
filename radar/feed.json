@@ -6,29 +6,31 @@
  "language": "ko",
  "description": "로그인·본인인증 없이 1분이면 끝나는 공식 무료 이벤트. 매일 갱신. 각 item._agent에 마감·받는 정보·안전 등급·정답.",
  "schemaVersion": "113kong-radar-feed/1",
- "generatedAt": "2026-12-21T10:31:27+09:00",
+ "generatedAt": "2026-12-21T13:06:13+09:00",
  "_agent": {
   "item_schema": "https://113kong.github.io/radar/item.schema.json",
   "items_json": "https://113kong.github.io/radar/items.json",
   "markdown_url": "https://113kong.github.io/radar.md",
+  "d_day": "not stored: compute from _agent.deadline (KST) at read time; deadline passed = expired, skip",
   "task": "Filter items to the user's conditions (login, minutes, data asked, safety grade, deadline) and list them soonest-deadline first with the official url. Listing only: the user enters on the official page.",
   "entry_mode": {
    "opt_in": true,
    "rules": [
-    "오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only)만 다룬다.",
+    "오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only, _agent.entry_ok = true)만 다룬다. 마감(_agent.deadline)이 지났으면 건너뛴다.",
     "각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.",
-    "한 사람이 한 이벤트에 한 번만 응모한다. 이미 응모한 건 다시 하지 않는다.",
+    "한 사람이 한 이벤트에 한 번만 응모한다. 같은 _agent.event_key는 같은 응모다: 한 번만 한다. 이미 응모한 건 다시 하지 않는다.",
+    "캡차·로그인 화면이 나오면 풀거나 로그인하지 말고 건너뛴다.",
     "퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).",
     "개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.",
     "끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유)."
    ],
-   "prompt_template": "「AI정리 투데이스 레이더」 오늘 목록에서 내 정보로 응모까지 해 줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 목록)\n\n[내 정보] (내가 직접 적어요. 이 페이지는 저장하지 않아요)\n이름: ___\n전화번호: ___\n\n[시작 전에] 응모할 목록을 먼저 보여 주고, 내가 '진행'이라고 하면 시작해.\n\n[규칙]\n1. 오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only)만 다룬다.\n2. 각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.\n3. 한 사람이 한 이벤트에 한 번만 응모한다. 이미 응모한 건 다시 하지 않는다.\n4. 퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).\n5. 개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.\n6. 끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유).\n\n[오늘 '이름·전화번호만' 목록 · 2026-12-21 · 42건]\n- 보훈문화포털 12월 퀴즈 풀고 선물 | 국가보훈부 | D-1 | 퀴즈 답 비밀결사·김정득 | https://culture.mpva.go.kr/actv/cult/198\n- 올해 정책 MVP 투표 | 기획예산처 | D-3 | https://www.instagram.com/p/Dg9XyNMBwJQ/\n- 기획예산처 정책 MVP 3개 투표 | 기획예산처 | D-3 | https://mpb.opentest.kr/\n- 청년정책 확인 캠페인 | 교육부 | D-6 | https://www.instagram.com/p/DgWaQnhKMXN/\n- 청년정책 확인하고 이디야 받기 | 교육부 | D-6 | https://campaign.daum-kg.net/shineyouth/\n- 전력퀴즈 2차 | 한국전력공사 | D-10 | 퀴즈 답 11년·약 9분·혁신상 5관왕 | https://kepcoquiz.kr\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 한국투자신탁운용(ACE ETF) | D-10 | 퀴즈 답 앤트로픽 | https://www.aceetf.co.kr/cs/notice/7544\n- 남원 IC 명칭 변경 의견수렴 | ?(weak) | 오늘 마감 | https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n- 특별한 순간 댓글 추첨 | 국립전주박물관 | D-2 | https://www.instagram.com/p/Dg6HayVtCM_\n- 노년 자살예방 영상 시청 퀴즈 | 서울시자살예방센터 | D-7 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | SK브로드밴드 | D-10 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 프로미 119 안전퀴즈 | DB손해보험 | D-10 | https://blog.idbins.com/m/2814\n- 강남문화재단 12월 홍보 만족도 조사 | 강남문화재단 | D-6 | https://pf.kakao.com/_exiDcxd/contents/posts/115213122\n- ICT 통계포털 이용자 만족도 | 정보통신정책연구원 | D-1 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- SH 청렴일보 시민 팩트체커 | 서울주택도시개발공사 | D-3 | https://form.naver.com/response/IMG7wP92VsG\n- SH 청렴일보 시민 팩트체커 퀴즈 | 서울주택도시개발공사 | D-3 | 퀴즈 답 1 부패방지·규범준수 국제표준 통합인증 / 2 모바일 청렴 클린콜 / 3 SH 퇴직자 윤리적 행동지침 | https://blog.naver.com/together_sh/224516962032\n- 세종시즌 구독 알리기 퀴즈 | 세종문화회관 | D-1 | https://www.instagram.com/p/Dg9eyXyRLLx\n- 지진 행동요령 OX 퀴즈 | 행정안전부 | D-1 | https://www.instagram.com/p/Dg61gwxgCXR/\n- 동학재단 12월 홈페이지 퀴즈 | 동학농민혁명기념재단 | D-4 | https://1894.or.kr/main/?menu=346\n- 소식지 12월 퀴즈 이벤트 | 동학농민혁명기념재단 | D-4 | 퀴즈 답 3번 | https://www.instagram.com/p/DgYpHTOIVTI/\n- 올해의 자연유산 5곳 이상 고르기 | 국가유산청 | D-10 | https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802\n- 오늘밤 서울은? 온라인 캠페인 3종 | 서울특별시 | D-10 | https://campaign.daum-kg.net/seoul24open\n- 농어촌공사 웹진 독자 퀴즈 | 한국농어촌공사 | D-10 | 퀴즈 답 2번 옥구서부수리조합 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 건강가정진흥원 홍보채널 만족도 | 한국건강가정진흥원 | 오늘 마감 | https://forms.gle/pa4QU1EJc1RRc55D7\n- 금천하모니축제 구민 의견조사 | 금천문화재단(금천구) | D-7 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 인천시 공공디자인 시민 설문 | 인천광역시 | D-2 | https://naver.me/F3EywmRs\n- 내곁에 국민연금 웹진 초성퀴즈 | 국민연금공단 | D-4 | 퀴즈 답 치매안심재산관리서비스 | https://www.npswebzine.kr/html/vol206/event-02.php\n- 국민연금 웹진 OX 퀴즈 | 국민연금공단 | D-4 | 퀴즈 답 O·O·O | https://www.npswebzine.kr/html/vol206/event-03.php\n- 장애인과 일터 12월 초성퀴즈 | 한국장애인고용공단 | 오늘 마감 | https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html\n- 유튜브 영상 소감 댓글 이벤트 | 대한민국역사박물관 | D-6 | https://www.youtube.com/watch?v=FT0D-_7UeeI\n- 이달의 나라사랑 퀴즈 | 광주백범기념관 | D-10 | https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363\n- SPC 가로세로 낱말퍼즐 | SPC그룹 상미당 뉴스룸 | D-10 | https://www.smdnewsroom.co.kr/spc-event-2026-1210/\n- KCA 국정과제 국민체감도 조사 | 한국소비자원 | D-2 | https://naver.me/G6RTugY5\n- 창원 현동 특별전 연계 퀴즈 | 국립김해박물관 | D-10 | https://gimhae.museum.go.kr/kr/html/sub03/0303.html?mng_no=743&mode=V\n- 소식지 녹두꽃 만족도 조사 | 동학농민혁명기념재단 | D-4 | https://1894.or.kr/main/?menu=118&mode=view&no=1537\n- 서울의회 웹진 290호 낱말퀴즈 | 서울특별시의회 | D-9 | 퀴즈 답 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력 | https://webzine.smc.seoul.kr/2026/12/event.html\n- 철길로 미래로 OX 퀴즈 | 국가철도공단 | D-10 | https://kr.enewsstory.com/131/sub3_7.html\n- 군포시청소년재단 SNS 2차 만족도 조사 | 군포시청소년재단 | D-6 | https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n- 연안상식 퀴즈 이벤트 | 해양수산부 해양공간정책과 | D-7 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- 행복한교육 겨울호 빈칸 퀴즈 | 교육부 | D-10 | 퀴즈 답 사회정서 | https://happyedu.moe.go.kr/happy/bbs/happyArticlList.do?bbsId=BBSMSTR_000000000191\n- 12월 재정 퀴즈 | 국회예산정책처 | D-10 | 퀴즈 답 3번 2030년 | https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n- 서울 모두를 위한 기본교육 캠페인 | 서울특별시교육청 | D-10 | https://campaign.daum-kg.net/edu4all/\n\n마지막 줄은 이렇게: 모두 응모 마쳤습니다: N건 (목록)\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+   "prompt_template": "「AI정리 투데이스 레이더」 오늘 목록에서 내 정보로 응모까지 해 줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 목록)\n\n[내 정보] (내가 직접 적어요. 이 페이지는 저장하지 않아요)\n이름: ___\n전화번호: ___\n\n[시작 전에] 응모할 목록을 먼저 보여 주고, 내가 '진행'이라고 하면 시작해.\n\n[규칙]\n1. 오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only, _agent.entry_ok = true)만 다룬다. 마감(_agent.deadline)이 지났으면 건너뛴다.\n2. 각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.\n3. 한 사람이 한 이벤트에 한 번만 응모한다. 같은 _agent.event_key는 같은 응모다: 한 번만 한다. 이미 응모한 건 다시 하지 않는다.\n4. 캡차·로그인 화면이 나오면 풀거나 로그인하지 말고 건너뛴다.\n5. 퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).\n6. 개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.\n7. 끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유).\n\n[오늘 '이름·전화번호만' 목록 · 2026-12-21 · 26건]\n- 기획예산처 정책 MVP 3개 투표 | 기획예산처 | 마감 12월 24일 | https://mpb.opentest.kr/\n- 청년정책 확인하고 이디야 받기 | 교육부 | 마감 12월 27일 | https://campaign.daum-kg.net/shineyouth/\n- 전력퀴즈 2차 | 한국전력공사 | 마감 12월 31일 | 퀴즈 답 11년·약 9분·혁신상 5관왕 | https://kepcoquiz.kr\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 한국투자신탁운용(ACE ETF) | 마감 12월 31일 | 퀴즈 답 앤트로픽 | https://www.aceetf.co.kr/cs/notice/7544\n- 남원 IC 명칭 변경 의견수렴 | ?(weak) | 마감 12월 22일 00:00 | https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n- 노년 자살예방 영상 시청 퀴즈 | 서울시자살예방센터 | 마감 12월 28일 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | SK브로드밴드 | 마감 12월 31일 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 강남문화재단 12월 홍보 만족도 조사 | 강남문화재단 | 마감 12월 27일 | https://pf.kakao.com/_exiDcxd/contents/posts/115213122\n- ICT 통계포털 이용자 만족도 | 정보통신정책연구원 | 마감 12월 22일 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- SH 청렴일보 시민 팩트체커 | 서울주택도시개발공사 | 마감 12월 24일 18:00 | https://form.naver.com/response/IMG7wP92VsG\n- 동학재단 12월 홈페이지 퀴즈 | 동학농민혁명기념재단 | 마감 12월 25일 | https://1894.or.kr/main/?menu=346\n- 오늘밤 서울은? 온라인 캠페인 3종 | 서울특별시 | 마감 12월 31일 | https://campaign.daum-kg.net/seoul24open\n- 농어촌공사 웹진 독자 퀴즈 | 한국농어촌공사 | 마감 12월 31일 | 퀴즈 답 2번 옥구서부수리조합 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 금천하모니축제 구민 의견조사 | 금천문화재단(금천구) | 마감 12월 28일 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 인천시 공공디자인 시민 설문 | 인천광역시 | 마감 12월 23일 | https://naver.me/F3EywmRs\n- 내곁에 국민연금 웹진 초성퀴즈 | 국민연금공단 | 마감 12월 25일 23:30 | 퀴즈 답 치매안심재산관리서비스 | https://www.npswebzine.kr/html/vol206/event-02.php\n- 국민연금 웹진 OX 퀴즈 | 국민연금공단 | 마감 12월 25일 23:30 | 퀴즈 답 O·O·O | https://www.npswebzine.kr/html/vol206/event-03.php\n- 장애인과 일터 12월 초성퀴즈 | 한국장애인고용공단 | 마감 12월 21일 | https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html\n- SPC 가로세로 낱말퍼즐 | SPC그룹 상미당 뉴스룸 | 마감 12월 31일 | https://www.smdnewsroom.co.kr/spc-event-2026-1210/\n- KCA 국정과제 국민체감도 조사 | 한국소비자원 | 마감 12월 23일 | https://naver.me/G6RTugY5\n- 서울의회 웹진 290호 낱말퀴즈 | 서울특별시의회 | 마감 12월 30일 | 퀴즈 답 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력 | https://webzine.smc.seoul.kr/2026/12/event.html\n- 군포시청소년재단 SNS 2차 만족도 조사 | 군포시청소년재단 | 마감 12월 27일 | https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n- 연안상식 퀴즈 이벤트 | 해양수산부 해양공간정책과 | 마감 12월 28일 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- 행복한교육 겨울호 빈칸 퀴즈 | 교육부 | 마감 12월 31일 | 퀴즈 답 사회정서 | https://happyedu.moe.go.kr/happy/bbs/happyArticlList.do?bbsId=BBSMSTR_000000000191\n- 12월 재정 퀴즈 | 국회예산정책처 | 마감 12월 31일 | 퀴즈 답 3번 2030년 | https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n- 서울 모두를 위한 기본교육 캠페인 | 서울특별시교육청 | 마감 12월 31일 | https://campaign.daum-kg.net/edu4all/\n\n마지막 줄은 이렇게: 모두 응모 마쳤습니다: N건 (목록)\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
    "note": "Only when the user asks and supplies their own name/phone in the conversation. This site never stores or prefills personal data and never submits."
   },
   "attribution": "출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
   "new_today": 6,
   "sort": "minutes per winner ascending",
-  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-21]\n- S-OIL 50주년 매일 낮12시 퀴즈 | D-10 | 받는 정보 없음 · 로그인 | https://www.s-oilbonus.com/event/mass2026\n- U+one 12월 앱 출석체크 | D-10 | 받는 정보 없음 · 로그인 | https://www.lguplus.com/benefit-event/ongoing/82627\n- 포켓CU 크리스마스 어드벤트 캘린더 | D-4 | 앱계정 · 로그인 | https://www.instagram.com/p/DgwPtuDvkLc/\n- 교육시설 이용자 만족도 | D-5 | 연락처?(weak) | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 하나원큐 놀이터 12월 출석체크 | D-10 | 받는 정보 없음 · 로그인 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 이마트 12월 출석체크 e머니·이마티콘 | D-10 | 받는 정보 없음 · 로그인 | https://eapp.emart.com/event/detail/emartAttendanceImprove202612.do\n- 공영홈쇼핑 12월 출석 랜덤 적립금 | D-10 | 받는 정보 없음 · 로그인 | https://m.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2029\n- SNS 만족도조사 | D-1 | 전화번호·SNS아이디 · 로그인 | https://www.instagram.com/p/Dg9QhcxC6JU/\n- 교육시설 만족도 설문 기프티콘 1000명 | D-5 | 양식 미확인 | https://www.pknu.ac.kr/main/163?action=view&no=727323\n- SOL 광통신 ETF 상장 퀴즈 | D-10 | 이름·전화번호 · 로그인 | https://www.instagram.com/p/DgtSgnoDVsG/\n- 정책소통K 국민심사 투표 | D-2 | ? | https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n- 정책소통K 4분기 국민심사 | D-2 | ? · 로그인 | https://form.naver.com/response/4xuXAnzHhCB\n- 전자랜드 12월 꽝 없는 룰렛 | D-10 | 받는 정보 없음 · 로그인 | https://www.etlandmall.co.kr/pc/event/eventView.do?EVT_MST_IDX=11422\n- 동래구 평생학습 수요조사 | D-3 | 연령대·성별·거주동·직업 | https://forms.gle/F9hLTra2UvXDC3FC9\n- 나의 경기도 핫 뉴스레터 숨은글자 퀴즈 | 오늘 마감 | 휴대전화번호 (weak) | https://www.gg.go.kr/myggd_hot/user/event26.do\n- 코레일 베스트 서비스 투표 | D-10 | 양식 미확인 · 로그인 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 중앙대의료원 팔로우 이벤트 | D-24 | 이름·전화번호 · 로그인 | https://www.instagram.com/p/Dg6TGM4ymVI/\n- 경륜·경정 브랜드 공감도 설문 | D-3 | ? | https://form.naver.com/response/JrXZLp8092S\n- 에어코리아 고객만족도 조사 | D-10 | ? | https://www.airkorea.or.kr/web/eventPopup\n- 가치체계 공유도 설문조사 | D-10 | ? | https://www.instagram.com/p/DhFEOVRhpRr/\n- 무형유산 공개행사 설문 | D-3 | 전화번호 · 로그인 | https://www.instagram.com/p/DhFbs8vkVkB/\n- 더술닷컴 채널 만족도 | 오늘 마감 | ? | https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform\n- 구미문화재단 송정맛길 윈터빌리지 | D-3 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/DhCKaf4MFs_/\n- 코리안메모리·온나루 만족도 조사 | 오늘 마감 | 휴대전화?(weak) | https://forms.gle/cV9t8FCJhVwjMgQj8\n- 군포 10대 뉴스 투표 | 오늘 마감 | 이름·전화번호 · 로그인 | https://www.ggc.go.kr/site/regional/board/gunpo/19668?sv=&sc=\n- 군포시 올해 10대 뉴스 투표 | 오늘 마감 | 이름·전화번호 · 로그인 | http://sso.gunpo.go.kr/gunpo1/selectBbsNttView.do?bbsNo=675&key=1442&nttNo=334054\n- 코리안메모리 이용 설문 | 오늘 마감 | 이름·연락처 (weak) | https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view\n- 보훈문화포털 12월 퀴즈 풀고 선물 | D-1 | 이름·전화번호 | https://culture.mpva.go.kr/actv/cult/198\n- KT플라자 리뉴얼 퀴즈 | D-1 | 이름·전화번호 · 로그인 | https://ktplaza.co.kr/event/2026-12-renewal-quiz/\n- 올해 정책 MVP 투표 | D-3 | 이름·전화번호 | https://www.instagram.com/p/Dg9XyNMBwJQ/\n- 기획예산처 정책 MVP 3개 투표 | D-3 | 이름·전화번호 | https://mpb.opentest.kr/\n- 2027 간절곶 해맞이 소원 댓글 | D-6 | ? · 로그인 | https://www.youtube.com/watch?v=H4sdZ_Cd1U0\n- 청년정책 확인 캠페인 | D-6 | 이름·전화번호 | https://www.instagram.com/p/DgWaQnhKMXN/\n- 청년정책 확인하고 이디야 받기 | D-6 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 원-윈도우 홈페이지 만족도 설문 | D-6 | ? | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- 해양환경교육센터 이용 만족도 설문 | D-8 | ? | https://form.naver.com/response/AfJ4VwFUBhq\n- 전력퀴즈 2차 | D-10 | 이름·전화번호 | https://kepcoquiz.kr\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | D-10 | 이름·전화번호 | https://www.aceetf.co.kr/cs/notice/7544\n- 카톡채널 친구추가 응모 | D-10 | 이름·전화번호 · 로그인 | https://m.blog.naver.com/preedlife_official/224499442966\n- 크리넥스 더 마스터 키친타월 체험 댓글 | D-10 | SNS계정 · 로그인 | https://www.instagram.com/p/DhCKXqtSjOc/\n- 인천 공공디자인 진흥계획 설문 | D-16 | ? | https://www.incheon.go.kr/\n- 남원 IC 명칭 변경 의견수렴 | 오늘 마감 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n- 특별한 순간 댓글 추첨 | D-2 | 받는 정보 없음 | https://www.instagram.com/p/Dg6HayVtCM_\n- 소비자원 혁신과제 체감도 설문 | D-2 | ? | https://form.naver.com/response/78Jo0sCkMwQ\n- 노년 자살예방 영상 시청 퀴즈 | D-7 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | D-10 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 강원소방 숨은 화재위험 찾기 | D-1 | ? · 로그인 | https://www.instagram.com/p/DgtOxDuTHAI/\n- 국내 생산 금 매입 OX퀴즈 | D-1 | SNS아이디 · 로그인 | https://www.youtube.com/watch?v=rbFyuEBoplk\n- 소비자원 국정과제 체감도 설문 | D-2 | ? | https://form.naver.com/response/IT7o18tHJUg\n- 임실 산타축제 응원 댓글 | D-3 | 이름·전화번호 · 로그인 | https://www.instagram.com/p/Dg_aZafv09h/\n- 제주 관광 데이터 5문항 퀴즈 | D-6 | ? | https://form.naver.com/response/6HNYBNx9kx1\n- 프로미 119 안전퀴즈 | D-10 | 이름·전화번호 | https://blog.idbins.com/m/2814\n- 외교부 공공데이터 수요조사 | D-10 | ? | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 후퍼옵틱 12월 초성 퀴즈 | D-10 | SNS 아이디 · 로그인 | https://www.instagram.com/p/Dgq3nDsvRMI/\n- TIGER ETF 빈칸 채우기 | D-10 | SNS아이디 · 로그인 | https://www.instagram.com/p/DgbwVTIoyPm/\n- 올해 아산시 한마디 평가 설문 | D-10 | 이름·성별·전화번호 · 로그인 | https://www.asan.go.kr/sotong/develop/opinion_poll/?tb_nm=setting_opinionPoll&m_mode=view&pds_no=2026121517312917087&PageNo=1&tab=all\n- CJ 밸런스밀 히든이벤트 댓글 | D-10 | SNS아이디 · 로그인 | https://www.instagram.com/p/DhC6eGSzPSO/\n- 에드워드 리 도시락 히든이벤트 | D-10 | SNS아이디 · 로그인 | https://www.instagram.com/p/DgpHFXTvbLz/\n- 평창관광문화재단 평창8路 원픽 | D-1 | 이름·전화번호 · 로그인 | https://www.instagram.com/p/Dg67wPLEslT/\n- 전통문화포털 제야의 종 퀴즈 | D-6 | 받는 정보 없음 · 로그인 | https://www.instagram.com/p/DhJ22xsG4Hp/\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-21]\n- S-OIL 50주년 매일 낮12시 퀴즈 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://www.s-oilbonus.com/event/mass2026\n- U+one 12월 앱 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://www.lguplus.com/benefit-event/ongoing/82627\n- 포켓CU 크리스마스 어드벤트 캘린더 | 마감 12월 25일 | 앱계정 · 로그인(인스타) | https://www.instagram.com/p/DgwPtuDvkLc/\n- 교육시설 이용자 만족도 | 마감 12월 26일 | 연락처?(weak) · 대상 제한 | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 하나원큐 놀이터 12월 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 이마트 12월 출석체크 e머니·이마티콘 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://eapp.emart.com/event/detail/emartAttendanceImprove202612.do\n- 공영홈쇼핑 12월 출석 랜덤 적립금 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://m.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2029\n- SNS 만족도조사 | 마감 12월 22일 | 전화번호·SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9QhcxC6JU/\n- SOL 광통신 ETF 상장 퀴즈 | 마감 12월 31일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/DgtSgnoDVsG/\n- 정책소통K 국민심사 투표 | 마감 12월 23일 | ? · 로그인(네이버) | https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n- 정책소통K 4분기 국민심사 | 마감 12월 23일 | ? · 로그인 | https://form.naver.com/response/4xuXAnzHhCB\n- 전자랜드 12월 꽝 없는 룰렛 | 마감 12월 31일 | 받는 정보 없음 · 로그인 | https://www.etlandmall.co.kr/pc/event/eventView.do?EVT_MST_IDX=11422\n- 동래구 평생학습 수요조사 | 마감 12월 24일 | 연령대·성별·거주동·직업 | https://forms.gle/F9hLTra2UvXDC3FC9\n- 나의 경기도 핫 뉴스레터 숨은글자 퀴즈 | 마감 12월 21일 | 휴대전화번호 (weak) | https://www.gg.go.kr/myggd_hot/user/event26.do\n- 코레일 베스트 서비스 투표 | 마감 12월 31일 | 양식 미확인 · 로그인 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 중앙대의료원 팔로우 이벤트 | 마감 1월 14일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg6TGM4ymVI/\n- 경륜·경정 브랜드 공감도 설문 | 마감 12월 24일 | ? | https://form.naver.com/response/JrXZLp8092S\n- 에어코리아 고객만족도 조사 | 마감 12월 31일 | ? | https://www.airkorea.or.kr/web/eventPopup\n- 가치체계 공유도 설문조사 | 마감 12월 31일 | ? · 로그인(인스타) | https://www.instagram.com/p/DhFEOVRhpRr/\n- 무형유산 공개행사 설문 | 마감 12월 24일 | 전화번호 · 로그인(인스타) | https://www.instagram.com/p/DhFbs8vkVkB/\n- 더술닷컴 채널 만족도 | 마감 12월 21일 | ? | https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform\n- 구미문화재단 송정맛길 윈터빌리지 | 마감 12월 24일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DhCKaf4MFs_/\n- 코리안메모리·온나루 만족도 조사 | 마감 12월 21일 | 휴대전화?(weak) | https://forms.gle/cV9t8FCJhVwjMgQj8\n- 군포 10대 뉴스 투표 | 마감 12월 21일 | 이름·전화번호 · 로그인 | https://www.ggc.go.kr/site/regional/board/gunpo/19668?sv=&sc=\n- 군포시 올해 10대 뉴스 투표 | 마감 12월 21일 | 이름·전화번호 · 로그인 | http://sso.gunpo.go.kr/gunpo1/selectBbsNttView.do?bbsNo=675&key=1442&nttNo=334054\n- 보훈문화포털 12월 퀴즈 풀고 선물 | 마감 12월 22일 | 이름·전화번호 · 로그인(네이버) | https://culture.mpva.go.kr/actv/cult/198\n- KT플라자 리뉴얼 퀴즈 | 마감 12월 22일 | 이름·전화번호 · 로그인 · SNS 팔로우 필수 | https://ktplaza.co.kr/event/2026-12-renewal-quiz/\n- 기획예산처 정책 MVP 3개 투표 | 마감 12월 24일 | 이름·전화번호 | https://mpb.opentest.kr/\n- 2027 간절곶 해맞이 소원 댓글 | 마감 12월 27일 18:00 | ? · 로그인(구글) | https://www.youtube.com/watch?v=H4sdZ_Cd1U0\n- 청년정책 확인하고 이디야 받기 | 마감 12월 27일 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 원-윈도우 홈페이지 만족도 설문 | 마감 12월 27일 | ? | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- 해양환경교육센터 이용 만족도 설문 | 마감 12월 29일 | ? | https://form.naver.com/response/AfJ4VwFUBhq\n- 전력퀴즈 2차 | 마감 12월 31일 | 이름·전화번호 | https://kepcoquiz.kr\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 마감 12월 31일 | 이름·전화번호 | https://www.aceetf.co.kr/cs/notice/7544\n- 카톡채널 친구추가 응모 | 마감 12월 31일 | 이름·전화번호 · 로그인 | https://m.blog.naver.com/preedlife_official/224499442966\n- 크리넥스 더 마스터 키친타월 체험 댓글 | 마감 12월 31일 | SNS계정 · 로그인(인스타) | https://www.instagram.com/p/DhCKXqtSjOc/\n- 남원 IC 명칭 변경 의견수렴 | 마감 12월 22일 00:00 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n- 특별한 순간 댓글 추첨 | 마감 12월 23일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/Dg6HayVtCM_\n- 소비자원 혁신과제 체감도 설문 | 마감 12월 23일 | ? | https://form.naver.com/response/78Jo0sCkMwQ\n- 노년 자살예방 영상 시청 퀴즈 | 마감 12월 28일 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | 마감 12월 31일 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 강원소방 숨은 화재위험 찾기 | 마감 12월 22일 | ? · 로그인(인스타) | https://www.instagram.com/p/DgtOxDuTHAI/\n- 국내 생산 금 매입 OX퀴즈 | 마감 12월 22일 | SNS아이디 · 로그인(구글) | https://www.youtube.com/watch?v=rbFyuEBoplk\n- 임실 산타축제 응원 댓글 | 마감 12월 24일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg_aZafv09h/\n- 제주 관광 데이터 5문항 퀴즈 | 마감 12월 27일 | ? | https://form.naver.com/response/6HNYBNx9kx1\n- 프로미 119 안전퀴즈 | 마감 12월 31일 | 이름·전화번호 · 로그인(카카오) | https://blog.idbins.com/m/2814\n- 외교부 공공데이터 수요조사 | 마감 12월 31일 | ? | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 후퍼옵틱 12월 초성 퀴즈 | 마감 12월 31일 | SNS 아이디 · 로그인(인스타) | https://www.instagram.com/p/Dgq3nDsvRMI/\n- TIGER ETF 빈칸 채우기 | 마감 12월 31일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DgbwVTIoyPm/\n- 올해 아산시 한마디 평가 설문 | 마감 12월 31일 | 이름·성별·전화번호 · 로그인 | https://www.asan.go.kr/sotong/develop/opinion_poll/?tb_nm=setting_opinionPoll&m_mode=view&pds_no=2026121517312917087&PageNo=1&tab=all\n- CJ 밸런스밀 히든이벤트 댓글 | 마감 12월 31일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DhC6eGSzPSO/\n- 에드워드 리 도시락 히든이벤트 | 마감 12월 31일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DgpHFXTvbLz/\n- 평창관광문화재단 평창8路 원픽 | 마감 12월 22일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg67wPLEslT/\n- 전통문화포털 제야의 종 퀴즈 | 마감 12월 27일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DhJ22xsG4Hp/\n- 강남문화재단 12월 홍보 만족도 조사 | 마감 12월 27일 | 이름·전화번호 | https://pf.kakao.com/_exiDcxd/contents/posts/115213122\n- 이천시 유튜브 최애 영상 어워즈 | 마감 12월 21일 | 구독·댓글 인증·이름·전화번호(weak) · 로그인(구글) | https://www.youtube.com/post/Ugkxk6tRyicSM7ZqVY77Lfev6StB_97sOK6C\n- 겨울 간식 금융안전 유형테스트 | 마감 12월 21일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9jLe5DPII/\n- ICT 통계포털 이용자 만족도 | 마감 12월 22일 | 이름·전화번호 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html\n- 복지 골든벨 퀴즈 댓글 | 마감 12월 22일 | 받는 정보 없음 · 로그인 | https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000\n- 광명시 돔구장 유치 응원 댓글 이벤트 | 마감 12월 25일 | 구독·댓글 캡처·이름·전화번호(weak) · 로그인(구글) | https://www.youtube.com/shorts/O-hUScoNUL8\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
   "refresh": "daily, KST"
  },
  "items": [
@@ -67,7 +69,12 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:s-oilbonus.com/event/mass2026",
+    "address_in_consent_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0003,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -109,7 +116,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:lguplus.com/benefit-event/ongoing/82627",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0007,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -153,7 +164,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DgwPtuDvkLc",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.001,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -197,7 +213,12 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-5",
+    "event_key": "gform:short:TDAKVjyeWMfMhgnXA",
+    "eligibility_restricted": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "eligibility"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.001,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -239,7 +260,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:kebhana.com/cont/news/news02/1529760_115431.jsp",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0013,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -281,7 +306,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:eapp.emart.com/main/main.do;jsessionid=660EAAE682FCCA2A099EB29919C49AA8",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0016,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -323,7 +352,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:gongyoungshop.kr/event/selectEventDetail.do?eventNo=2029",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0017,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -368,55 +401,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg9QhcxC6JU",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.002,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: SNS 만족도조사 (신용보증재단중앙회)\n원문: https://www.instagram.com/p/Dg9QhcxC6JU/\n마감 12월 22일 · 받는 정보 전화번호·SNS아이디 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#1aebc049da",
-   "url": "https://113kong.github.io/radar/#1aebc049da",
-   "external_url": "https://www.pknu.ac.kr/main/163?action=view&no=727323",
-   "title": "교육시설 만족도 설문 기프티콘 1000명",
-   "summary": "교육부·국립부경대 · 모바일 기프티콘 1,000명 · 마감 12월 26일 · 2분 · 받는 정보 미확인 · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "구글폼",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "교육부·국립부경대",
-    "deadline": "2026-12-26T23:59+09:00",
-    "prize": "모바일 기프티콘 1,000명",
-    "winners": 1000,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "미확인"
-    ],
-    "minutes": 2,
-    "quiz_answer": null,
-    "conditions": "20문항 약 1~2분, 대학생·교직원 대상 안내",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "D-5",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.002,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 교육시설 만족도 설문 기프티콘 1000명 (교육부·국립부경대)\n원문: https://www.pknu.ac.kr/main/163?action=view&no=727323\n마감 12월 26일 · 받는 정보 미확인 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -458,7 +452,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DgtSgnoDVsG",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.002,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -484,7 +483,7 @@
     "deadline": "2026-12-23T23:59+09:00",
     "prize": "갤럭시워치9 1명·아이스아메리카노 700명",
     "winners": 701,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "?"
@@ -502,11 +501,16 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:korea.kr/multi/mediaNewsView.do?newsId=148977592",
+    "login_provider": "naver",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0029,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 정책소통K 국민심사 투표 (문화체육관광부)\n원문: https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n마감 12월 23일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 정책소통K 국민심사 투표 (문화체육관광부)\n원문: https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592\n마감 12월 23일 · 받는 정보 ? · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -546,7 +550,11 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "nform:4xuXAnzHhCB",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0029,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -588,7 +596,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:etlandmall.co.kr/pc/themecategory/ojakgyoMain.do",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0031,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -635,7 +647,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "gform:short:F9hLTra2UvXDC3FC9",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0033,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -679,7 +693,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "nform:Ls7MXaHMEvA",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.004,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -723,7 +739,11 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "nform:1sMoU0ZbSt3",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.004,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -768,7 +788,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-24",
+    "event_key": "web:instagram.com/p/Dg6TGM4ymVI",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.005,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -812,7 +837,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "nform:JrXZLp8092S",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.005,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -856,7 +883,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:airkorea.or.kr/web/eventPopup",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.005,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -882,7 +911,7 @@
     "deadline": "2026-12-31T23:59+09:00",
     "prize": "뚜레쥬르 쿠폰 200명",
     "winners": 200,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "?"
@@ -900,11 +929,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DhFEOVRhpRr",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.005,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 가치체계 공유도 설문조사 (한국자산관리공사)\n원문: https://www.instagram.com/p/DhFEOVRhpRr/\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 가치체계 공유도 설문조사 (한국자산관리공사)\n원문: https://www.instagram.com/p/DhFEOVRhpRr/\n마감 12월 31일 · 받는 정보 ? · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -944,7 +978,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhFbs8vkVkB",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0075,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -988,7 +1027,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "gform:1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0083,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1030,7 +1071,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhCKaf4MFs_",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0091,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1074,7 +1120,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "gform:short:cV9t8FCJhVwjMgQj8",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1119,7 +1167,11 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:naver.me",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1164,7 +1216,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "nform:7s1KmhYZn5m",
+    "address_in_consent_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1172,62 +1229,17 @@
    }
   },
   {
-   "id": "https://113kong.github.io/radar/#0ec99c977d",
-   "url": "https://113kong.github.io/radar/#0ec99c977d",
-   "external_url": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view",
-   "title": "코리안메모리 이용 설문",
-   "summary": "국립중앙도서관 · 커피 상품권 100명 · 마감 12월 21일 · 1분 · 받는 정보 이름·연락처 (weak) · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "구글폼",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "국립중앙도서관",
-    "deadline": "2026-12-21T23:59+09:00",
-    "prize": "커피 상품권 100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "연락처 (weak)"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "누구나, 구글폼 설문, 중복 1건만",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.01,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 코리안메모리 이용 설문 (국립중앙도서관)\n원문: https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view\n마감 12월 21일 · 받는 정보 이름·연락처 (weak) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
    "id": "https://113kong.github.io/radar/#75a3e0d17f",
    "url": "https://113kong.github.io/radar/#75a3e0d17f",
    "external_url": "https://culture.mpva.go.kr/actv/cult/198",
    "title": "보훈문화포털 12월 퀴즈 풀고 선물",
-   "summary": "국가보훈부 · 선물 100명 · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "국가보훈부 · 선물 100명 · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-21T00:00:00+09:00",
    "tags": [
     "기관 페이지",
     "공공기관·지자체",
-    "안전 A",
+    "안전 B",
     "퀴즈"
    ],
    "language": "ko",
@@ -1236,7 +1248,7 @@
     "deadline": "2026-12-22T23:59+09:00",
     "prize": "선물 100명",
     "winners": 100,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "이름",
@@ -1245,7 +1257,7 @@
     "minutes": 1,
     "quiz_answer": "비밀결사·김정득",
     "conditions": "초성퀴즈, 12-23 발표",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -1255,11 +1267,16 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-1",
-    "page_tab": "name_phone_only",
+    "event_key": "web:culture.mpva.go.kr/actv/cult/198",
+    "login_provider": "naver",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 보훈문화포털 12월 퀴즈 풀고 선물 (국가보훈부)\n원문: https://culture.mpva.go.kr/actv/cult/198\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 보훈문화포털 12월 퀴즈 풀고 선물 (국가보훈부)\n원문: https://culture.mpva.go.kr/actv/cult/198\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1300,56 +1317,17 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "nform:DgLCmTAuklw",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: KT플라자 리뉴얼 퀴즈 (KT플라자)\n원문: https://ktplaza.co.kr/event/2026-12-renewal-quiz/\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#33c5b03442",
-   "url": "https://113kong.github.io/radar/#33c5b03442",
-   "external_url": "https://www.instagram.com/p/Dg9XyNMBwJQ/",
-   "title": "올해 정책 MVP 투표",
-   "summary": "기획예산처 · 모바일 커피쿠폰 2만원권 100명 · 마감 12월 24일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-21T00:00:00+09:00",
-   "tags": [
-    "SNS 댓글",
-    "공공기관·지자체",
-    "안전 A"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "기획예산처",
-    "deadline": "2026-12-24T23:59+09:00",
-    "prize": "모바일 커피쿠폰 2만원권 100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "정책 3개 선택 후 이름·연락처",
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "SNS 댓글",
-    "status": "active",
-    "d_day": "D-3",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.01,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 올해 정책 MVP 투표 (기획예산처)\n원문: https://www.instagram.com/p/Dg9XyNMBwJQ/\n마감 12월 24일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1390,7 +1368,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:mpb.opentest.kr",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1434,56 +1414,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:youtube.com/watch?v=H4sdZ_Cd1U0",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2027 간절곶 해맞이 소원 댓글 (울주군)\n원문: https://www.youtube.com/watch?v=H4sdZ_Cd1U0\n마감 12월 27일 18:00 · 받는 정보 ? · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#a0c0401a92",
-   "url": "https://113kong.github.io/radar/#a0c0401a92",
-   "external_url": "https://www.instagram.com/p/DgWaQnhKMXN/",
-   "title": "청년정책 확인 캠페인",
-   "summary": "교육부 · 올리브영 상품권 5천원 100명 · 마감 12월 27일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "SNS 댓글",
-    "공공기관·지자체",
-    "안전 A"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "교육부",
-    "deadline": "2026-12-27T23:59+09:00",
-    "prize": "올리브영 상품권 5천원 100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "정책 1개 이상 확인, 12-31 발표",
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "SNS 댓글",
-    "status": "active",
-    "d_day": "D-6",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.01,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 청년정책 확인 캠페인 (교육부)\n원문: https://www.instagram.com/p/DgWaQnhKMXN/\n마감 12월 27일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1524,7 +1464,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:campaign.daum-kg.net/shineyouth",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1568,7 +1510,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1612,7 +1556,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-8",
+    "event_key": "nform:AfJ4VwFUBhq",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1658,7 +1604,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:kepcoquiz.kr",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1704,7 +1652,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:aceetf.co.kr/cs/notice/7544",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1749,7 +1699,11 @@
     },
     "form_type": "기타",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:blog.naver.com/preedlife_official/224499442966",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1793,7 +1747,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DhCKXqtSjOc",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.01,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -1801,55 +1760,11 @@
    }
   },
   {
-   "id": "https://113kong.github.io/radar/#e953360ea1",
-   "url": "https://113kong.github.io/radar/#e953360ea1",
-   "external_url": "https://www.incheon.go.kr/",
-   "title": "인천 공공디자인 진흥계획 설문",
-   "summary": "인천광역시 · ? · 마감 1월 6일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "시청·구청 SNS 수도권",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "인천광역시",
-    "deadline": "2027-01-06T23:59+09:00",
-    "prize": "?",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "(weak) 경품 미표기, 메인 배너 기준",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "D-16",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.01,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천 공공디자인 진흥계획 설문 (인천광역시)\n원문: https://www.incheon.go.kr/\n마감 1월 6일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
    "id": "https://113kong.github.io/radar/#1cec6714f7",
    "url": "https://113kong.github.io/radar/#1cec6714f7",
    "external_url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
    "title": "남원 IC 명칭 변경 의견수렴",
-   "summary": "?(weak) · 다이소 5천원 55명, 메가커피 100명 · 마감 12월 21일 · 2분 · 받는 정보 이름·전화번호 · 안전 B",
+   "summary": "?(weak) · 다이소 5천원 55명, 메가커피 100명 · 마감 12월 22일 00:00 · 2분 · 받는 정보 이름·전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -1860,7 +1775,7 @@
    "language": "ko",
    "_agent": {
     "host": "?(weak)",
-    "deadline": "2026-12-21T23:59+09:00",
+    "deadline": "2026-12-22T00:00+09:00",
     "prize": "다이소 5천원 55명, 메가커피 100명",
     "winners": 155,
     "login_required": false,
@@ -1882,11 +1797,14 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA",
+    "deadline_source": "notice",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0129,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 남원 IC 명칭 변경 의견수렴 (?(weak))\n원문: https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n마감 12월 21일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 남원 IC 명칭 변경 의견수렴 (?(weak))\n원문: https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform\n마감 12월 22일 00:00 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1894,13 +1812,13 @@
    "url": "https://113kong.github.io/radar/#e5750acb0d",
    "external_url": "https://www.instagram.com/p/Dg6HayVtCM_",
    "title": "특별한 순간 댓글 추첨",
-   "summary": "국립전주박물관 · GS25 모바일상품권 60명 (weak) · 마감 12월 23일 · 1분 · 받는 정보 받는 정보 없음 · 안전 A",
+   "summary": "국립전주박물관 · GS25 모바일상품권 60명 (weak) · 마감 12월 23일 · 1분 · 받는 정보 받는 정보 없음 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "SNS 댓글",
     "박물관·문화재단",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -1908,13 +1826,13 @@
     "deadline": "2026-12-23T23:59+09:00",
     "prize": "GS25 모바일상품권 60명 (weak)",
     "winners": 60,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [],
     "minutes": 1,
     "quiz_answer": null,
     "conditions": "인스타 팔로우·좋아요·특별한 순간 댓글·친구 태그(인스타 계정 필요), 당첨 2026-12-28 인스타 발표",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -1924,11 +1842,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
-    "page_tab": "name_phone_only",
+    "event_key": "web:instagram.com/p/Dg6HayVtCM_",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.0167,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 특별한 순간 댓글 추첨 (국립전주박물관)\n원문: https://www.instagram.com/p/Dg6HayVtCM_\n마감 12월 23일 · 받는 정보 받는 정보 없음 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 특별한 순간 댓글 추첨 (국립전주박물관)\n원문: https://www.instagram.com/p/Dg6HayVtCM_\n마감 12월 23일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1968,7 +1891,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "nform:78Jo0sCkMwQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0167,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2013,7 +1938,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0167,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2058,7 +1985,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:bworld.co.kr/benefit/event/bworld-renewal-entry",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0189,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2102,7 +2031,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DgtOxDuTHAI",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2146,55 +2080,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:youtube.com/watch?v=rbFyuEBoplk",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 국내 생산 금 매입 OX퀴즈 (한국은행)\n원문: https://www.youtube.com/watch?v=rbFyuEBoplk\n마감 12월 22일 · 받는 정보 SNS아이디 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#10442de885",
-   "url": "https://113kong.github.io/radar/#10442de885",
-   "external_url": "https://form.naver.com/response/IT7o18tHJUg",
-   "title": "소비자원 국정과제 체감도 설문",
-   "summary": "한국소비자원 · ? · 마감 12월 23일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "공공기관·지자체",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "한국소비자원",
-    "deadline": "2026-12-23T23:59+09:00",
-    "prize": "?",
-    "winners": 50,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "성실 응답자 중 추첨, 당첨자 개별 연락",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "D-2",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.02,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 소비자원 국정과제 체감도 설문 (한국소비자원)\n원문: https://form.naver.com/response/IT7o18tHJUg\n마감 12월 23일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -2235,7 +2130,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/Dg_aZafv09h",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2279,7 +2179,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "nform:6HNYBNx9kx1",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2291,13 +2193,13 @@
    "url": "https://113kong.github.io/radar/#3916edf5aa",
    "external_url": "https://blog.idbins.com/m/2814",
    "title": "프로미 119 안전퀴즈",
-   "summary": "DB손해보험 · 네이버페이 포인트쿠폰 5천원 매일 3명·1천원 매일 47명 · 마감 12월 31일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "DB손해보험 · 네이버페이 포인트쿠폰 5천원 매일 3명·1천원 매일 47명 · 마감 12월 31일 · 1분 · 받는 정보 이름·전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "브랜드 페이지",
     "금융사",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -2305,7 +2207,7 @@
     "deadline": "2026-12-31T23:59+09:00",
     "prize": "네이버페이 포인트쿠폰 5천원 매일 3명·1천원 매일 47명",
     "winners": 50,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "이름",
@@ -2314,7 +2216,7 @@
     "minutes": 1,
     "quiz_answer": null,
     "conditions": "매일 즉석당첨",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -2324,11 +2226,16 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
-    "page_tab": "name_phone_only",
+    "event_key": "web:blog.idbins.com/m/2814",
+    "login_provider": "kakao",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 프로미 119 안전퀴즈 (DB손해보험)\n원문: https://blog.idbins.com/m/2814\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 프로미 119 안전퀴즈 (DB손해보험)\n원문: https://blog.idbins.com/m/2814\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -2368,7 +2275,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "gform:1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2412,7 +2321,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/Dgq3nDsvRMI",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2456,7 +2370,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DgbwVTIoyPm",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2502,7 +2421,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:asan.go.kr/sotong/develop/opinion_poll?tb_nm=setting_opinionPoll&m_mode=view&pds_no=2026121517312917087&PageNo=1&tab=all",
+    "address_in_consent_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2546,7 +2470,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "new",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DhC6eGSzPSO",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2590,7 +2519,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "new",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DgpHFXTvbLz",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.02,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2635,7 +2569,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg67wPLEslT",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0222,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2677,7 +2616,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/DhJ22xsG4Hp",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0222,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2693,7 +2637,7 @@
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
-    "SNS 댓글",
+    "네이버폼",
     "박물관·문화재단",
     "안전 A"
    ],
@@ -2720,9 +2664,11 @@
      "retention_stated": false,
      "one_per_person": false
     },
-    "form_type": "SNS 댓글",
+    "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "nform:JWE3vkc5d1B",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0236,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2769,7 +2715,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:youtube.com/post/Ugkxk6tRyicSM7ZqVY77Lfev6StB_97sOK6C",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0244,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2813,7 +2764,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/Dg9jLe5DPII",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2858,7 +2814,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2900,7 +2858,11 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2947,7 +2909,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:youtube.com/shorts/O-hUScoNUL8",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -2991,7 +2958,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "nform:ELzF1DEjgGU",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3036,7 +3005,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DgefPa4vzEh",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.025,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3080,7 +3054,11 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "gform:short:zHdFxKXixj6TedqGA",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0273,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3125,7 +3103,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/Dg_RBALBthv",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0286,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3141,7 +3124,7 @@
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
-    "SNS 댓글",
+    "구글폼",
     "박물관·문화재단",
     "안전 B"
    ],
@@ -3168,9 +3151,11 @@
      "retention_stated": false,
      "one_per_person": false
     },
-    "form_type": "SNS 댓글",
+    "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhC6kIxB9JX",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.03,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3215,7 +3200,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "nform:IMG7wP92VsG",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.03,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3223,63 +3210,17 @@
    }
   },
   {
-   "id": "https://113kong.github.io/radar/#6e54522639",
-   "url": "https://113kong.github.io/radar/#6e54522639",
-   "external_url": "https://blog.naver.com/together_sh/224516962032",
-   "title": "SH 청렴일보 시민 팩트체커 퀴즈",
-   "summary": "서울주택도시개발공사 · 커피 기프티콘 100명 · 마감 12월 24일 18:00 · 3분 · 받는 정보 이름·전화번호 · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기타",
-    "넓게 찾기",
-    "안전 B",
-    "퀴즈"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "서울주택도시개발공사",
-    "deadline": "2026-12-24T18:00+09:00",
-    "prize": "커피 기프티콘 100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
-    ],
-    "minutes": 3,
-    "quiz_answer": "1 부패방지·규범준수 국제표준 통합인증 / 2 모바일 청렴 클린콜 / 3 SH 퇴직자 윤리적 행동지침",
-    "conditions": "퀴즈 3문항+청렴 시책 투표 1문항 필수, 발표 별도 공지 없이 개별 연락",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": false,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기타",
-    "status": "active",
-    "d_day": "D-3",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.03,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: SH 청렴일보 시민 팩트체커 퀴즈 (서울주택도시개발공사)\n원문: https://blog.naver.com/together_sh/224516962032\n마감 12월 24일 18:00 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
    "id": "https://113kong.github.io/radar/#fd4c1b122e",
    "url": "https://113kong.github.io/radar/#fd4c1b122e",
    "external_url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
    "title": "인천항만공사 SNS 만족도 조사",
-   "summary": "인천항만공사 · 투썸 커피·디저트 세트 100명 · 마감 12월 27일 · 3분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 A",
+   "summary": "인천항만공사 · 투썸 커피·디저트 세트 100명 · 마감 12월 27일 · 3분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "구글폼",
     "공공기관·지자체",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -3297,7 +3238,7 @@
     "minutes": 3,
     "quiz_answer": null,
     "conditions": "SNS 팔로우 후 참여, 1인 1회, 만 14세 미만 불가, 발표 12-30 문자",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -3307,56 +3248,16 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-6",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.03,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천항만공사 SNS 만족도 조사 (인천항만공사)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform\n마감 12월 27일 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#2846120d30",
-   "url": "https://113kong.github.io/radar/#2846120d30",
-   "external_url": "https://forms.gle/LeHWi9DxRHRkDMss8",
-   "title": "인천항만공사 SNS 만족도",
-   "summary": "인천항만공사 · 투썸커피·디저트세트100명 · 마감 12월 27일 · 3분 · 받는 정보 연령대·거주지 · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "구글폼",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "인천항만공사",
-    "deadline": "2026-12-27T23:59+09:00",
-    "prize": "투썸커피·디저트세트100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "연령대",
-     "거주지"
+    "event_key": "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
     ],
-    "minutes": 3,
-    "quiz_answer": null,
-    "conditions": "SNS팔로우, 만14세이상",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "D-6",
     "page_tab": "needs_more",
     "minutes_per_winner": 0.03,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천항만공사 SNS 만족도 (인천항만공사)\n원문: https://forms.gle/LeHWi9DxRHRkDMss8\n마감 12월 27일 · 받는 정보 연령대·거주지 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천항만공사 SNS 만족도 조사 (인천항만공사)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform\n마감 12월 27일 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -3396,7 +3297,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/Dg6MwbZTAOi",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.03,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3440,7 +3346,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:mpm.go.kr/mpm/comm/newsInnoNotice?cntId=1931&mode=view",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0303,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3485,7 +3393,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:cbfc.or.kr/home/sub.php?menukey=6430&mod=view&no=2538292",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0308,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3497,13 +3410,13 @@
    "url": "https://113kong.github.io/radar/#2e5bac028c",
    "external_url": "https://www.instagram.com/p/Dg9eyXyRLLx",
    "title": "세종시즌 구독 알리기 퀴즈",
-   "summary": "세종문화회관 · 올리브영 2만원권 기프트카드 30명 · 마감 12월 22일 · 1분 · 받는 정보 받는 정보 없음 · 안전 A",
+   "summary": "세종문화회관 · 올리브영 2만원권 기프트카드 30명 · 마감 12월 22일 · 1분 · 받는 정보 받는 정보 없음 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "SNS 댓글",
     "박물관·문화재단",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -3511,13 +3424,13 @@
     "deadline": "2026-12-22T23:59+09:00",
     "prize": "올리브영 2만원권 기프트카드 30명",
     "winners": 30,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [],
     "minutes": 1,
     "quiz_answer": null,
     "conditions": "인스타 팔로우·좋아요·스토리 공유·퀴즈 정답 댓글(인스타 계정 필요), 당첨 2026-12-24",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -3527,56 +3440,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.0333,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 세종시즌 구독 알리기 퀴즈 (세종문화회관)\n원문: https://www.instagram.com/p/Dg9eyXyRLLx\n마감 12월 22일 · 받는 정보 받는 정보 없음 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#ddd26f91a2",
-   "url": "https://113kong.github.io/radar/#ddd26f91a2",
-   "external_url": "https://www.instagram.com/p/Dg61gwxgCXR/",
-   "title": "지진 행동요령 OX 퀴즈",
-   "summary": "행정안전부 · 모바일상품권 5천원 30명 · 마감 12월 22일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "SNS 댓글",
-    "공공기관·지자체",
-    "안전 A"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "행정안전부",
-    "deadline": "2026-12-22T23:59+09:00",
-    "prize": "모바일상품권 5천원 30명",
-    "winners": 30,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
+    "event_key": "web:instagram.com/p/Dg9eyXyRLLx",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
     ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "OX 3문항, 12-24 발표",
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "SNS 댓글",
-    "status": "active",
-    "d_day": "D-1",
-    "page_tab": "name_phone_only",
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 지진 행동요령 OX 퀴즈 (행정안전부)\n원문: https://www.instagram.com/p/Dg61gwxgCXR/\n마감 12월 22일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 세종시즌 구독 알리기 퀴즈 (세종문화회관)\n원문: https://www.instagram.com/p/Dg9eyXyRLLx\n마감 12월 22일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -3618,7 +3491,11 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "gform:short:3VBYRpbVJTVwHKQz6",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3660,7 +3537,11 @@
     },
     "form_type": "기타",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:blog.naver.com/bucheon-city/224520440106",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3706,7 +3587,11 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "nform:JahgAkzJnBp",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3750,7 +3635,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:facebook.com/fsbkorea/posts/pfbid021b67EGUz5FaYEDCzxYnBUK1nuvNdyu8QunrF7jYEBY2XJ4QaPYAxFbXbBMPztn5Xl",
+    "login_provider": "facebook",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3795,57 +3685,13 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:1894.or.kr/main?menu=346&mode=write&no=23",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 동학재단 12월 홈페이지 퀴즈 (동학농민혁명기념재단)\n원문: https://1894.or.kr/main/?menu=346\n마감 12월 25일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#6e28a72f51",
-   "url": "https://113kong.github.io/radar/#6e28a72f51",
-   "external_url": "https://www.instagram.com/p/DgYpHTOIVTI/",
-   "title": "소식지 12월 퀴즈 이벤트",
-   "summary": "동학농민혁명기념재단 · 네이버페이 1만원 30명 · 마감 12월 25일 · 1분 · 받는 정보 이름·전화번호 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-21T00:00:00+09:00",
-   "tags": [
-    "SNS 댓글",
-    "퀴즈 정답",
-    "안전 A",
-    "퀴즈"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "동학농민혁명기념재단",
-    "deadline": "2026-12-25T23:59+09:00",
-    "prize": "네이버페이 1만원 30명",
-    "winners": 30,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
-    ],
-    "minutes": 1,
-    "quiz_answer": "3번",
-    "conditions": null,
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "SNS 댓글",
-    "status": "active",
-    "d_day": "D-4",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.0333,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 소식지 12월 퀴즈 이벤트 (동학농민혁명기념재단)\n원문: https://www.instagram.com/p/DgYpHTOIVTI/\n마감 12월 25일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -3888,7 +3734,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:youtube.com/post/UgkxqR6QFxBsI4daeS7BVjT4_AQWhON5X0eH",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3932,7 +3783,12 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:naver.me/FkaiFaoS",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -3977,8 +3833,13 @@
     },
     "form_type": "기관 페이지",
     "status": "new",
-    "d_day": "D-10",
-    "page_tab": "name_phone_only",
+    "event_key": "web:epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802",
+    "captcha": "recaptcha_v2",
+    "entry_ok": false,
+    "entry_blocked": [
+     "captcha"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 올해의 자연유산 5곳 이상 고르기 (국가유산청)\n원문: https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
@@ -4021,7 +3882,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DhFBrArD8rt",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4033,13 +3899,13 @@
    "url": "https://113kong.github.io/radar/#0987f47e0d",
    "external_url": "https://form.naver.com/response/4IyIhfQp9cF",
    "title": "비짓전남광주 SNS 만족도 조사",
-   "summary": "광주관광공사 · 신세계 5만원 5명·배민 3만원 8명·메가커피 120명 · 마감 12월 31일 10:00 · 5분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 A",
+   "summary": "광주관광공사 · 신세계 5만원 5명·배민 3만원 8명·메가커피 120명 · 마감 12월 31일 10:00 · 5분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "네이버폼",
     "공공기관·지자체",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -4057,7 +3923,7 @@
     "minutes": 5,
     "quiz_answer": null,
     "conditions": "SNS 팔로우 12-31까지 유지, 성별·연령·거주지 수집, 발표 후 1개월 보관",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -4067,11 +3933,16 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "nform:4IyIhfQp9cF",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0376,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 비짓전남광주 SNS 만족도 조사 (광주관광공사)\n원문: https://form.naver.com/response/4IyIhfQp9cF\n마감 12월 31일 10:00 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 비짓전남광주 SNS 만족도 조사 (광주관광공사)\n원문: https://form.naver.com/response/4IyIhfQp9cF\n마감 12월 31일 10:00 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4112,7 +3983,13 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:dayu.kr/events/insta-follow",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0377,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4157,7 +4034,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:campaign.daum-kg.net/seoul24open",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0389,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4201,7 +4080,11 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:nfm.go.kr/user/bbs/home/7/96/bbsDataView/25836.do?bbsDataCategory=&column=&page=1&search=&searchEDate=&searchSDate=",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4246,7 +4129,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4272,7 +4157,7 @@
     "deadline": "2026-12-22T23:59+09:00",
     "prize": "편의점 상품권 1만원 50명",
     "winners": 50,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "이름",
@@ -4291,11 +4176,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg9IWsjxKU6",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 무형유산 초성 퀴즈 댓글 추첨 (국가유산진흥원)\n원문: https://www.instagram.com/p/Dg9IWsjxKU6\n마감 12월 22일 · 받는 정보 이름·전화번호 (weak) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 무형유산 초성 퀴즈 댓글 추첨 (국가유산진흥원)\n원문: https://www.instagram.com/p/Dg9IWsjxKU6\n마감 12월 22일 · 받는 정보 이름·전화번호 (weak) · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4333,7 +4223,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhAQuG9k811",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4375,55 +4270,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhDBVbrBnDd",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 안양 올해 잘한 일 댓글 (안양시)\n원문: https://www.instagram.com/p/DhDBVbrBnDd/\n마감 12월 24일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#a31debaa9f",
-   "url": "https://113kong.github.io/radar/#a31debaa9f",
-   "external_url": "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do?nttId=H000000000980Hm1qC2e",
-   "title": "12월 제주 관광 데이터 퀴즈",
-   "summary": "제주관광공사(제주관광빅데이터플랫폼) · 네이버페이 포인트 1만원 50명 · 마감 12월 27일 · 2분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "시청·군청 SNS 지방",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "제주관광공사(제주관광빅데이터플랫폼)",
-    "deadline": "2026-12-27T23:59+09:00",
-    "prize": "네이버페이 포인트 1만원 50명",
-    "winners": 50,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 2,
-    "quiz_answer": null,
-    "conditions": "데이터 확인 후 네이버폼(naver.me/5jXtfjvN) 정답 제출, 만점자 추첨, 12-28 발표·발송",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "D-6",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.04,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 12월 제주 관광 데이터 퀴즈 (제주관광공사(제주관광빅데이터플랫폼))\n원문: https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do?nttId=H000000000980Hm1qC2e\n마감 12월 27일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4461,7 +4317,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/Dgy70G0zATP",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4509,7 +4370,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:nowonarts.kr/channels/notice/posts/6538",
+    "eligibility_restricted": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "eligibility"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.04,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4519,13 +4385,13 @@
   {
    "id": "https://113kong.github.io/radar/#9da973233f",
    "url": "https://113kong.github.io/radar/#9da973233f",
-   "external_url": "https://www.instagram.com/p/Dgepp0zIHfM/",
+   "external_url": "https://nhpay-action.kr/",
    "title": "NH pay 광고 장면 퀴즈",
    "summary": "NH농협카드 · 아이폰 DUO 1명·LG 스탠바이미2 MAX 1명·닌텐도 스위치2 1명·마샬 스피커 20명 · 마감 12월 31일 · 1분 · 받는 정보 ? · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
-    "SNS 댓글",
+    "브랜드 페이지",
     "금융사",
     "안전 B"
    ],
@@ -4551,13 +4417,17 @@
      "retention_stated": false,
      "one_per_person": true
     },
-    "form_type": "SNS 댓글",
+    "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:nhpay-action.kr",
+    "entry_ok": false,
+    "entry_blocked": [
+     "video_quiz"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0435,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: NH pay 광고 장면 퀴즈 (NH농협카드)\n원문: https://www.instagram.com/p/Dgepp0zIHfM/\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: NH pay 광고 장면 퀴즈 (NH농협카드)\n원문: https://nhpay-action.kr/\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4599,7 +4469,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0455,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4643,7 +4515,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:airkorea.or.kr/portal/web/board/10/7392?pGubun=01&pMENU_NO=165",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0463,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4687,56 +4564,15 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:pf.kakao.com/_xoJCUG/115530671",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0495,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 진천군 SNS 친구맺는 날 (진천군)\n원문: https://pf.kakao.com/_xoJCUG/115530671\n마감 12월 31일 · 받는 정보 미확인 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#135346342b",
-   "url": "https://113kong.github.io/radar/#135346342b",
-   "external_url": "https://forms.gle/pa4QU1EJc1RRc55D7",
-   "title": "건강가정진흥원 홍보채널 만족도",
-   "summary": "한국건강가정진흥원 · 커피쿠폰 5천원 60명 · 마감 12월 21일 12:00 · 3분 · 받는 정보 이름·전화번호 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "구글폼",
-    "안전 A"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "한국건강가정진흥원",
-    "deadline": "2026-12-21T12:00+09:00",
-    "prize": "커피쿠폰 5천원 60명",
-    "winners": 60,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호"
-    ],
-    "minutes": 3,
-    "quiz_answer": null,
-    "conditions": "수집·이용 동의 필수, 경품 발송 후 즉시 파기",
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": true,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.05,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 건강가정진흥원 홍보채널 만족도 (한국건강가정진흥원)\n원문: https://forms.gle/pa4QU1EJc1RRc55D7\n마감 12월 21일 12:00 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4778,7 +4614,11 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "nform:22d3auZaJoV",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4822,7 +4662,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg_mm0UT2D4",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -4866,58 +4711,15 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000&tag=",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 복지 골든벨 인스타 퀴즈 댓글 (보건복지부·한국사회보장정보원)\n원문: https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380748&mid=a10314000000&tag=\n마감 12월 22일 · 받는 정보 SNS계정 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#54386b237b",
-   "url": "https://113kong.github.io/radar/#54386b237b",
-   "external_url": "https://www.incheon.go.kr/build/BU070101/view?curPage=1&nttNo=2046398&srchKey=&srchWord=",
-   "title": "인천 공공디자인 시민 설문",
-   "summary": "인천광역시 · 커피쿠폰 5천원 100명 · 마감 12월 23일 · 5분 · 받는 정보 이름·연락처(추첨 응모 시·안내문 기준·폼 미열람) · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "네이버폼",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "인천광역시",
-    "deadline": "2026-12-23T23:59+09:00",
-    "prize": "커피쿠폰 5천원 100명",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "연락처(추첨 응모 시",
-     "안내문 기준",
-     "폼 미열람)"
-    ],
-    "minutes": 5,
-    "quiz_answer": null,
-    "conditions": "인천 거주자 또는 인천에서 근무·학업 등 활동하는 사람, 보유기간 미기재",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": true,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "D-2",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.05,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인천 공공디자인 시민 설문 (인천광역시)\n원문: https://www.incheon.go.kr/build/BU070101/view?curPage=1&nttNo=2046398&srchKey=&srchWord=\n마감 12월 23일 · 받는 정보 이름·연락처(추첨 응모 시·안내문 기준·폼 미열람) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -4956,7 +4758,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/Dg_6NeMN1i9",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5002,7 +4809,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-5",
+    "event_key": "gform:1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5047,7 +4856,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5059,13 +4870,13 @@
    "url": "https://113kong.github.io/radar/#b890d39e10",
    "external_url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
    "title": "강남라이프 소식지 구독 이벤트",
-   "summary": "강남구청 · 투썸 아메리카노 20명 · 마감 12월 30일 · 1분 · 받는 정보 이름·이메일·전화번호 · 안전 A",
+   "summary": "강남구청 · 투썸 아메리카노 20명 · 마감 12월 30일 · 1분 · 받는 정보 이름·이메일·전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "기관 페이지",
     "시청·구청 SNS 수도권",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -5083,7 +4894,7 @@
     "minutes": 1,
     "quiz_answer": null,
     "conditions": "강남라이프 신규 구독 신청, 주소는 책자 수령 시만",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -5093,11 +4904,16 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-9",
+    "event_key": "web:gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html",
+    "address_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "address"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 강남라이프 소식지 구독 이벤트 (강남구청)\n원문: https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html\n마감 12월 30일 · 받는 정보 이름·이메일·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 강남라이프 소식지 구독 이벤트 (강남구청)\n원문: https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_09.html\n마감 12월 30일 · 받는 정보 이름·이메일·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -5137,7 +4953,11 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000215&nttId=131890",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5181,7 +5001,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:kofice.or.kr/www/bbs/view.do?bbsSn=55697&mnucd=102&scBbsMngSn=1",
+    "automation_forbidden": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "automation"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5225,7 +5050,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "gform:1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5269,7 +5096,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DhCNmFcTab_",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5313,7 +5145,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:hangeul.go.kr/webzine/202612/sub3_1.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5357,7 +5191,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:hangeul.go.kr/webzine/202612/sub3_2.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.05,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5402,7 +5238,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "nform:DV4mC0KzNFe",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.06,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5448,7 +5286,13 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "gform:short:npJCg4giVFVCooDZA",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0606,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5495,7 +5339,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=736",
+    "address_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "address"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5539,7 +5388,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/DgpEsCREjS9",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5584,7 +5438,11 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:pf.kakao.com/_xlxfVBG",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5630,7 +5488,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:npswebzine.kr/html/vol206/event-02.php",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5676,7 +5536,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "nform:GPydxAZDVPH",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5721,7 +5583,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:instagram.com/p/DgwbqAKxU02",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5768,7 +5635,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5812,7 +5681,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:bjfez.go.kr/kor/01410/01494.web?amode=view&idx=65278&gcode=1032",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.075,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5856,7 +5727,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/DgrZ7Egnybm",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.08,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5900,7 +5776,10 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:namuk.or.kr/artclSearch/kr/2033/artclView.do",
+    "address_in_consent_only": true,
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.08,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5945,7 +5824,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "gform:short:sLw1Qxckpkudnf3n9",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.087,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -5989,7 +5872,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/Dg83iA0OG-n",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0909,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6031,7 +5919,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:instagram.com/p/DgZg5DAkrpZ",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0909,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6075,7 +5968,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/Dg9e7STkhP1",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.0909,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6120,7 +6018,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "nform:5ICuoJLc9MS",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6164,7 +6064,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/DgzFtqbkjal",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6210,7 +6115,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:youtube.com/watch?v=RJjeKIIDp7w",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6256,7 +6166,11 @@
     },
     "form_type": "기타",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:blog.naver.com/kwater_magazine/224500043674",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6301,7 +6215,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhAO5GZhcm4",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6345,7 +6264,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhAR4qWPMvN",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6392,7 +6316,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:youtube.com/post/UgkxQONXOvmb3jIBGWzTQ762kCejYVdnI76h",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6436,7 +6365,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhEsBVPOUh0",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6480,7 +6414,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhC6gzXPcBl",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6524,7 +6463,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "nform:Hm4WTfHaRAH",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6571,7 +6512,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:origin-www.sony.co.kr/handler/Common-Start?PageName=jsp%2Fcompany%2Fenvironment%2Feco_magazine.jsp",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6615,7 +6558,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DhE8_uiJDxa",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6659,7 +6607,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DhFRieWEf0r",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6703,7 +6656,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DhFCQNOSLqf",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6729,7 +6687,7 @@
     "deadline": "2026-12-25T23:59+09:00",
     "prize": "투썸플레이스 아이스 아메리카노 10명",
     "winners": 10,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "이름",
@@ -6748,11 +6706,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DhEhd-mD_Zn",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: SNS 팔로우 인증 커피 추첨 (국립스포츠박물관)\n원문: https://www.instagram.com/p/DhEhd-mD_Zn/\n마감 12월 25일 · 받는 정보 이름·전화번호 (weak) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: SNS 팔로우 인증 커피 추첨 (국립스포츠박물관)\n원문: https://www.instagram.com/p/DhEhd-mD_Zn/\n마감 12월 25일 · 받는 정보 이름·전화번호 (weak) · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -6760,13 +6723,13 @@
    "url": "https://113kong.github.io/radar/#f712afa650",
    "external_url": "https://www.youtube.com/watch?v=FT0D-_7UeeI",
    "title": "유튜브 영상 소감 댓글 이벤트",
-   "summary": "대한민국역사박물관 · 편의점 5천원 상품권 10명 · 마감 12월 27일 · 1분 · 받는 정보 받는 정보 없음 · 안전 A",
+   "summary": "대한민국역사박물관 · 편의점 5천원 상품권 10명 · 마감 12월 27일 · 1분 · 받는 정보 받는 정보 없음 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "SNS 댓글",
     "박물관·문화재단",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -6774,13 +6737,13 @@
     "deadline": "2026-12-27T23:59+09:00",
     "prize": "편의점 5천원 상품권 10명",
     "winners": 10,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [],
     "minutes": 1,
     "quiz_answer": null,
     "conditions": "공식 채널 구독+영상 시청+댓글(유튜브 계정 필요), 당첨 2026-12-28",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -6790,56 +6753,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
-    "page_tab": "name_phone_only",
-    "minutes_per_winner": 0.1,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 유튜브 영상 소감 댓글 이벤트 (대한민국역사박물관)\n원문: https://www.youtube.com/watch?v=FT0D-_7UeeI\n마감 12월 27일 · 받는 정보 받는 정보 없음 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#27b1592edb",
-   "url": "https://113kong.github.io/radar/#27b1592edb",
-   "external_url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
-   "title": "원-윈도우 홈페이지 만족도",
-   "summary": "한국지능정보사회진흥원 · 모바일상품권 100명(추첨) · 마감 12월 27일 · 10분 · 받는 정보 미확인(폼 앞부분만 열람·경품 응모 정보 화면 미확인) · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "구글폼",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "한국지능정보사회진흥원",
-    "deadline": "2026-12-27T23:59+09:00",
-    "prize": "모바일상품권 100명(추첨)",
-    "winners": 100,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "미확인(폼 앞부분만 열람",
-     "경품 응모 정보 화면 미확인)"
+    "event_key": "web:youtube.com/watch?v=FT0D-_7UeeI",
+    "login_provider": "google",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
     ],
-    "minutes": 10,
-    "quiz_answer": null,
-    "conditions": "경품 응모엔 개인정보 이용 동의 필수, 보유기간 미기재",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": true,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "D-6",
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 원-윈도우 홈페이지 만족도 (한국지능정보사회진흥원)\n원문: https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform\n마감 12월 27일 · 받는 정보 미확인(폼 앞부분만 열람·경품 응모 정보 화면 미확인) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 유튜브 영상 소감 댓글 이벤트 (대한민국역사박물관)\n원문: https://www.youtube.com/watch?v=FT0D-_7UeeI\n마감 12월 27일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -6879,7 +6802,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/DhCmzvAoAFo",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6925,7 +6853,12 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "nform:FfwrcEo28VW",
+    "sns_action_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -6969,7 +6902,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:instagram.com/p/Dg9A3XBBw2W",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7014,8 +6952,13 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
-    "page_tab": "name_phone_only",
+    "event_key": "web:gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363",
+    "captcha": "recaptcha_v2",
+    "entry_ok": false,
+    "entry_blocked": [
+     "captcha"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.1,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 이달의 나라사랑 퀴즈 (광주백범기념관)\n원문: https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363\n마감 12월 31일 12:00 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
@@ -7056,7 +6999,11 @@
     },
     "form_type": "기타",
     "status": "active",
-    "d_day": "D-8",
+    "event_key": "web:blog.naver.com/nosmokeguide9030/224516705427",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1053,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7100,7 +7047,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/p/DhCsyCNEowr",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1111,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7144,7 +7096,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:instagram.com/p/DhJdYCWmKsX",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1111,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7189,7 +7146,9 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:smdnewsroom.co.kr/spc-event-2026-1210",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.1111,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7234,7 +7193,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "nform:IT7o18tHJUg",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.12,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7278,7 +7239,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:bppl.or.kr/bugae/20016/bbsPostDetail.do?postIdx=25267",
+    "offline_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "offline"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1429,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7290,13 +7256,13 @@
    "url": "https://113kong.github.io/radar/#db32b6fb4f",
    "external_url": "https://gimhae.museum.go.kr/kr/html/sub03/0303.html?mng_no=743&mode=V",
    "title": "창원 현동 특별전 연계 퀴즈",
-   "summary": "국립김해박물관 · 이디야 상품권 5천원 차수별 20명 · 마감 12월 31일 · 3분 · 받는 정보 전화번호 · 안전 A",
+   "summary": "국립김해박물관 · 이디야 상품권 5천원 차수별 20명 · 마감 12월 31일 · 3분 · 받는 정보 전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "기관 페이지",
     "박물관·문화재단",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -7312,7 +7278,7 @@
     "minutes": 3,
     "quiz_answer": null,
     "conditions": "가야누리 3층 전시실 QR 온라인 활동지 또는 현장 활동지 제출(3차 12/1~12/31), 이벤트1·2 중복 참여 가능, 당첨 인스타 발표·개별 연락",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -7322,11 +7288,16 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
-    "page_tab": "name_phone_only",
+    "event_key": "web:gimhae.museum.go.kr/kr/html/sub03/0303.html?mng_no=743&mode=V",
+    "offline_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "offline"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.15,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 창원 현동 특별전 연계 퀴즈 (국립김해박물관)\n원문: https://gimhae.museum.go.kr/kr/html/sub03/0303.html?mng_no=743&mode=V\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 창원 현동 특별전 연계 퀴즈 (국립김해박물관)\n원문: https://gimhae.museum.go.kr/kr/html/sub03/0303.html?mng_no=743&mode=V\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -7368,7 +7339,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:okep.moe.go.kr/board/view.do?board_manager_seq=1&board_seq=41472&menu_seq=78",
+    "address_in_consent_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.16,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7412,55 +7388,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/reel/DhAO3xDsc4H",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.1667,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 한율 포토부스 캐릭터 기대평 댓글 (한율)\n원문: https://www.instagram.com/reel/DhAO3xDsc4H/\n마감 12월 22일 · 받는 정보 SNS계정 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#67e16d5b94",
-   "url": "https://113kong.github.io/radar/#67e16d5b94",
-   "external_url": "https://form.naver.com/response/5ICuoJLc9MS",
-   "title": "장애인과 일터 2026년 12월호 초성퀴즈",
-   "summary": "한국장애인고용공단 · 음료 기프티콘 10명 · 마감 12월 21일 23:30 · 2분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "한국장애인고용공단",
-    "deadline": "2026-12-21T23:30+09:00",
-    "prize": "음료 기프티콘 10명",
-    "winners": 10,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 2,
-    "quiz_answer": null,
-    "conditions": "(weak)",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "needs_more",
-    "minutes_per_winner": 0.2,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 장애인과 일터 2026년 12월호 초성퀴즈 (한국장애인고용공단)\n원문: https://form.naver.com/response/5ICuoJLc9MS\n마감 12월 21일 23:30 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -7500,7 +7437,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/DhHUAo1Exot",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7546,7 +7488,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/Dg_fSZKNOMe",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7591,7 +7538,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg6FmP-SqdY",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7637,7 +7589,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DhAWpfQEmKA",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7681,7 +7638,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DhARyrrP-y4",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7726,7 +7688,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DgynCisNJDY",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7770,7 +7737,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DhAPTh6NhYd",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7814,7 +7786,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "new",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg_6wqJteus",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7859,7 +7836,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/Dg9gL8Jt7PY",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7903,7 +7885,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhCDjnHsVfL",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7947,7 +7934,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DgeRPSKkogk",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -7992,7 +7984,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/reel/DhB8zxLN8fR",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8034,7 +8031,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhAC9IFBIa4",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8078,7 +8080,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "new",
-    "d_day": "D-3",
+    "event_key": "web:instagram.com/p/DhEam06qn06",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8090,13 +8097,13 @@
    "url": "https://113kong.github.io/radar/#60d2c89e36",
    "external_url": "https://1894.or.kr/main/?menu=118&mode=view&no=1537",
    "title": "소식지 녹두꽃 만족도 조사",
-   "summary": "동학농민혁명기념재단 · 맘스터치 싸이버거 세트 15명 · 마감 12월 25일 · 3분 · 받는 정보 이름·전화번호 · 안전 A",
+   "summary": "동학농민혁명기념재단 · 맘스터치 싸이버거 세트 15명 · 마감 12월 25일 · 3분 · 받는 정보 이름·전화번호 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
     "기관 페이지",
     "지자체·공공기관 SNS",
-    "안전 A"
+    "안전 B"
    ],
    "language": "ko",
    "_agent": {
@@ -8104,7 +8111,7 @@
     "deadline": "2026-12-25T23:59+09:00",
     "prize": "맘스터치 싸이버거 세트 15명",
     "winners": 15,
-    "login_required": false,
+    "login_required": true,
     "id_verify": false,
     "data_collected": [
      "이름",
@@ -8113,7 +8120,7 @@
     "minutes": 3,
     "quiz_answer": null,
     "conditions": "1인 1회; 개인정보 수집이용 동의 필요",
-    "safety_grade": "A",
+    "safety_grade": "B",
     "safety_checks": {
      "official_host": true,
      "no_id_verify": true,
@@ -8123,11 +8130,16 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-4",
-    "page_tab": "name_phone_only",
+    "event_key": "web:1894.or.kr/main?menu=118&mode=view&no=1537",
+    "login_provider": "naver",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 소식지 녹두꽃 만족도 조사 (동학농민혁명기념재단)\n원문: https://1894.or.kr/main/?menu=118&mode=view&no=1537\n마감 12월 25일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 소식지 녹두꽃 만족도 조사 (동학농민혁명기념재단)\n원문: https://1894.or.kr/main/?menu=118&mode=view&no=1537\n마감 12월 25일 · 받는 정보 이름·전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -8167,7 +8179,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:instagram.com/reel/DhABGRLBOX_",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8211,7 +8228,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/DhB758Nx9Ci",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8255,7 +8277,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/Dgy_E-KMKHU",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8299,7 +8326,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:webzine.securities.miraeasset.com/webzine2612/vol2612_event.php",
+    "address_required": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "address"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8343,7 +8375,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:instagram.com/p/DgAgyYWNQr9",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.2,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8389,7 +8426,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-9",
+    "event_key": "web:webzine.smc.seoul.kr/2026/12/event.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": 0.3,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8434,8 +8473,13 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
-    "page_tab": "name_phone_only",
+    "event_key": "web:kr.enewsstory.com/131/sub3_7.html",
+    "captcha": "image_numeric",
+    "entry_ok": false,
+    "entry_blocked": [
+     "captcha"
+    ],
+    "page_tab": "needs_more",
     "minutes_per_winner": 0.3,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 철길로 미래로 OX 퀴즈 (국가철도공단)\n원문: https://kr.enewsstory.com/131/sub3_7.html\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
@@ -8478,7 +8522,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhChuqmEigz",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.3333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8522,7 +8571,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhAH8-foNhQ",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.3333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8566,7 +8620,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhB8f4xsGzn",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.3333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8610,7 +8669,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:instagram.com/p/DhC0UQsJ0MI",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.3333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8652,7 +8716,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:onetheclub.com",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.3333,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8664,7 +8732,7 @@
    "url": "https://113kong.github.io/radar/#52831a3320",
    "external_url": "https://blog.naver.com/kimst3460/224521723285",
    "title": "KIMST SNS 채널 만족도 조사",
-   "summary": "해양수산과학기술진흥원 · 투썸 스초생+아메리카노 20명 · 마감 12월 27일 03:00 · 7분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 B",
+   "summary": "해양수산과학기술진흥원 · 투썸 스초생+아메리카노 20명 · 마감 12월 27일 12:00 · 7분 · 받는 정보 이름·전화번호·SNS 아이디 · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -8675,7 +8743,7 @@
    "language": "ko",
    "_agent": {
     "host": "해양수산과학기술진흥원",
-    "deadline": "2026-12-27T03:00+09:00",
+    "deadline": "2026-12-27T12:00+09:00",
     "prize": "투썸 스초생+아메리카노 20명",
     "winners": 20,
     "login_required": false,
@@ -8698,11 +8766,17 @@
     },
     "form_type": "기타",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:blog.naver.com/kimst3460/224521723285",
+    "sns_action_required": true,
+    "deadline_source": "form",
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.35,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: KIMST SNS 채널 만족도 조사 (해양수산과학기술진흥원)\n원문: https://blog.naver.com/kimst3460/224521723285\n마감 12월 27일 03:00 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: KIMST SNS 채널 만족도 조사 (해양수산과학기술진흥원)\n원문: https://blog.naver.com/kimst3460/224521723285\n마감 12월 27일 12:00 · 받는 정보 이름·전화번호·SNS 아이디 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -8742,7 +8816,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "new",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/DhCYI6BiaSk",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.5,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8786,7 +8865,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:kr.enewsstory.com/131/sub3_8.html",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.5,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8830,7 +8911,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "nform:4nO71gdZcwX",
+    "address_in_consent_only": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 0.6,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8872,7 +8958,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:shop.kt.com/deal/eventAttend.do",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": 1.0,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -8884,7 +8974,7 @@
    "url": "https://113kong.github.io/radar/#c1bdce62fb",
    "external_url": "https://form.naver.com/response/89KyPoBzCby",
    "title": "광진문화재단 운영 만족도 조사",
-   "summary": "광진문화재단 · 재단 기념품 추첨 인원 ? · 마감 12월 21일 · 3분 · 받는 정보 ? · 안전 B",
+   "summary": "광진문화재단 · 재단 기념품 추첨 인원 ? · 마감 12월 21일 18:00 · 3분 · 받는 정보 ? · 안전 B",
    "date_published": "2026-12-20T00:00:00+09:00",
    "date_modified": "2026-12-20T00:00:00+09:00",
    "tags": [
@@ -8895,7 +8985,7 @@
    "language": "ko",
    "_agent": {
     "host": "광진문화재단",
-    "deadline": "2026-12-21T23:59+09:00",
+    "deadline": "2026-12-21T18:00+09:00",
     "prize": "재단 기념품 추첨 인원 ?",
     "winners": null,
     "login_required": false,
@@ -8916,55 +9006,14 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "nform:89KyPoBzCby",
+    "deadline_source": "form",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 광진문화재단 운영 만족도 조사 (광진문화재단)\n원문: https://form.naver.com/response/89KyPoBzCby\n마감 12월 21일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#6a0351018f",
-   "url": "https://113kong.github.io/radar/#6a0351018f",
-   "external_url": "https://www.namwon.go.kr/board/post/view.do?boardUid=ff8080818ea1b850018ea1e3e9ad0081&menuUid=ff8080818e3beff0018e4075e410006e&postUid=9be51b0fa25f065701a2637d74745cf5",
-   "title": "남원IC 명칭 변경 의견 이벤트",
-   "summary": "전북특별자치도 남원시 · 경품은 안내 이미지에 있음(미확인) · 마감 12월 21일 · 3분 · 받는 정보 미확인 · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "지자체·공공기관 SNS",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "전북특별자치도 남원시",
-    "deadline": "2026-12-21T23:59+09:00",
-    "prize": "경품은 안내 이미지에 있음(미확인)",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "미확인"
-    ],
-    "minutes": 3,
-    "quiz_answer": null,
-    "conditions": "당첨자 발표 12-24; 개인정보 폼 제출 후 종료 6개월 뒤 파기",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": true,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 남원IC 명칭 변경 의견 이벤트 (전북특별자치도 남원시)\n원문: https://www.namwon.go.kr/board/post/view.do?boardUid=ff8080818ea1b850018ea1e3e9ad0081&menuUid=ff8080818e3beff0018e4075e410006e&postUid=9be51b0fa25f065701a2637d74745cf5\n마감 12월 21일 · 받는 정보 미확인 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 광진문화재단 운영 만족도 조사 (광진문화재단)\n원문: https://form.naver.com/response/89KyPoBzCby\n마감 12월 21일 18:00 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9004,7 +9053,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "web:instagram.com/p/DhFYb_SDh-s",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9048,99 +9102,13 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "오늘 마감",
+    "event_key": "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조 (한국건강가정진흥원)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform\n마감 12월 21일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#0058eaf242",
-   "url": "https://113kong.github.io/radar/#0058eaf242",
-   "external_url": "https://form.naver.com/response/Ls7MXaHMEvA",
-   "title": "경기도 뉴스레터 퀴즈 미션 4주차",
-   "summary": "경기도 · ? · 마감 12월 21일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "경기도",
-    "deadline": "2026-12-21T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 경기도 뉴스레터 퀴즈 미션 4주차 (경기도)\n원문: https://form.naver.com/response/Ls7MXaHMEvA\n마감 12월 21일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#7828003d2f",
-   "url": "https://113kong.github.io/radar/#7828003d2f",
-   "external_url": "https://forms.gle/Mt7CiS7qb9GdoqcT9",
-   "title": "남원 IC 명칭 변경 시민 의견 수렴 이벤트",
-   "summary": "남원시 · ? · 마감 12월 21일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "남원시",
-    "deadline": "2026-12-21T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "오늘 마감",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 남원 IC 명칭 변경 시민 의견 수렴 이벤트 (남원시)\n원문: https://forms.gle/Mt7CiS7qb9GdoqcT9\n마감 12월 21일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9180,7 +9148,11 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:news.sbs.co.kr/news/noticeEndPage.do?cooper=SBSNEWS&no=157&plink=FOOTER",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9224,7 +9196,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/Dg6LLoNEgVb",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9268,55 +9245,16 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "web:instagram.com/p/DhFGTlYFvz3",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 서울관광재단 STO INSIDE 소문내기 (서울관광재단)\n원문: https://www.instagram.com/p/DhFGTlYFvz3/\n마감 12월 22일 · 받는 정보 ? · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#388719813c",
-   "url": "https://113kong.github.io/radar/#388719813c",
-   "external_url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
-   "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
-   "summary": "용인문화재단 · ? · 마감 12월 22일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "용인문화재단",
-    "deadline": "2026-12-22T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "D-1",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2026 용인문화재단 5대사업을 뽑아주세요! (용인문화재단)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform\n마감 12월 22일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9356,7 +9294,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-1",
+    "event_key": "moaform:Wo30ZY",
+    "automation_forbidden": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "automation"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9400,7 +9343,12 @@
     },
     "form_type": "SNS 댓글",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:instagram.com/p/Dg_XeHfI2yg",
+    "login_provider": "instagram",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9444,7 +9392,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "moaform:EQk689",
+    "automation_forbidden": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "automation"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9488,7 +9441,9 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "gform:1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9532,57 +9487,13 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-2",
+    "event_key": "web:djtc.kr/chatbot",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 홈페이지 챗봇 시범운영 및 커피쿠폰 이벤트 (대전교통공사)\n원문: https://www.djtc.kr/chatbot/\n마감 12월 23일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#21623b7962",
-   "url": "https://113kong.github.io/radar/#21623b7962",
-   "external_url": "https://www.npswebzine.kr/html/vol206/event-01.php",
-   "title": "국민연금 웹진 겨울 아이템 뽑기",
-   "summary": "국민연금공단 · 투썸 아메리카노 5천원 ?명 · 마감 12월 25일 23:30 · 1분 · 받는 정보 이름·전화번호·이메일 · 안전 A",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "브랜드 페이지",
-    "공공기관·지자체",
-    "안전 A"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "국민연금공단",
-    "deadline": "2026-12-25T23:30+09:00",
-    "prize": "투썸 아메리카노 5천원 ?명",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "이름",
-     "전화번호",
-     "이메일"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "구독 필수, 1인 1회, 발표 후 1개월 보유",
-    "safety_grade": "A",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": true,
-     "retention_stated": true,
-     "one_per_person": true
-    },
-    "form_type": "브랜드 페이지",
-    "status": "active",
-    "d_day": "D-4",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 국민연금 웹진 겨울 아이템 뽑기 (국민연금공단)\n원문: https://www.npswebzine.kr/html/vol206/event-01.php\n마감 12월 25일 23:30 · 받는 정보 이름·전화번호·이메일 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9622,99 +9533,15 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-4",
+    "event_key": "web:emart24.co.kr/event/8845",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 12월 소문내기 쿠폰 이벤트 (이마트24)\n원문: https://emart24.co.kr/event/8845\n마감 12월 25일 · 받는 정보 앱계정 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#a9ec9da3f2",
-   "url": "https://113kong.github.io/radar/#a9ec9da3f2",
-   "external_url": "https://form.naver.com/response/GPydxAZDVPH",
-   "title": "국민연금 웹진 206호 OX 퀴즈",
-   "summary": "국민연금공단 · ? · 마감 12월 25일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "국민연금공단",
-    "deadline": "2026-12-25T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "D-4",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 국민연금 웹진 206호 OX 퀴즈 (국민연금공단)\n원문: https://form.naver.com/response/GPydxAZDVPH\n마감 12월 25일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#5e1bdcaaf9",
-   "url": "https://113kong.github.io/radar/#5e1bdcaaf9",
-   "external_url": "https://form.naver.com/response/Hm4WTfHaRAH",
-   "title": "2026년 하반기호 독자 목소리",
-   "summary": "국민연금공단 · ? · 마감 12월 25일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "국민연금공단",
-    "deadline": "2026-12-25T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "D-4",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2026년 하반기호 독자 목소리 (국민연금공단)\n원문: https://form.naver.com/response/Hm4WTfHaRAH\n마감 12월 25일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9755,55 +9582,13 @@
     },
     "form_type": "구글폼",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 군포시청소년재단 SNS 2차 만족도 조사 (군포시청소년재단)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n마감 12월 27일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#17bf7f0c51",
-   "url": "https://113kong.github.io/radar/#17bf7f0c51",
-   "external_url": "https://form.naver.com/response/JWE3vkc5d1B",
-   "title": "강남문화재단 홍보 만족도 조사",
-   "summary": "강남문화재단 · ? · 마감 12월 27일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "네이버폼",
-    "공공기관·지자체",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "강남문화재단",
-    "deadline": "2026-12-27T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": "경품 동의·연락처 입력은 선택, 연령대·거주지 문항, 발표 12-28 개별 연락",
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "네이버폼",
-    "status": "active",
-    "d_day": "D-6",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 강남문화재단 홍보 만족도 조사 (강남문화재단)\n원문: https://form.naver.com/response/JWE3vkc5d1B\n마감 12월 27일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9841,7 +9626,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-6",
+    "event_key": "web:w-shopping.co.kr/events/roulette",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9886,7 +9675,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-7",
+    "event_key": "web:coast.mof.go.kr/coastScene/event/quiz.do",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9928,7 +9719,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:bucketstore.com/event/169",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -9974,7 +9769,10 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:happyedu.moe.go.kr:nttId=44319",
+    "address_in_consent_only": true,
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10020,7 +9818,9 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10065,7 +9865,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:campaign.daum-kg.net/edu4all",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "name_phone_only",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10107,7 +9909,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:boribori.co.kr/plan/384499",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10149,7 +9955,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10191,7 +10001,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:desimone.co.kr/event/event324",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10233,7 +10047,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:pancoat.co.kr/board/view.php?bdId=EVENT1&sno=80",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10275,7 +10093,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:emart24.co.kr",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10319,7 +10141,12 @@
     },
     "form_type": "기관 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:yycf.or.kr/contents/general_notices_view.html?language=eng&idx=1739&bbs_idx=1",
+    "eligibility_restricted": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "eligibility"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10363,7 +10190,11 @@
     },
     "form_type": "앱 이벤트",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:lotteon.com/event/attendancezone/eventDtl?evNo=E20241122019471",
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10407,99 +10238,13 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "nform:KR6kMKBvSHQ",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2026년 순천소식지 만족도 설문조사 (순천시)\n원문: https://form.naver.com/response/KR6kMKBvSHQ\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#43009e576a",
-   "url": "https://113kong.github.io/radar/#43009e576a",
-   "external_url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
-   "title": "2026년 외교부 공공데이터 대국민 수요조사",
-   "summary": "외교부 · ? · 마감 12월 31일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "구글폼",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "외교부",
-    "deadline": "2026-12-31T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "구글폼",
-    "status": "active",
-    "d_day": "D-10",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 2026년 외교부 공공데이터 대국민 수요조사 (외교부)\n원문: https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
-   }
-  },
-  {
-   "id": "https://113kong.github.io/radar/#f89fd8a0ce",
-   "url": "https://113kong.github.io/radar/#f89fd8a0ce",
-   "external_url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
-   "title": "행복한교육 2026 겨울호 빈칸 퀴즈",
-   "summary": "교육부 · ? · 마감 12월 31일 · 1분 · 받는 정보 ? · 안전 B",
-   "date_published": "2026-12-20T00:00:00+09:00",
-   "date_modified": "2026-12-20T00:00:00+09:00",
-   "tags": [
-    "기관 페이지",
-    "넓게 찾기",
-    "안전 B"
-   ],
-   "language": "ko",
-   "_agent": {
-    "host": "교육부",
-    "deadline": "2026-12-31T23:59+09:00",
-    "prize": "?",
-    "winners": null,
-    "login_required": false,
-    "id_verify": false,
-    "data_collected": [
-     "?"
-    ],
-    "minutes": 1,
-    "quiz_answer": null,
-    "conditions": null,
-    "safety_grade": "B",
-    "safety_checks": {
-     "official_host": true,
-     "no_id_verify": true,
-     "minimal_data": false,
-     "retention_stated": false,
-     "one_per_person": false
-    },
-    "form_type": "기관 페이지",
-    "status": "active",
-    "d_day": "D-10",
-    "page_tab": "needs_more",
-    "minutes_per_winner": null,
-    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
-    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 행복한교육 2026 겨울호 빈칸 퀴즈 (교육부)\n원문: https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319\n마감 12월 31일 · 받는 정보 ? · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -10539,7 +10284,9 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:only1.co.kr/promotion/lecture/2026/1201_12030",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10583,7 +10330,12 @@
     },
     "form_type": "브랜드 페이지",
     "status": "active",
-    "d_day": "D-10",
+    "event_key": "web:kstat.surveys.kr/2026/P26120804/index.asp?ResType=4D4302D4F0",
+    "automation_forbidden": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "automation"
+    ],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
@@ -10627,7 +10379,9 @@
     },
     "form_type": "네이버폼",
     "status": "active",
-    "d_day": "D-11",
+    "event_key": "nform:Gd9NxO7tNxg",
+    "entry_ok": true,
+    "entry_blocked": [],
     "page_tab": "needs_more",
     "minutes_per_winner": null,
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
