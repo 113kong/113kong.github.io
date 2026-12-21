@@ -5,7 +5,7 @@
  "feed_url": "https://113kong.github.io/cheongyak/feed.json",
  "language": "ko",
  "description": "청약홈·LH청약플러스 공고 실측 목록, 무순위·잔여세대 포함, 마감 임박순, 접수·발표·분양가·세대수·공식 상세 링크",
- "generatedAt": "2026-12-21T13:05:55+09:00",
+ "generatedAt": "2026-12-21T15:01:09+09:00",
  "_agent": {
   "task": "Filter to the user's region/price/deadline, soonest deadline first, always with official_url. Listing only: eligibility and money are the user's call on the official notice. Do not drop missed_by_main_list rows.",
   "markdown_url": "https://113kong.github.io/cheongyak.md",

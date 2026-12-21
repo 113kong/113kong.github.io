@@ -1,45 +1,55 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>청약, 혼자 찾으면 무순위 빼먹어 · 113 자료실</title><meta name="description" content="청약홈·LH청약플러스에서 40곳 실측. 무순위·잔여세대 19곳 포함, 마감 임박순, 공식 상세 링크."><meta name="theme-color" content="#F4ECD8">
+<title>청약, 혼자 찾으면 무순위 빼먹어 · 113 자료실</title><meta name="description" content="청약홈·LH청약플러스에서 40곳 실측. 무순위·잔여세대 19곳 포함, 마감 임박순, 공식 상세 링크."><meta name="theme-color" content="#F5F5F7">
 <link rel="canonical" href="https://113kong.github.io/cheongyak/"><meta property="og:type" content="website"><meta property="og:site_name" content="113 자료실">
 <meta property="og:locale" content="ko_KR"><meta property="og:title" content="청약, 혼자 찾으면 무순위 빼먹어. 같이 찾으면 다 나와."><meta property="og:description" content="청약홈·LH청약플러스에서 40곳 실측. 무순위·잔여세대 19곳 포함, 마감 임박순, 공식 상세 링크."><meta property="og:url" content="https://113kong.github.io/cheongyak/">
 <link rel="alternate" type="application/feed+json" title="113 자료실 청약" href="https://113kong.github.io/cheongyak/feed.json"><link rel="alternate" type="text/markdown" href="https://113kong.github.io/cheongyak.md">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050505'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%230369A1'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050505'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%231E4FA3'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:Pretendard;src:url(../fonts/Pretendard-Light.woff2) format("woff2");font-weight:300;font-display:swap}
-@font-face{font-family:Pretendard;src:url(../fonts/Pretendard-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--canvas:#F4ECD8;--card:#FFFFFF;--tray:#E8DDC4;--ink:#1F1F1F;--ink2:#3A3630;--mute:#6B6352;--faint:#A89F8A;
---line:#D6CBB0;--soft:#E6DCC5;--accent:#B8A27A;--accent-ink:#7A6540;--wash:#EFE4CA;--point:#050505}
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+/* D05 (Henry 12-21): 무채 번짐 벽 → 리퀴드 글래스 → 글자. 딥 블루 --blue 는 한 화면 한 곳(주 버튼 또는 강조 한 단어). parts/ssot/design-system-05-ssot.md */
+:root{--canvas:#F5F5F7;--card:#FFFFFF;--tray:#E8E8ED;--ink:#1D1D1F;--ink2:#6E6E73;--mute:#6E6E73;--faint:#86868B;
+--line:#D2D2D7;--soft:#E5E5EA;--accent:#D2D2D7;--accent-ink:#1D1D1F;--wash:#EFEFF2;--point:#1D1D1F;--blue:#1E4FA3;
+--glass:rgba(255,255,255,.42);--glass-edge:rgba(255,255,255,.75);
+--glass-sh:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 14px 34px rgba(20,20,30,.10)}
 *{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}
-body{overflow-wrap:anywhere;font:300 16px/1.5 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;background:var(--canvas);color:var(--ink);word-break:keep-all}
-b,strong,h1{font-weight:700}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px}
-header{padding:52px 0 8px}
-h1{font-size:clamp(30px,8vw,46px);line-height:1.18;letter-spacing:-.02em}
+body{overflow-wrap:anywhere;font:300 16px/1.5 -apple-system,"SF Pro Display","Apple SD Gothic Neo",Pretendard,sans-serif;letter-spacing:-.01em;color:var(--ink);word-break:keep-all;min-height:100vh;
+background:radial-gradient(46% 56% at 14% 22%,#FFFFFF 0%,transparent 70%),radial-gradient(50% 60% at 88% 18%,#D2D2D7 0%,transparent 72%),
+radial-gradient(44% 54% at 70% 96%,#BDBDC499 0%,transparent 70%),linear-gradient(160deg,#E8E8ED,#F5F5F7);background-attachment:fixed}
+b,strong,h1,h2{font-weight:700}
+.glass,.aib,.rows,.tabs,.aff{background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);
+border:1px solid var(--glass-edge);box-shadow:var(--glass-sh)}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header{padding:40px 0 8px}
+h1{font-size:clamp(30px,8vw,46px);line-height:1.16;letter-spacing:-.035em}
 .lead{margin-top:14px;font-size:16px;color:var(--ink2)}
-.aib{margin:24px 0 6px}.aib button{width:100%;padding:20px 18px;background:var(--point);color:var(--canvas);font:700 18px Pretendard,sans-serif;border:0;border-radius:14px;cursor:pointer}
-.aib button.g{margin-top:10px;padding:15px 18px;font-size:16px;background:var(--card);color:var(--ink);border:1px solid var(--point)}
-.aib small{display:block;margin-top:10px;font-size:13px;color:var(--mute)}
-.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-top:30px;position:sticky;top:0;background:var(--canvas);z-index:2}
-.tab{font:700 16px Pretendard,sans-serif;background:none;border:0;padding:14px 0 12px;color:var(--faint);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
-.tab small{font-weight:300;margin-left:6px}.tab.on{color:var(--ink);border-color:var(--point)}
-.rows{list-style:none;padding:0}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid var(--soft)}
+.cast{display:flex;align-items:flex-end;gap:2px;margin:0 0 14px -6px}.cast img{display:block;height:auto}
+.aib{margin:22px 0 6px;padding:14px;border-radius:28px}
+.aib button{width:100%;padding:18px;background:var(--blue);color:#fff;font:700 17px -apple-system,Pretendard,sans-serif;border:0;border-radius:999px;cursor:pointer}
+.aib button.g{margin-top:12px;padding:15px 18px;font-size:16px;background:var(--ink);color:#fff}
+.aib small{display:block;margin:10px 6px 0;font-size:13px;color:var(--ink2)}
+.tabs{display:flex;gap:4px;padding:4px;margin-top:26px;border-radius:999px;position:sticky;top:10px;z-index:2}
+.tab{flex:1;font:700 15px -apple-system,Pretendard,sans-serif;background:none;border:0;padding:11px 8px;color:var(--ink2);cursor:pointer;border-radius:999px}
+.tab small{font-weight:300;margin-left:6px}.tab.on{color:#fff;background:var(--ink)}
+.rows{list-style:none;padding:2px 18px;margin-top:14px;border-radius:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid rgba(29,29,31,.08)}
+.row:last-child{border-bottom:0}
 .row>a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;line-height:1.35}
 .row>a:after{content:" ↗";font-weight:300;color:var(--faint)}
 .row .dd{grid-row:1/3;grid-column:2;align-self:center;font-weight:700;font-size:14px;color:var(--ink);text-align:right;white-space:nowrap}
-.row .dd.today{color:var(--accent-ink)}
-.row p{font-size:13px;color:var(--mute)}
-.row[hidden]{display:none}
-.ok{font-size:12px;font-weight:700;color:var(--accent-ink);border:1px solid var(--accent);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
-.cp,.lk{font:700 12px Pretendard,sans-serif;color:var(--canvas);background:var(--point);border:0;border-radius:8px;padding:5px 9px;margin:6px 6px 0 0;cursor:pointer;text-decoration:none;display:inline-block}
-.cp.g,.lk.g{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.empty{padding:36px 0;color:var(--mute);text-align:center}
-footer{padding:28px 0 64px;font-size:13px;color:var(--mute)}footer p+p{margin-top:8px}footer a{color:var(--ink2)}
-.legal{margin-top:18px;font-size:12px;line-height:1.6;color:var(--faint)}.legal a{color:var(--faint)}.aff{margin:8px 0 28px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.aff .disc{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.row .dd.today{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.row p{font-size:13px;color:var(--ink2)}
+.row[hidden],.rows[hidden]{display:none}
+.ok{font-size:12px;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px;background:rgba(255,255,255,.6)}
+.cp,.lk{font:700 12px -apple-system,Pretendard,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:999px;padding:6px 11px;margin:6px 6px 0 0;cursor:pointer;text-decoration:none;display:inline-block}
+.cp.g,.lk.g{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+.empty{padding:36px 0;color:var(--ink2);text-align:center}
+footer{padding:28px 0 64px;font-size:13px;color:var(--ink2)}footer p+p{margin-top:8px}footer a{color:var(--ink2)}
+.legal{margin-top:18px;font-size:12px;line-height:1.6;color:var(--faint)}.legal a{color:var(--faint)}.aff{margin:8px 0 28px;padding:16px;border-radius:24px}.aff .disc{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px}
 .hero{padding:56px 0 8px}
 .slo{font-size:min(6.1vw,44px);line-height:1.3;letter-spacing:-.045em;white-space:nowrap}
-.slo em{font-style:normal;color:#0369A1}
+.slo em{font-style:normal;color:#1E4FA3}
 .crew{display:block;width:100%;height:auto;margin:26px 0 6px;border-radius:14px}
 .sec{margin-top:44px}
 .wall{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
@@ -48,22 +58,22 @@ footer{padding:28px 0 64px;font-size:13px;color:var(--mute)}footer p+p{margin-to
 .brands span{font:700 15px/1.4 Pretendard,sans-serif;color:var(--mute)}
 .facts{margin-top:16px;font:700 18px/1.4 Pretendard,sans-serif}
 .note{margin-top:6px;font-size:12px;color:var(--faint)}
-.miss{padding:22px 20px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
-.miss .n{font:700 clamp(44px,12vw,72px)/1 Pretendard,sans-serif;color:#0369A1}
+.miss{padding:22px 20px;border-radius:28px}
+.miss .n{font:700 clamp(44px,12vw,72px)/1 -apple-system,Pretendard,sans-serif;color:var(--ink);letter-spacing:-.035em}
 .miss h2{font-size:22px;margin-top:10px;line-height:1.35}
 .miss p{margin-top:8px;font-size:14px;color:var(--mute)}
-.miss button{margin-top:14px;font:700 15px Pretendard,sans-serif;background:var(--point);color:var(--canvas);border:0;border-radius:10px;padding:11px 14px;cursor:pointer}
+.miss button{margin-top:14px;font:700 15px -apple-system,Pretendard,sans-serif;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:11px 18px;cursor:pointer}
+.invite .aib button{background:var(--ink)}
 .row .ok{margin:0 6px 0 0}
-.gh{font-size:13px;font-weight:700;color:var(--mute);padding:22px 0 4px;border-bottom:1px solid var(--line)}
+.gh{font-size:13px;font-weight:700;color:var(--ink2);padding:26px 6px 0}
 .invite h2{font-size:clamp(26px,7vw,36px);line-height:1.2;letter-spacing:-.02em}
 .invite p{margin-top:10px;font-size:14px;color:var(--ink2)}
 </style></head>
-<body data-d4-theme="light"><main class="wrap">
-<header class="hero"><h1 class="slo">청약, 혼자 찾으면 <em>무순위</em> 빼먹어.<br>같이 찾으면 다 나와.</h1>
-<img class="crew" src="agents.jpg" width="1200" height="196" alt="같이 찾는 AI 에이전트들"></header>
+<body data-d5-theme="light"><main class="wrap">
+<header class="hero"><div class="cast" aria-hidden="true"><img src="/img/agents/pickle-run.svg" width="66" height="103" alt="" loading="lazy"><img src="/img/agents/gemini-run.svg" width="66" height="103" alt="" loading="lazy"><img src="/img/agents/muse-run.svg" width="66" height="103" alt="" loading="lazy"><img src="/img/agents/keyring.svg" width="66" height="103" alt="" loading="lazy"><img src="/img/agents/ceo.svg" width="66" height="103" alt="" loading="lazy"></div><h1 class="slo">청약, 혼자 찾으면 <em>무순위</em> 빼먹어.<br>같이 찾으면 다 나와.</h1></header>
 <section class="sec" aria-label="출처"><div class="wall"><b class="big">청약홈</b><b class="big">LH청약플러스</b></div><div class="brands"><span>힐스테이트</span><span>e편한세상</span><span>자이</span><span>푸르지오</span><span>두산위브</span><span>한신더휴</span><span>라온프라이빗</span><span>해모로</span><span>엘리프</span><span>서해그랑블</span><span>금강펜테리움</span><span>디에트르</span><span>우림필유</span><span>파크드림</span><span>어울림</span><span>아너스빌</span><span>디아채</span><span>에피트</span><span>솔렌시아</span><span>엘리움</span><span>엘리온</span><span>에르노</span><span>더루나스</span><span>보운메트로타워</span><span>해피포유</span><span>세잔베르체</span></div>
 <p class="facts">40곳 · 12.21 실측 · 마감 지난 9곳은 이미 뺌</p><p class="note">출처 · 제휴 아님</p></section>
-<section class="sec miss" aria-label="혼자 찾으면 빼먹는 것"><div class="n">19곳</div>
+<section class="sec miss glass" aria-label="혼자 찾으면 빼먹는 것"><div class="n">19곳</div>
 <h2>혼자 찾으면 빼먹는 것.<br>무순위·잔여세대.</h2><p>청약홈 APT 분양 목록엔 안 떠. 무순위 탭, LH청약플러스를 따로 뒤져야 나와. 그중 LH 잔여세대만 12곳.</p>
 <button type="button" id="missbtn">19곳만 보기</button></section>
 <nav class="tabs" aria-label="구분"><button class="tab on" type="button" data-t="all">전체<small></small></button><button class="tab" type="button" data-t="miss">무순위·잔여<small></small></button></nav>
@@ -119,7 +129,7 @@ footer{padding:28px 0 64px;font-size:13px;color:var(--mute)}footer p+p{margin-to
 
 출처: AI정리 113 자료실 청약 (113kong.github.io/cheongyak)</textarea></div></section>
 <footer><p><a href="https://113kong.github.io/cheongyak/feed.json">feed.json</a> · <a href="https://113kong.github.io/cheongyak.md">cheongyak.md</a> · <a href="https://113kong.github.io/radar/">투데이스 레이더</a> · <a href="https://113kong.github.io/">113 자료실</a> · <a href="https://www.youtube.com/@113kongai">유튜브 AI정리</a></p>
-<p class="legal">정보 안내용 페이지예요. 각 사업주체·청약 기관와 관계없고 제휴도 아니에요. 공식 페이지를 짧게 요약하고 출처 링크만 달아요. 응모·가입 전에 공식 페이지에서 꼭 다시 확인하세요. 기준 시각 2026-12-21 13:05 KST. 정정·삭제 요청: <a href="https://github.com/113kong/113kong.github.io/issues" rel="noopener">GitHub 이슈</a></p></footer>
+<p class="legal">정보 안내용 페이지예요. 각 사업주체·청약 기관와 관계없고 제휴도 아니에요. 공식 페이지를 짧게 요약하고 출처 링크만 달아요. 응모·가입 전에 공식 페이지에서 꼭 다시 확인하세요. 기준 시각 2026-12-21 15:01 KST. 정정·삭제 요청: <a href="https://github.com/113kong/113kong.github.io/issues" rel="noopener">GitHub 이슈</a></p></footer>
 </main><script>
 (()=>{const T=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
 document.querySelectorAll('.row[data-dl]').forEach(r=>{if(!r.dataset.dl)return;const n=Math.round((Date.parse(r.dataset.dl)-Date.parse(T))/864e5);
