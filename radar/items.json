@@ -17,7 +17,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
@@ -51,42 +51,10 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "7cd82726a1",
-  "title": "경기도 연말 신규 패널 가입·댓글",
-  "host": "경기도청",
-  "form_type": "기관 페이지",
-  "url": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "GS25 상품권 3천원권 1,000명",
-  "winners": 1000,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "경기·서울·인천 거주 만14세 이상, 2026-12-28 발표",
-  "angle": "시청·구청 SNS 수도권",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "2023",
-   "2023-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -117,7 +85,7 @@
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -151,7 +119,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -183,7 +151,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
@@ -217,7 +185,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -249,7 +217,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클",
@@ -286,7 +254,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -320,7 +288,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -354,7 +322,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse",
@@ -390,7 +358,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-키링",
@@ -426,7 +394,7 @@
   "angle": "네이버폼 공공·교육",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-Muse"
@@ -458,7 +426,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -495,7 +463,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -529,7 +497,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -564,7 +532,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -598,42 +566,10 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "a0b63585b9",
-  "title": "공주 연말 응원 댓글",
-  "host": "공주시청",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DgwAPCcj18A/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "투썸 딸기케이크 200명",
-  "winners": 200,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우 후 소중한 사람 태그 댓글",
-  "angle": "시청·군청 SNS 지방",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "2023",
-   "2023-Muse"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -664,7 +600,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5"
@@ -698,7 +634,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "recheck-claude",
@@ -733,44 +669,10 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "0c0d0e4a5f",
-  "title": "제천 겨울왕국 페스티벌 소문내기 퀴즈",
-  "host": "제천시",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/Dgy-quWD6S_/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "커피 기프티콘 2개 300명",
-  "winners": 300,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "SNS 공유 후 QR 퀴즈 참여",
-  "angle": "지역 축제",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "2023",
-   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -801,7 +703,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -835,7 +737,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "recheck-claude",
@@ -868,7 +770,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링",
@@ -881,77 +783,6 @@
    "minimal_data": true,
    "retention_stated": false,
    "one_per_person": true
-  }
- },
- {
-  "id": "42f2a463c0",
-  "title": "성평등가족부 누리집 만족도 조사",
-  "host": "성평등가족부",
-  "form_type": "기관 페이지",
-  "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "커피·제과상품권 1만원 300명",
-  "winners": 300,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호",
-   "성별"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "12-24 발표, 13문항 안팎(weak)",
-  "angle": "커뮤니티 제보",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832",
-   "4832-제미나이"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "a6093bf8f3",
-  "title": "BOK 경제통계 퀴즈",
-  "host": "한국은행",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DgtRPiruwiL/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "컴포즈커피 아이스 아메리카노 기프티콘 100명",
-  "winners": 100,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "댓글 캡처 네이버폼 제출 (weak)",
-  "angle": "금융사",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "5864",
-   "5864-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
   }
  },
  {
@@ -974,7 +805,7 @@
   "angle": "설문형",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse",
@@ -1010,7 +841,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -1045,7 +876,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클",
@@ -1082,7 +913,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "seed-r6"
@@ -1103,7 +934,7 @@
   "form_type": "기관 페이지",
   "url": "https://culture.mpva.go.kr/actv/cult/198",
   "deadline": "2026-12-22T23:59+09:00",
-  "prize": "선물 100명 (weak)",
+  "prize": "선물 100명",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
@@ -1116,8 +947,8 @@
   "conditions": "초성퀴즈, 12-23 발표",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse",
@@ -1158,7 +989,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클",
@@ -1181,7 +1012,7 @@
   "form_type": "SNS 댓글",
   "url": "https://www.instagram.com/p/Dg9XyNMBwJQ/",
   "deadline": "2026-12-24T23:59+09:00",
-  "prize": "커피쿠폰 2만원 100명",
+  "prize": "모바일 커피쿠폰 2만원권 100명",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
@@ -1191,11 +1022,11 @@
   ],
   "minutes": 1,
   "quiz_answer": null,
-  "conditions": "정책 3개 선택",
+  "conditions": "정책 3개 선택 후 이름·연락처",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse",
@@ -1234,7 +1065,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -1273,7 +1104,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링",
@@ -1310,7 +1141,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -1345,7 +1176,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-키링",
@@ -1382,7 +1213,7 @@
   "angle": "커뮤니티 제보",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이"
@@ -1416,7 +1247,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5"
@@ -1435,22 +1266,23 @@
   "title": "전력퀴즈 2차",
   "host": "한국전력공사",
   "form_type": "브랜드 페이지",
-  "url": "https://kepcoquiz.kr/",
+  "url": "https://kepcoquiz.kr",
   "deadline": "2026-12-31T23:59+09:00",
   "prize": "투썸 아메리카노 100명",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
   "data_collected": [
+   "이름",
    "전화번호"
   ],
   "minutes": 1,
-  "quiz_answer": "Q1 ② 11년",
-  "conditions": "전화번호당 1회, 발송 후 파기, 발표 2027-01-07",
+  "quiz_answer": "11년·약 9분·혁신상 5관왕",
+  "conditions": "1인 1회",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -1470,8 +1302,8 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": true,
-   "one_per_person": false
+   "retention_stated": false,
+   "one_per_person": true
   }
  },
  {
@@ -1495,7 +1327,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "5864",
@@ -1531,7 +1363,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -1565,7 +1397,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -1599,7 +1431,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이"
@@ -1634,7 +1466,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse",
@@ -1668,7 +1500,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -1701,7 +1533,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5",
@@ -1737,7 +1569,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r3",
    "seed-r6"
@@ -1749,42 +1581,6 @@
    "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
-  }
- },
- {
-  "id": "eb243a3da6",
-  "title": "「공공디자인 파일럿」 국민수요 발굴 캠페인",
-  "host": "문화체육관광부·한국공예·디자인문화진흥원",
-  "form_type": "구글폼",
-  "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "편의점 금액권 5천원 150명, 올리브영 5만원 10명",
-  "winners": 160,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "추첨 1인 1회, 로그인·받는정보 (weak)",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자",
-   "5864",
-   "5864-Muse"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": true
   }
  },
  {
@@ -1808,7 +1604,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -1842,7 +1638,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -1876,7 +1672,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -1910,7 +1706,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5"
@@ -1945,7 +1741,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -1979,7 +1775,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5"
@@ -2014,7 +1810,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2048,7 +1844,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이",
@@ -2084,7 +1880,7 @@
   "angle": "커뮤니티 제보",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이"
@@ -2118,7 +1914,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2154,7 +1950,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-제미나이"
@@ -2165,6 +1961,72 @@
    "no_id_verify": true,
    "minimal_data": false,
    "retention_stated": true,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "a38131a667",
+  "title": "CJ 밸런스밀 히든이벤트 댓글",
+  "host": "GS25",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/DhC6eGSzPSO/",
+  "deadline": "2026-12-31T23:59+09:00",
+  "prize": "GS25 모바일상품권 5천원 50명",
+  "winners": 50,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "12월 히든이벤트 전체 합계 50명",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "9160dc791a",
+  "title": "에드워드 리 도시락 히든이벤트",
+  "host": "GS25",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/DgpHFXTvbLz/",
+  "deadline": "2026-12-31T23:59+09:00",
+  "prize": "GS25 모바일상품권 5천원 50명",
+  "winners": 50,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "12월 히든이벤트 전체 합계 50명, CJ 건과 같은 추첨 풀 (weak)",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
    "one_per_person": false
   }
  },
@@ -2189,7 +2051,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -2221,7 +2083,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -2256,7 +2118,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-키링",
@@ -2294,7 +2156,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -2304,41 +2166,6 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "1e9a31630e",
-  "title": "공공디자인 불편 찾기 캠페인",
-  "host": "한국공예디자인문화진흥원",
-  "form_type": "브랜드 페이지",
-  "url": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?bbIdx=1360&brdType=R",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "편의점 5천원 150명·올리브영 5만원 10명",
-  "winners": 160,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 4,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "박물관·문화재단",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "5864",
-   "5864-키링"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -2363,7 +2190,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2398,7 +2225,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -2430,7 +2257,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2467,7 +2294,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -2501,7 +2328,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-Muse",
@@ -2536,7 +2363,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -2570,7 +2397,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2605,7 +2432,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -2640,7 +2467,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -2674,7 +2501,7 @@
   "angle": "네이버폼 공공·교육",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-Muse"
@@ -2709,7 +2536,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -2747,7 +2574,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -2781,7 +2608,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -2815,7 +2642,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -2849,7 +2676,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -2884,7 +2711,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -2895,50 +2722,6 @@
    "minimal_data": false,
    "retention_stated": false,
    "one_per_person": true
-  }
- },
- {
-  "id": "2bec975941",
-  "title": "지진안전 누리집 12월 퀴즈",
-  "host": "행정안전부",
-  "form_type": "구글폼",
-  "url": "https://forms.gle/3VBYRpbVJTVwHKQz6",
-  "deadline": "2026-12-22T23:59+09:00",
-  "prize": "모바일 상품권 5천원 30명",
-  "winners": 30,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": "O·X·O",
-  "conditions": "OX 3문항, 발송 후 파기, 받는정보 (weak)",
-  "angle": "구글폼",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "2023",
-   "2023-피클",
-   "4192",
-   "4192-Muse",
-   "4832",
-   "4832-Muse",
-   "4832-키링",
-   "5864",
-   "5864-Muse",
-   "recheck-claude",
-   "seed-claude"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": true,
-   "one_per_person": false
   }
  },
  {
@@ -2959,7 +2742,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -2993,7 +2776,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-키링",
@@ -3006,6 +2789,50 @@
    "no_id_verify": true,
    "minimal_data": true,
    "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "2bec975941",
+  "title": "지진안전 누리집 12월 퀴즈",
+  "host": "행정안전부",
+  "form_type": "SNS 댓글",
+  "url": "https://www.facebook.com/withyou3542/posts/pfbid0QWcRnbKxH9jVqNBeR7TxWkZAHYaQkZUsSLUrsP82fu7SK2Rbap34yU9kErKPWn5wl",
+  "deadline": "2026-12-22T23:59+09:00",
+  "prize": "모바일 상품권 5천원 30명",
+  "winners": 30,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "전화번호"
+  ],
+  "minutes": 1,
+  "quiz_answer": "O·X·O",
+  "conditions": "OX 3문항, 발송 후 파기, 받는정보 (weak)",
+  "angle": "구글폼",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
+  "status": "active",
+  "sources": [
+   "2023",
+   "2023-피클",
+   "4192",
+   "4192-Muse",
+   "4832",
+   "4832-Muse",
+   "4832-키링",
+   "5864",
+   "5864-Muse",
+   "recheck-claude",
+   "seed-claude"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": true,
+   "retention_stated": true,
    "one_per_person": false
   }
  },
@@ -3027,7 +2854,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -3063,7 +2890,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -3097,7 +2924,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -3132,7 +2959,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -3166,8 +2993,8 @@
   "conditions": null,
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse"
@@ -3204,7 +3031,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -3238,7 +3065,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-제미나이"
@@ -3248,6 +3075,40 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "4d12a95fb9",
+  "title": "올해의 자연유산 5곳 이상 고르기",
+  "host": "국가유산청",
+  "form_type": "기관 페이지",
+  "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802",
+  "deadline": "2026-12-31T23:59+09:00",
+  "prize": "모바일 상품권 1만원 상당 30명",
+  "winners": 30,
+  "login_required": false,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "전화번호"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "국민생각함 1문항, 이름·연락처 입력",
+  "angle": "설문형",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
+   "2023-Muse"
+  ],
+  "safety_grade": "A",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -3272,7 +3133,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -3308,7 +3169,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -3342,7 +3203,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -3377,7 +3238,7 @@
   "angle": "지자체·공공기관 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r1"
   ],
@@ -3386,40 +3247,6 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "2a77b3d80b",
-  "title": "제주의회 유튜브 키워드 댓글",
-  "host": "제주특별자치도의회",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/watch?v=rDq60DF-J8s",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "올리브영 상품권 1만원권 25명",
-  "winners": 25,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "구독·키워드 번호와 이유 댓글·네이버폼, 폼 항목 미확인 (weak)",
-  "angle": "시청·군청 SNS 지방",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "2023",
-   "2023-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -3444,7 +3271,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -3480,7 +3307,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -3515,7 +3342,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -3546,7 +3373,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -3578,7 +3405,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클",
@@ -3614,7 +3441,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-제미나이"
@@ -3646,7 +3473,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -3684,7 +3511,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -3717,7 +3544,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -3738,7 +3565,7 @@
   "form_type": "기관 페이지",
   "url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "배달의민족 5만원 2명, 투썸 5천원 20명",
+  "prize": "배달의민족 5만원 2명·투썸 5천원 20명",
   "winners": 22,
   "login_required": false,
   "id_verify": false,
@@ -3748,11 +3575,11 @@
   ],
   "minutes": 1,
   "quiz_answer": "2번 옥구서부수리조합",
-  "conditions": "QR 구글폼 제출, 폼 종류·받는정보 (weak)",
+  "conditions": "보유 1개월",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse",
@@ -3766,7 +3593,7 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": false,
+   "retention_stated": true,
    "one_per_person": false
   }
  },
@@ -3790,7 +3617,7 @@
   "angle": "연말 캠페인",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -3823,7 +3650,7 @@
   "angle": "연말 캠페인",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -3832,41 +3659,6 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "af346faeed",
-  "title": "여수 청년지원센터 수요조사",
-  "host": "여수시청년지원센터",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/1k9ymPZcf8g",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "모바일 상품권 등 200명",
-  "winners": 200,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 10,
-  "quiz_answer": null,
-  "conditions": "여수시 청년·센터 이용자, 경품 발송 후 연락처 폐기",
-  "angle": "네이버폼 공공·교육",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "7538",
-   "7538-Muse"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -3892,7 +3684,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -3928,7 +3720,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -3962,7 +3754,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클",
@@ -3998,7 +3790,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -4037,7 +3829,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -4068,8 +3860,8 @@
   "conditions": "팔로우·댓글",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse"
@@ -4105,7 +3897,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -4140,7 +3932,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -4175,7 +3967,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-피클"
@@ -4209,7 +4001,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -4242,7 +4034,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -4275,7 +4067,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -4309,7 +4101,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -4343,7 +4135,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse",
@@ -4381,7 +4173,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-제미나이",
@@ -4417,7 +4209,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이",
@@ -4457,7 +4249,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -4468,40 +4260,6 @@
    "no_id_verify": true,
    "minimal_data": true,
    "retention_stated": true,
-   "one_per_person": false
-  }
- },
- {
-  "id": "85ed07b214",
-  "title": "LH SNS 의견 댓글",
-  "host": "한국토지주택공사",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DguGsh6GCqI/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "네이버페이 1만원 30명",
-  "winners": 30,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "팔로우·댓글 후 구글폼 제출, 받는정보 (weak)",
-  "angle": "구글폼",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "5864",
-   "5864-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
    "one_per_person": false
   }
  },
@@ -4528,7 +4286,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -4562,7 +4320,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -4597,7 +4355,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-제미나이"
@@ -4623,15 +4381,16 @@
   "login_required": false,
   "id_verify": false,
   "data_collected": [
-   "?"
+   "이름",
+   "전화번호"
   ],
   "minutes": 1,
   "quiz_answer": "치매안심재산관리서비스",
-  "conditions": "웹진 4종 중복 당첨 불가, 발송 후 즉시 폐기",
+  "conditions": "이벤트 4종 중복당첨 불가",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -4646,11 +4405,11 @@
    "seed-r5",
    "seed-r6"
   ],
-  "safety_grade": "B",
+  "safety_grade": "A",
   "safety_checks": {
    "official_host": true,
    "no_id_verify": true,
-   "minimal_data": false,
+   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -4662,20 +4421,21 @@
   "form_type": "브랜드 페이지",
   "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
   "deadline": "2026-12-25T23:30+09:00",
-  "prize": "편의점 금액권 1만원 15명",
+  "prize": "편의점 기프티콘 15명",
   "winners": 15,
   "login_required": false,
   "id_verify": false,
   "data_collected": [
-   "?"
+   "이름",
+   "전화번호"
   ],
   "minutes": 1,
   "quiz_answer": "O·O·O",
-  "conditions": "웹진 4종 중복 당첨 불가, 발송 후 즉시 폐기",
+  "conditions": "이벤트 4종 중복당첨 불가",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -4689,11 +4449,11 @@
    "recheck-claude",
    "seed-claude"
   ],
-  "safety_grade": "B",
+  "safety_grade": "A",
   "safety_checks": {
    "official_host": true,
    "no_id_verify": true,
-   "minimal_data": false,
+   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -4719,7 +4479,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -4755,7 +4515,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-피클"
@@ -4789,7 +4549,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -4823,7 +4583,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -4857,7 +4617,7 @@
   "angle": "대학·도서관",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r1"
   ],
@@ -4891,7 +4651,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -4925,7 +4685,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -4957,7 +4717,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -4991,7 +4751,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5002,75 +4762,6 @@
    "no_id_verify": true,
    "minimal_data": false,
    "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "60edabccc8",
-  "title": "딸기 유성우 개수 맞히기",
-  "host": "메가커피",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/reel/DhCYOaPyVWN/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "딸기라떼 밀크프라페 E쿠폰·10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "팔로우",
-   "댓글"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우·좋아요·딸기 개수 댓글, 구매 불필요 (weak)",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832",
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "9c4eadcfa8",
-  "title": "연말 홈파티 안전 OX퀴즈",
-  "host": "DB손해보험",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/watch?v=jB4GDSd_piI",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "네이버페이 상품권 1만원권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "구독·알림 후 댓글, 당첨정보 3개월 내 파기",
-  "angle": "금융사",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "5864",
-   "5864-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": true,
    "one_per_person": false
   }
  },
@@ -5095,7 +4786,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-제미나이",
@@ -5130,7 +4821,7 @@
   "angle": "금융사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-Muse"
@@ -5166,7 +4857,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864"
   ],
@@ -5200,7 +4891,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-피클"
@@ -5235,7 +4926,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -5258,21 +4949,20 @@
   "form_type": "SNS 댓글",
   "url": "https://www.instagram.com/p/DhAR4qWPMvN/",
   "deadline": "2026-12-23T23:59+09:00",
-  "prize": "CU 모바일상품권 5,000원·10명",
+  "prize": "CU 모바일상품권 5천원 10명",
   "winners": 10,
   "login_required": true,
   "id_verify": false,
   "data_collected": [
-   "팔로우",
-   "댓글"
+   "SNS아이디"
   ],
   "minutes": 1,
   "quiz_answer": null,
-  "conditions": "팔로우 후 친구 태그 댓글, 구매 불필요 (weak)",
+  "conditions": "공식 계정 팔로우 후 친구 태그",
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -5308,7 +4998,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-피클"
@@ -5342,7 +5032,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5361,23 +5051,22 @@
   "title": "크리스마스 딸기 디저트 원픽 댓글",
   "host": "CU",
   "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhC6fFvvgii/",
+  "url": "https://www.instagram.com/p/DhC6gzXPcBl/",
   "deadline": "2026-12-24T23:59+09:00",
-  "prize": "CU 모바일상품권 5,000원·10명",
+  "prize": "CU 모바일상품권 5천원 10명",
   "winners": 10,
   "login_required": true,
   "id_verify": false,
   "data_collected": [
-   "팔로우",
-   "댓글"
+   "SNS아이디"
   ],
   "minutes": 1,
   "quiz_answer": null,
-  "conditions": "팔로우 후 먹고 싶은 디저트 댓글, 구매 불필요 (weak)",
+  "conditions": "공식 계정 팔로우 후 댓글",
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -5411,7 +5100,7 @@
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-제미나이",
@@ -5449,7 +5138,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5483,7 +5172,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5517,7 +5206,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5551,7 +5240,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5586,7 +5275,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -5617,7 +5306,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -5651,7 +5340,7 @@
   "angle": "구글폼",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -5685,7 +5374,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5721,7 +5410,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -5754,7 +5443,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5789,7 +5478,7 @@
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse",
@@ -5822,7 +5511,7 @@
   "angle": "연말 캠페인",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r6"
   ],
@@ -5855,7 +5544,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5889,7 +5578,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -5924,7 +5613,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클",
@@ -5960,7 +5649,7 @@
   "angle": "네이버폼 공공·교육",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-Muse"
@@ -5994,7 +5683,7 @@
   "angle": "대학·도서관",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-키링"
@@ -6028,7 +5717,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538-피클"
   ],
@@ -6063,7 +5752,7 @@
   "angle": "지자체·공공기관 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r1"
   ],
@@ -6096,113 +5785,10 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "2d733d9b33",
-  "title": "미미 구독자 애칭 댓글 이벤트",
-  "host": "CU",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/watch?v=bsaHRGsH73c",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "CU 모바일상품권 10,000원·5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "댓글"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "구독자 애칭 댓글, 구매 불필요",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832",
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "092a29ee22",
-  "title": "몰랑이 아이스브륄레 친구 태그 이벤트",
-  "host": "GS25",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/Dg9kiNyBbZm/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "GS25 모바일상품권 3,000원·5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "팔로우",
-   "댓글"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우·DM 공유·친구 태그 댓글, 구매 불필요 (weak)",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832",
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "23672cc675",
-  "title": "대전시설 올해 뉴스 투표",
-  "host": "대전시설관리공단",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/Dg6Hq3Pk-YL/",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "스타벅스 기프티콘 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "팔로우·좋아요·댓글 후 구글폼, 마감·경품 (weak)",
-  "angle": "구글폼",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "5864",
-   "5864-Muse"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -6233,7 +5819,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "7538",
@@ -6268,7 +5854,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6303,7 +5889,7 @@
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -6338,7 +5924,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse",
@@ -6375,7 +5961,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6409,7 +5995,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6444,9 +6030,76 @@
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "120b6a402c",
+  "title": "올해 기억에 남는 상품 댓글 이벤트",
+  "host": "세븐일레븐",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/DhAPTh6NhYd/",
+  "deadline": "2026-12-22T23:59+09:00",
+  "prize": "세븐일레븐 상품권 7만원 5명",
+  "winners": 5,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "팔로우 후 상품·이유 댓글, 인원 표기 상충 (weak)",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
+  "status": "active",
+  "sources": [
+   "4832",
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "e63ca0200b",
+  "title": "딸기머랭롤 친구 태그 댓글",
+  "host": "세븐일레븐",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/Dg_6wqJteus/",
+  "deadline": "2026-12-22T23:59+09:00",
+  "prize": "세븐일레븐 상품권 1만원 5명",
+  "winners": 5,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "팔로우 후 친구 태그",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
    "4832-Muse"
   ],
   "safety_grade": "B",
@@ -6479,7 +6132,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -6515,7 +6168,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6549,7 +6202,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6584,7 +6237,7 @@
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -6616,7 +6269,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -6626,6 +6279,39 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
+   "retention_stated": false,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "3402686242",
+  "title": "12월 3주차 신상 댓글 이벤트",
+  "host": "이마트24",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/DhEam06qn06/",
+  "deadline": "2026-12-24T23:59+09:00",
+  "prize": "이마트24 모바일상품권 3천원 5명",
+  "winners": 5,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "팔로우·좋아요 후 댓글 (weak)",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -6651,7 +6337,7 @@
   "angle": "지자체·공공기관 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r1"
   ],
@@ -6684,7 +6370,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6718,7 +6404,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6752,7 +6438,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6786,7 +6472,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "recheck-claude",
    "seed-claude"
@@ -6820,7 +6506,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6855,7 +6541,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-피클"
@@ -6890,7 +6576,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -6923,7 +6609,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6957,7 +6643,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -6991,7 +6677,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -7025,7 +6711,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -7057,7 +6743,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이"
@@ -7093,7 +6779,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -7103,6 +6789,39 @@
    "no_id_verify": true,
    "minimal_data": true,
    "retention_stated": true,
+   "one_per_person": false
+  }
+ },
+ {
+  "id": "e095e6e396",
+  "title": "편의점택배 포장 실수 찾기 댓글",
+  "host": "GS25",
+  "form_type": "SNS 댓글",
+  "url": "https://www.instagram.com/p/DhCYI6BiaSk/",
+  "deadline": "2026-12-23T23:59+09:00",
+  "prize": "올리브영 1만원권 2명",
+  "winners": 2,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "SNS아이디"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "공식 계정 팔로우 후 댓글 (weak)",
+  "angle": "편의점·카페",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "status": "new",
+  "sources": [
+   "4832-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
    "one_per_person": false
   }
  },
@@ -7126,7 +6845,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r5"
   ],
@@ -7159,7 +6878,7 @@
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864"
   ],
@@ -7190,7 +6909,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
@@ -7202,205 +6921,6 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "e14482a004",
-  "title": "2027년 도민 의견 청취 이벤트",
-  "host": "강원특별자치도",
-  "form_type": "기관 페이지",
-  "url": "https://state.gwd.go.kr/forest/notice?articleSeq=273593",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "소정의 상품 ?명 (weak)",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "전화번호"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "네이버폼 전용, 중복 참여 불가, 우수의견 선정 (weak)",
-  "angle": "시청·군청 SNS 지방",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "7538",
-   "7538-제미나이"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "5dfc7a0e6c",
-  "title": "2026년 가족친화경영 우수사례 확산 콘텐츠 만족도 설",
-  "host": "한국건강가정진흥원 가족친화지원센터",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/EBjpd7nubty",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "?",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "14c9a80e02",
-  "title": "2026 농정원 인스타그램(EPIS LAB) 만족도 조",
-  "host": "농림수산식품교육문화정보원",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/5Hz0mOuPEx2",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "?",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "a94c6c6cd9",
-  "title": "2026년 하반기 광주교통공사 홈페이지 이용 고객 만족",
-  "host": "광주교통공사",
-  "form_type": "브랜드 페이지",
-  "url": "https://www.grtc.co.kr/subway/poll/poll136",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "?",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "cf358bf26e",
-  "title": "2026년 대전시설관리공단 올해의 5대 뉴스 시민투표",
-  "host": "대전시설관리공단",
-  "form_type": "구글폼",
-  "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "?",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "56da1f1df8",
-  "title": "KoBiz 이용 소감을 들려주세요",
-  "host": "영화진흥위원회",
-  "form_type": "구글폼",
-  "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNV_mGs3nEjXZHtijkOqKNrAif2EgFSYEmcc3gf5Zqs5l8_w/viewform",
-  "deadline": "2026-12-20T23:59+09:00",
-  "prize": "?",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -7425,7 +6945,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "7538",
    "7538-Muse",
@@ -7461,7 +6981,7 @@
   "angle": "지자체·공공기관 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r1"
   ],
@@ -7494,7 +7014,7 @@
   "angle": "브랜드 SNS",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -7528,7 +7048,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7561,7 +7081,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7594,7 +7114,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7627,7 +7147,7 @@
   "angle": "방송사",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r2"
   ],
@@ -7660,7 +7180,7 @@
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-Muse"
@@ -7694,7 +7214,7 @@
   "angle": "지역 축제",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-키링"
@@ -7704,40 +7224,6 @@
    "official_host": true,
    "no_id_verify": true,
    "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  }
- },
- {
-  "id": "120b6a402c",
-  "title": "올해 기억에 남는 상품 댓글 이벤트",
-  "host": "세븐일레븐",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhAPTh6NhYd/",
-  "deadline": "2026-12-22T23:59+09:00",
-  "prize": "70,000원 상품권·?명",
-  "winners": null,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "댓글"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "올해 기억 상품과 이유 댓글, 구매 불필요 (weak)",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
-  "sources": [
-   "4832",
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
    "retention_stated": false,
    "one_per_person": false
   }
@@ -7762,7 +7248,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7795,7 +7281,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7828,7 +7314,7 @@
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클"
@@ -7862,7 +7348,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7895,7 +7381,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7928,7 +7414,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -7963,7 +7449,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "5864",
    "5864-제미나이",
@@ -7998,7 +7484,7 @@
   "angle": "편의점·카페",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-Muse"
@@ -8032,7 +7518,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8065,7 +7551,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8099,7 +7585,7 @@
   "angle": "설문형",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "seed-r3",
    "seed-r6"
@@ -8133,7 +7619,7 @@
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자",
    "seed-r5"
@@ -8165,7 +7651,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -8200,7 +7686,7 @@
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-키링",
@@ -8233,7 +7719,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
@@ -8269,8 +7755,8 @@
   "conditions": "개인정보 동의 필수, 당첨 발표일 미표기",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "2023",
    "2023-피클",
@@ -8295,7 +7781,7 @@
   "form_type": "기관 페이지",
   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "모바일 커피쿠폰 ?명 (weak)",
+  "prize": "모바일 커피쿠폰 ?명",
   "winners": null,
   "login_required": false,
   "id_verify": false,
@@ -8308,8 +7794,8 @@
   "conditions": "(weak)",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "new",
+  "last_seen": "2026-12-21",
+  "status": "active",
   "sources": [
    "4192",
    "4192-Muse",
@@ -8346,7 +7832,7 @@
   "angle": "시청·구청 SNS 수도권",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
@@ -8379,7 +7865,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이"
@@ -8411,7 +7897,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이"
@@ -8443,7 +7929,7 @@
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "2023",
    "2023-제미나이"
@@ -8475,7 +7961,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -8507,7 +7993,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4192",
    "4192-피클"
@@ -8541,7 +8027,7 @@
   "angle": "네이버폼 생활·문화",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이"
@@ -8575,7 +8061,7 @@
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832",
    "4832-제미나이"
@@ -8609,7 +8095,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8642,7 +8128,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8675,7 +8161,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8708,7 +8194,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8741,7 +8227,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
@@ -8774,7 +8260,7 @@
   "angle": "넓게 찾기",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20",
-  "status": "new",
+  "status": "active",
   "sources": [
    "4832-피클-A혼자"
   ],
