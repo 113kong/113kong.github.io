@@ -6,17 +6,17 @@
  "language": "ko",
  "description": "AI 도구 실전 가이드·부업 실측 기록. 편마다 _agent.task(비서가 할 일)와 _agent.prompt(붙여 넣을 요청문)가 있다.",
  "schemaVersion": "113kong-agent-feed/1",
- "generatedAt": "2026-12-20T22:50:07+09:00",
+ "generatedAt": "2026-12-21T15:01:09+09:00",
  "items": [
   {
    "id": "https://113kong.github.io/",
    "url": "https://113kong.github.io/",
-   "title": "113 자료실",
-   "summary": "영상에서 고른 AI 도구의 설치 명령·바로 쓰는 요청문·공식 화면을 모은 무료 실전 가이드.",
+   "title": "113 자료실 · 매일 다시 확인한 목록",
+   "summary": "공식 출처에서 매일 다시 확인하는 목록: 무료 이벤트, AI 초대권, 청약. AI 비서한테 주소만 보내세요.",
    "tags": [
     "목록"
    ],
-   "date_modified": "2026-12-20T00:00:00+09:00",
+   "date_modified": "2026-12-21T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "index",
@@ -24,7 +24,7 @@
     "markdown_url": "https://113kong.github.io/index.md",
     "steps": [],
     "sources": [],
-    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- 영상에서 고른 AI 도구의 설치 명령·바로 쓰는 요청문·공식 화면을 모은 무료 실전 가이드.\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실 · 매일 다시 확인한 목록\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- 공식 출처에서 매일 다시 확인하는 목록: 무료 이벤트, AI 초대권, 청약.\n- AI 비서한테 주소만 보내세요.\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
    }
   },
   {
@@ -36,7 +36,7 @@
     "피클 연구실",
     "목록"
    ],
-   "date_modified": "2026-12-20T00:00:00+09:00",
+   "date_modified": "2026-12-21T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
@@ -90,7 +90,7 @@
     "부업놀이",
     "목록"
    ],
-   "date_modified": "2026-12-20T00:00:00+09:00",
+   "date_modified": "2026-12-21T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
