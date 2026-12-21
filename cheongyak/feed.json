@@ -1,0 +1,1197 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "113 자료실 청약",
+ "home_page_url": "https://113kong.github.io/cheongyak/",
+ "feed_url": "https://113kong.github.io/cheongyak/feed.json",
+ "language": "ko",
+ "description": "청약홈·LH청약플러스 공고 실측 목록, 무순위·잔여세대 포함, 마감 임박순, 접수·발표·분양가·세대수·공식 상세 링크",
+ "generatedAt": "2026-12-21T13:05:55+09:00",
+ "_agent": {
+  "task": "Filter to the user's region/price/deadline, soonest deadline first, always with official_url. Listing only: eligibility and money are the user's call on the official notice. Do not drop missed_by_main_list rows.",
+  "markdown_url": "https://113kong.github.io/cheongyak.md",
+  "attribution": "출처: AI정리 113 자료실 청약 (113kong.github.io/cheongyak)",
+  "sort": "접수마감, 접수시작, 행ID",
+  "prompt": "[청약 목록 · 113 자료실 · 2026-12-21 실측 40곳]\n기계용: https://113kong.github.io/cheongyak/feed.json (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/cheongyak/feed.json)\n\n이 목록에서 내 조건(지역·가격·마감)에 맞는 것만 마감 가까운 순으로 골라 줘. 무순위·잔여세대도 빼지 말고. 항목마다 공식 상세 링크를 같이 주고, 신청 자격은 공식 공고문에서 다시 확인하라고 알려 줘.\n\n- 시흥 은계 에피트(조합원 취소분)(2회차) | 경기 시흥시 · APT · 접수 12.21~12.22 · 발표 12.29 · 3.1억~4.5억 · 3세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635\n- 부경경마공원역 대방 디에트르 더리버(AP1BL) | 부산 강서구 · 민간임대 · 접수 12.21~12.22 · 발표 12.28 · 1.94억~1.95억 · 75세대 | https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03\n- 두산위브더제니스 센트럴 사하 | 부산 사하구 · 무순위 · 접수 12.22 · 발표 12.28 · 4.6억 · 1세대 | https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324\n- 부산연지자이2차 | 부산 부산진구 · LH 잔여 · 접수 7.23~12.23 · 45세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020325&uppAisTpCd=05\n- 울산 중산디아채 | 울산 북구 · LH 잔여 · 접수 9.1~12.23 · 2.01억~2.25억 · 8세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020518&uppAisTpCd=05\n- 중동 경남아너스빌 | 부산 해운대구 · LH 잔여 · 접수 11.16~12.23 · 3.07억~3.23억 · 8세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021006&uppAisTpCd=05\n- 영등 해모로 에클라임 | 전북 익산시 · APT · 접수 12.21~12.23 · 발표 12.30 · 2.42억~5.1억 · 393세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634\n- 더루나스535 | 광주 북구 · APT · 접수 12.21~12.23 · 발표 12.30 · 4.90억~7.23억 · 173세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447\n- 대신 해모로 클래시움 | 부산 서구 · APT · 접수 12.21~12.23 · 발표 12.30 · 5.53억~7.74억 · 258세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609\n- 힐스테이트 울산역리버포레 | 울산 울주군 · APT · 접수 12.21~12.23 · 발표 12.30 · 6.57억~7.14억 · 436세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629\n- e편한세상 센텀 리버루체 | 부산 해운대구 · APT · 접수 12.21~12.23 · 발표 12.30 · 4.60억~8.90억 · 259세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624\n- 양정엘리온 | 부산 부산진구 · APT · 접수 12.21~12.23 · 발표 12.31 · 4.90억~5.01억 · 70세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606\n- 동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차) | 경기 화성시 · 무순위 · 접수 12.23 · 발표 12.29 · 4.70억~5.48억 · 7세대 | https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323\n- 고촌센트럴자이(15차) | 경기 김포시 · 임의공급 · 접수 12.23 · 발표 12.29 · 7.45억~9.38억 · 9세대 | https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275\n- 남한산성입구역 한신더휴 아르크엘 | 경기 성남시 · APT · 접수 12.21~12.24 · 발표 12.31 · 2.0억~14.9억 · 140세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610\n- 힐스테이트 고덕엘리스트 A35BL | 경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.4 · 5.15억~5.79억 · 753세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646\n- 힐스테이트 고덕엘리스트 A34BL | 경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.5 · 3.94억~4.54억 · 679세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645\n- 힐스테이트 고덕엘리스트 A31BL | 경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.6 · 5.02억~5.71억 · 690세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640\n- 수원당수지구 B-3블록 공공분양주택 | 경기 수원시 · 공공분양 · 접수 12.28~12.30 · 발표 1.14 · 4.7억~7.3억 · 394세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648\n- 검단 서해그랑블 라비에 | 인천 검단구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.9억~6.0억 · 620세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616\n- 영종에테르자이르네 | 인천 영종구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.9억~7.8억 · 438세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628\n- 엘리프 진주 | 경남 진주시 · APT · 접수 12.28~12.30 · 발표 1.6 · 4.82억~5.63억 · 588세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641\n- 대전도안 라온프라이빗 | 대전 서구 · APT · 접수 12.28~12.30 · 발표 1.6 · 6.9억~7.0억 · 264세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623\n- 지웰 엘리움 양주 덕계역(2회차) | 경기 양주시 · APT · 접수 12.28~12.30 · 발표 1.6 · 2.87억~3.51억 · 240세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642\n- 괴정역 푸르지오 더 센트럴 | 부산 사하구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.53억~5.63억 · 228세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620\n- 전북권 다세대주택(삼천리버빌 등 7개단지) | 전북 전주시 · LH 잔여 · 접수 4.16~12.31 · 274세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019178&uppAisTpCd=05\n- 광주전남혁신 빛가람LH3단지 | 전남 나주시 · LH 잔여 · 접수 10.28~12.31 · 141세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020906&uppAisTpCd=05\n- 에르노 클래식 청주 | 충북 청주시 · APT · 접수 12.28~12.31 · 발표 1.8 · 5.16억~6.63억 · 612세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569\n- 시흥거모지구 A-10블록 공공분양주택(본청약) | 경기 시흥시 · 공공분양 · 접수 12.21~1.5 · 발표 1.15 · 3.7억~4.7억 · 301세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644\n- 장안 솔렌시아 아파트 | 서울 동대문구 · APT · 접수 12.31~1.6 · 발표 1.12 · 7.87억~8.72억 · 39세대 | https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613\n- 대구노원한신더휴 | 대구 북구 · LH 잔여 · 접수 5.1~3.30 · 발표 3.31 · 19세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019811&uppAisTpCd=05\n- 영천해피포유 | 경북 영천시 · LH 잔여 · 접수 8.12~4.30 · 55세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020248&uppAisTpCd=05\n- 아산배방LH4단지 오피스텔 | 충남 아산시 · 오피스텔 · 접수 6.1~5.20 · 15세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061097&uppAisTpCd=05\n- 구미화성파크드림 | 경북 구미시 · LH 잔여 · 접수 6.10~5.31 · 4세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020064&uppAisTpCd=05\n- 청주지북B1블록 | 충북 청주시 · 공공분양 · 접수 7.23~7.15 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061145&uppAisTpCd=05\n- 경산진량우림필유 | 경북 경산시 · LH 잔여 · 접수 10.1~8.31 · 15세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020823&uppAisTpCd=05\n- 포항보운메트로타워 | 경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 11세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05\n- 포항금호어울림 | 경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 14세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05\n- 포항세잔베르체 | 경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 12세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05\n- 대전대동2 1BL | 대전 동구 · 공공분양 · 접수 12.21~11.30 · 659세대 | https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061234&uppAisTpCd=05\n\n출처: AI정리 113 자료실 청약 (113kong.github.io/cheongyak)"
+ },
+ "items": [
+  {
+   "id": "https://113kong.github.io/cheongyak/#r009",
+   "url": "https://113kong.github.io/cheongyak/#r009",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+   "title": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "summary": "경기 시흥시 · APT · 접수 12.21~12.22 · 발표 12.29 · 3.1억~4.5억 · 3세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "시흥시",
+    "supply_type": "APT",
+    "notice_no": "2026000635",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-22",
+    "winner_announce": "2026-12-29",
+    "price": "3.1억~4.5억",
+    "units": "3",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+    "doc_url": null,
+    "deadline": "2026-12-22",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r022",
+   "url": "https://113kong.github.io/cheongyak/#r022",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
+   "title": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "summary": "부산 강서구 · 민간임대 · 접수 12.21~12.22 · 발표 12.28 · 1.94억~1.95억 · 75세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "강서구",
+    "supply_type": "민간임대",
+    "notice_no": "2026850059",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-22",
+    "winner_announce": "2026-12-28",
+    "price": "1.94억~1.95억",
+    "units": "75",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
+    "doc_url": null,
+    "deadline": "2026-12-22",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r021",
+   "url": "https://113kong.github.io/cheongyak/#r021",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+   "title": "두산위브더제니스 센트럴 사하",
+   "summary": "부산 사하구 · 무순위 · 접수 12.22 · 발표 12.28 · 4.6억 · 1세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "사하구",
+    "supply_type": "무순위",
+    "notice_no": "2026910324",
+    "apply_start": "2026-12-22",
+    "apply_end": "2026-12-22",
+    "winner_announce": "2026-12-28",
+    "price": "4.6억",
+    "units": "1",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324",
+    "doc_url": null,
+    "deadline": "2026-12-22",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r029",
+   "url": "https://113kong.github.io/cheongyak/#r029",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020325&uppAisTpCd=05",
+   "title": "부산연지자이2차",
+   "summary": "부산 부산진구 · LH 잔여 · 접수 7.23~12.23 · 45세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "부산진구",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020325",
+    "apply_start": "2026-07-23",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-23",
+    "price": null,
+    "units": "45",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020325&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r027",
+   "url": "https://113kong.github.io/cheongyak/#r027",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020518&uppAisTpCd=05",
+   "title": "울산 중산디아채",
+   "summary": "울산 북구 · LH 잔여 · 접수 9.1~12.23 · 2.01억~2.25억 · 8세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "울산",
+    "region_sigungu": "북구",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020518",
+    "apply_start": "2026-09-01",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-23",
+    "price": "2.01억~2.25억",
+    "units": "8",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020518&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r028",
+   "url": "https://113kong.github.io/cheongyak/#r028",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021006&uppAisTpCd=05",
+   "title": "중동 경남아너스빌",
+   "summary": "부산 해운대구 · LH 잔여 · 접수 11.16~12.23 · 3.07억~3.23억 · 8세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "해운대구",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300021006",
+    "apply_start": "2026-11-16",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-23",
+    "price": "3.07억~3.23억",
+    "units": "8",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021006&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r016",
+   "url": "https://113kong.github.io/cheongyak/#r016",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+   "title": "영등 해모로 에클라임",
+   "summary": "전북 익산시 · APT · 접수 12.21~12.23 · 발표 12.30 · 2.42억~5.1억 · 393세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "전북",
+    "region_sigungu": "익산시",
+    "supply_type": "APT",
+    "notice_no": "2026000634",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-30",
+    "price": "2.42억~5.1억",
+    "units": "393",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r042",
+   "url": "https://113kong.github.io/cheongyak/#r042",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+   "title": "더루나스535",
+   "summary": "광주 북구 · APT · 접수 12.21~12.23 · 발표 12.30 · 4.90억~7.23억 · 173세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "광주",
+    "region_sigungu": "북구",
+    "supply_type": "APT",
+    "notice_no": "2026000447",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-30",
+    "price": "4.90억~7.23억",
+    "units": "173",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000447&pblancNo=2026000447",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r045",
+   "url": "https://113kong.github.io/cheongyak/#r045",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+   "title": "대신 해모로 클래시움",
+   "summary": "부산 서구 · APT · 접수 12.21~12.23 · 발표 12.30 · 5.53억~7.74억 · 258세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "서구",
+    "supply_type": "APT",
+    "notice_no": "2026000609",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-30",
+    "price": "5.53억~7.74억",
+    "units": "258",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+    "doc_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000609&pblancNo=2026000609&atchmnflSeqNo=2050351&atchmnflSn=4",
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r046",
+   "url": "https://113kong.github.io/cheongyak/#r046",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+   "title": "힐스테이트 울산역리버포레",
+   "summary": "울산 울주군 · APT · 접수 12.21~12.23 · 발표 12.30 · 6.57억~7.14억 · 436세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "울산",
+    "region_sigungu": "울주군",
+    "supply_type": "APT",
+    "notice_no": "2026000629",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-30",
+    "price": "6.57억~7.14억",
+    "units": "436",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000629&pblancNo=2026000629",
+    "doc_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000629&pblancNo=2026000629&atchmnflSeqNo=2050385&atchmnflSn=2",
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r047",
+   "url": "https://113kong.github.io/cheongyak/#r047",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+   "title": "e편한세상 센텀 리버루체",
+   "summary": "부산 해운대구 · APT · 접수 12.21~12.23 · 발표 12.30 · 4.60억~8.90억 · 259세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "해운대구",
+    "supply_type": "APT",
+    "notice_no": "2026000624",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-30",
+    "price": "4.60억~8.90억",
+    "units": "259",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000624&pblancNo=2026000624",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r049",
+   "url": "https://113kong.github.io/cheongyak/#r049",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+   "title": "양정엘리온",
+   "summary": "부산 부산진구 · APT · 접수 12.21~12.23 · 발표 12.31 · 4.90억~5.01억 · 70세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "부산진구",
+    "supply_type": "APT",
+    "notice_no": "2026000606",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-31",
+    "price": "4.90억~5.01억",
+    "units": "70",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+    "doc_url": "https://xn--oy2bn1tdgnl65f.com/invite/announcement-full.pdf",
+    "deadline": "2026-12-23",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r020",
+   "url": "https://113kong.github.io/cheongyak/#r020",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+   "title": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+   "summary": "경기 화성시 · 무순위 · 접수 12.23 · 발표 12.29 · 4.70억~5.48억 · 7세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "화성시",
+    "supply_type": "무순위",
+    "notice_no": "2026910323",
+    "apply_start": "2026-12-23",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-29",
+    "price": "4.70억~5.48억",
+    "units": "7",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r024",
+   "url": "https://113kong.github.io/cheongyak/#r024",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275",
+   "title": "고촌센트럴자이(15차)",
+   "summary": "경기 김포시 · 임의공급 · 접수 12.23 · 발표 12.29 · 7.45억~9.38억 · 9세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "김포시",
+    "supply_type": "임의공급",
+    "notice_no": "2026940275",
+    "apply_start": "2026-12-23",
+    "apply_end": "2026-12-23",
+    "winner_announce": "2026-12-29",
+    "price": "7.45억~9.38억",
+    "units": "9",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275",
+    "doc_url": null,
+    "deadline": "2026-12-23",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r007",
+   "url": "https://113kong.github.io/cheongyak/#r007",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+   "title": "남한산성입구역 한신더휴 아르크엘",
+   "summary": "경기 성남시 · APT · 접수 12.21~12.24 · 발표 12.31 · 2.0억~14.9억 · 140세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "성남시",
+    "supply_type": "APT",
+    "notice_no": "2026000610",
+    "apply_start": "2026-12-21",
+    "apply_end": "2026-12-24",
+    "winner_announce": "2026-12-31",
+    "price": "2.0억~14.9억",
+    "units": "140",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+    "doc_url": null,
+    "deadline": "2026-12-24",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r004",
+   "url": "https://113kong.github.io/cheongyak/#r004",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+   "title": "힐스테이트 고덕엘리스트 A35BL",
+   "summary": "경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.4 · 5.15억~5.79억 · 753세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "평택시",
+    "supply_type": "공공분양",
+    "notice_no": "2026000646",
+    "apply_start": "2026-12-22",
+    "apply_end": "2026-12-24",
+    "winner_announce": "2027-01-04",
+    "price": "5.15억~5.79억",
+    "units": "753",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+    "doc_url": null,
+    "deadline": "2026-12-24",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r005",
+   "url": "https://113kong.github.io/cheongyak/#r005",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+   "title": "힐스테이트 고덕엘리스트 A34BL",
+   "summary": "경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.5 · 3.94억~4.54억 · 679세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "평택시",
+    "supply_type": "공공분양",
+    "notice_no": "2026000645",
+    "apply_start": "2026-12-22",
+    "apply_end": "2026-12-24",
+    "winner_announce": "2027-01-05",
+    "price": "3.94억~4.54억",
+    "units": "679",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+    "doc_url": null,
+    "deadline": "2026-12-24",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r006",
+   "url": "https://113kong.github.io/cheongyak/#r006",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+   "title": "힐스테이트 고덕엘리스트 A31BL",
+   "summary": "경기 평택시 · 공공분양 · 접수 12.22~12.24 · 발표 1.6 · 5.02억~5.71억 · 690세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "평택시",
+    "supply_type": "공공분양",
+    "notice_no": "2026000640",
+    "apply_start": "2026-12-22",
+    "apply_end": "2026-12-24",
+    "winner_announce": "2027-01-06",
+    "price": "5.02억~5.71억",
+    "units": "690",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+    "doc_url": null,
+    "deadline": "2026-12-24",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r003",
+   "url": "https://113kong.github.io/cheongyak/#r003",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+   "title": "수원당수지구 B-3블록 공공분양주택",
+   "summary": "경기 수원시 · 공공분양 · 접수 12.28~12.30 · 발표 1.14 · 4.7억~7.3억 · 394세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "수원시",
+    "supply_type": "공공분양",
+    "notice_no": "2026000648",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-14",
+    "price": "4.7억~7.3억",
+    "units": "394",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+    "doc_url": null,
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r014",
+   "url": "https://113kong.github.io/cheongyak/#r014",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+   "title": "검단 서해그랑블 라비에",
+   "summary": "인천 검단구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.9억~6.0억 · 620세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "인천",
+    "region_sigungu": "검단구",
+    "supply_type": "APT",
+    "notice_no": "2026000616",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-07",
+    "price": "5.9억~6.0억",
+    "units": "620",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616",
+    "doc_url": null,
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r015",
+   "url": "https://113kong.github.io/cheongyak/#r015",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+   "title": "영종에테르자이르네",
+   "summary": "인천 영종구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.9억~7.8억 · 438세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "인천",
+    "region_sigungu": "영종구",
+    "supply_type": "APT",
+    "notice_no": "2026000628",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-07",
+    "price": "5.9억~7.8억",
+    "units": "438",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628",
+    "doc_url": null,
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r017",
+   "url": "https://113kong.github.io/cheongyak/#r017",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+   "title": "엘리프 진주",
+   "summary": "경남 진주시 · APT · 접수 12.28~12.30 · 발표 1.6 · 4.82억~5.63억 · 588세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경남",
+    "region_sigungu": "진주시",
+    "supply_type": "APT",
+    "notice_no": "2026000641",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-06",
+    "price": "4.82억~5.63억",
+    "units": "588",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641",
+    "doc_url": null,
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r023",
+   "url": "https://113kong.github.io/cheongyak/#r023",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+   "title": "대전도안 라온프라이빗",
+   "summary": "대전 서구 · APT · 접수 12.28~12.30 · 발표 1.6 · 6.9억~7.0억 · 264세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "대전",
+    "region_sigungu": "서구",
+    "supply_type": "APT",
+    "notice_no": "2026000623",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-06",
+    "price": "6.9억~7.0억",
+    "units": "264",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000623&pblancNo=2026000623",
+    "doc_url": null,
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r043",
+   "url": "https://113kong.github.io/cheongyak/#r043",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+   "title": "지웰 엘리움 양주 덕계역(2회차)",
+   "summary": "경기 양주시 · APT · 접수 12.28~12.30 · 발표 1.6 · 2.87억~3.51억 · 240세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "양주시",
+    "supply_type": "APT",
+    "notice_no": "2026000642",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-06",
+    "price": "2.87억~3.51억",
+    "units": "240",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+    "doc_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2",
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r044",
+   "url": "https://113kong.github.io/cheongyak/#r044",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+   "title": "괴정역 푸르지오 더 센트럴",
+   "summary": "부산 사하구 · APT · 접수 12.28~12.30 · 발표 1.7 · 5.53억~5.63억 · 228세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "부산",
+    "region_sigungu": "사하구",
+    "supply_type": "APT",
+    "notice_no": "2026000620",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-30",
+    "winner_announce": "2027-01-07",
+    "price": "5.53억~5.63억",
+    "units": "228",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620",
+    "doc_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000620&pblancNo=2026000620&atchmnflSeqNo=2053011&atchmnflSn=5",
+    "deadline": "2026-12-30",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r041",
+   "url": "https://113kong.github.io/cheongyak/#r041",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019178&uppAisTpCd=05",
+   "title": "전북권 다세대주택(삼천리버빌 등 7개단지)",
+   "summary": "전북 전주시 · LH 잔여 · 접수 4.16~12.31 · 274세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "전북",
+    "region_sigungu": "전주시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300019178",
+    "apply_start": "2025-04-16",
+    "apply_end": "2026-12-31",
+    "winner_announce": "2026-12-31",
+    "price": null,
+    "units": "274",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019178&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2026-12-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r030",
+   "url": "https://113kong.github.io/cheongyak/#r030",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020906&uppAisTpCd=05",
+   "title": "광주전남혁신 빛가람LH3단지",
+   "summary": "전남 나주시 · LH 잔여 · 접수 10.28~12.31 · 141세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "전남",
+    "region_sigungu": "나주시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020906",
+    "apply_start": "2026-10-28",
+    "apply_end": "2026-12-31",
+    "winner_announce": "2026-12-31",
+    "price": null,
+    "units": "141",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020906&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2026-12-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r018",
+   "url": "https://113kong.github.io/cheongyak/#r018",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+   "title": "에르노 클래식 청주",
+   "summary": "충북 청주시 · APT · 접수 12.28~12.31 · 발표 1.8 · 5.16억~6.63억 · 612세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "충북",
+    "region_sigungu": "청주시",
+    "supply_type": "APT",
+    "notice_no": "2026000569",
+    "apply_start": "2026-12-28",
+    "apply_end": "2026-12-31",
+    "winner_announce": "2027-01-08",
+    "price": "5.16억~6.63억",
+    "units": "612",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569",
+    "doc_url": null,
+    "deadline": "2026-12-31",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r008",
+   "url": "https://113kong.github.io/cheongyak/#r008",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+   "title": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "summary": "경기 시흥시 · 공공분양 · 접수 12.21~1.5 · 발표 1.15 · 3.7억~4.7억 · 301세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "경기",
+    "region_sigungu": "시흥시",
+    "supply_type": "공공분양",
+    "notice_no": "2026000644",
+    "apply_start": "2026-12-21",
+    "apply_end": "2027-01-05",
+    "winner_announce": "2027-01-15",
+    "price": "3.7억~4.7억",
+    "units": "301",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+    "doc_url": null,
+    "deadline": "2027-01-05",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r001",
+   "url": "https://113kong.github.io/cheongyak/#r001",
+   "external_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+   "title": "장안 솔렌시아 아파트",
+   "summary": "서울 동대문구 · APT · 접수 12.31~1.6 · 발표 1.12 · 7.87억~8.72억 · 39세대",
+   "language": "ko",
+   "tags": [
+    "청약"
+   ],
+   "_agent": {
+    "region_sido": "서울",
+    "region_sigungu": "동대문구",
+    "supply_type": "APT",
+    "notice_no": "2026000613",
+    "apply_start": "2026-12-31",
+    "apply_end": "2027-01-06",
+    "winner_announce": "2027-01-12",
+    "price": "7.87억~8.72억",
+    "units": "39",
+    "apply_at": "청약홈",
+    "official_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+    "doc_url": null,
+    "deadline": "2027-01-06",
+    "missed_by_main_list": false,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r031",
+   "url": "https://113kong.github.io/cheongyak/#r031",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019811&uppAisTpCd=05",
+   "title": "대구노원한신더휴",
+   "summary": "대구 북구 · LH 잔여 · 접수 5.1~3.30 · 발표 3.31 · 19세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "대구",
+    "region_sigungu": "북구",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300019811",
+    "apply_start": "2026-05-01",
+    "apply_end": "2027-03-30",
+    "winner_announce": "2027-03-31",
+    "price": null,
+    "units": "19",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300019811&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-03-30",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r033",
+   "url": "https://113kong.github.io/cheongyak/#r033",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020248&uppAisTpCd=05",
+   "title": "영천해피포유",
+   "summary": "경북 영천시 · LH 잔여 · 접수 8.12~4.30 · 55세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "영천시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020248",
+    "apply_start": "2026-08-12",
+    "apply_end": "2027-04-30",
+    "winner_announce": "2027-04-30",
+    "price": null,
+    "units": "55",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020248&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-04-30",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r040",
+   "url": "https://113kong.github.io/cheongyak/#r040",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061097&uppAisTpCd=05",
+   "title": "아산배방LH4단지 오피스텔",
+   "summary": "충남 아산시 · 오피스텔 · 접수 6.1~5.20 · 15세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "충남",
+    "region_sigungu": "아산시",
+    "supply_type": "오피스텔",
+    "notice_no": "0000061097",
+    "apply_start": "2026-06-01",
+    "apply_end": "2027-05-20",
+    "winner_announce": null,
+    "price": null,
+    "units": "15",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061097&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-05-20",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r034",
+   "url": "https://113kong.github.io/cheongyak/#r034",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020064&uppAisTpCd=05",
+   "title": "구미화성파크드림",
+   "summary": "경북 구미시 · LH 잔여 · 접수 6.10~5.31 · 4세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "구미시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020064",
+    "apply_start": "2026-06-10",
+    "apply_end": "2027-05-31",
+    "winner_announce": "2027-05-31",
+    "price": null,
+    "units": "4",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020064&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-05-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r038",
+   "url": "https://113kong.github.io/cheongyak/#r038",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061145&uppAisTpCd=05",
+   "title": "청주지북B1블록",
+   "summary": "충북 청주시 · 공공분양 · 접수 7.23~7.15",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "충북",
+    "region_sigungu": "청주시",
+    "supply_type": "공공분양",
+    "notice_no": "0000061145",
+    "apply_start": "2026-07-23",
+    "apply_end": "2027-07-15",
+    "winner_announce": null,
+    "price": null,
+    "units": null,
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061145&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-07-15",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r032",
+   "url": "https://113kong.github.io/cheongyak/#r032",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020823&uppAisTpCd=05",
+   "title": "경산진량우림필유",
+   "summary": "경북 경산시 · LH 잔여 · 접수 10.1~8.31 · 15세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "경산시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300020823",
+    "apply_start": "2026-10-01",
+    "apply_end": "2027-08-31",
+    "winner_announce": "2027-08-31",
+    "price": null,
+    "units": "15",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300020823&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-08-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r035",
+   "url": "https://113kong.github.io/cheongyak/#r035",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+   "title": "포항보운메트로타워",
+   "summary": "경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 11세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "포항시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300021169",
+    "apply_start": "2027-01-07",
+    "apply_end": "2027-10-31",
+    "winner_announce": "2027-10-31",
+    "price": null,
+    "units": "11",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-10-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r036",
+   "url": "https://113kong.github.io/cheongyak/#r036",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+   "title": "포항금호어울림",
+   "summary": "경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 14세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "포항시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300021169",
+    "apply_start": "2027-01-07",
+    "apply_end": "2027-10-31",
+    "winner_announce": "2027-10-31",
+    "price": null,
+    "units": "14",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-10-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r037",
+   "url": "https://113kong.github.io/cheongyak/#r037",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+   "title": "포항세잔베르체",
+   "summary": "경북 포항시 · LH 잔여 · 접수 1.7~10.31 · 12세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "경북",
+    "region_sigungu": "포항시",
+    "supply_type": "잔여세대",
+    "notice_no": "2015122300021169",
+    "apply_start": "2027-01-07",
+    "apply_end": "2027-10-31",
+    "winner_announce": "2027-10-31",
+    "price": null,
+    "units": "12",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=03&mi=1027&panId=2015122300021169&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-10-31",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  },
+  {
+   "id": "https://113kong.github.io/cheongyak/#r039",
+   "url": "https://113kong.github.io/cheongyak/#r039",
+   "external_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061234&uppAisTpCd=05",
+   "title": "대전대동2 1BL",
+   "summary": "대전 동구 · 공공분양 · 접수 12.21~11.30 · 659세대",
+   "language": "ko",
+   "tags": [
+    "청약",
+    "무순위·잔여"
+   ],
+   "_agent": {
+    "region_sido": "대전",
+    "region_sigungu": "동구",
+    "supply_type": "공공분양",
+    "notice_no": "0000061234",
+    "apply_start": "2026-12-21",
+    "apply_end": "2027-11-30",
+    "winner_announce": null,
+    "price": null,
+    "units": "659",
+    "apply_at": "LH청약플러스",
+    "official_url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061234&uppAisTpCd=05",
+    "doc_url": null,
+    "deadline": "2027-11-30",
+    "missed_by_main_list": true,
+    "checked_at": "2026-12-21T12:28+09:00",
+    "verified": true
+   }
+  }
+ ]
+}
