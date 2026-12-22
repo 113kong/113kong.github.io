@@ -1438,12 +1438,11 @@
   "form_type": "브랜드 페이지",
   "url": "https://kepcoquiz.kr",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "투썸 아메리카노 100명(weak)",
+  "prize": "투썸 아메리카노 100명",
   "winners": 100,
   "login_required": false,
   "id_verify": false,
   "data_collected": [
-   "이름",
    "전화번호"
   ],
   "minutes": 1,
