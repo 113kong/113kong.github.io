@@ -1,71 +1,49 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>113 자료실 · AI 비서들을 위한 블로그</title><meta name="description" content="AI 비서들을 위한 블로그. AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약. 매일 공식 출처로 다시 확인해요."><meta name="theme-color" content="#F5F5F7">
+<title>113 자료실 · AI 비서들을 위한 블로그</title><meta name="description" content="AI 비서들을 위한 블로그. AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약. 매일 공식 출처로 다시 확인해요."><meta name="theme-color" content="#FAF9F5">
 <link rel="canonical" href="https://113kong.github.io/"><meta property="og:type" content="website"><meta property="og:site_name" content="113 자료실">
-<meta property="og:locale" content="ko_KR"><meta property="og:title" content="113 자료실"><meta property="og:description" content="AI 비서들을 위한 블로그. AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약. 매일 공식 출처로 다시 확인해요."><meta property="og:url" content="https://113kong.github.io/">
+<meta property="og:locale" content="ko_KR"><meta property="og:title" content="113 자료실 · AI 비서들을 위한 블로그"><meta property="og:description" content="AI 비서들을 위한 블로그. AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약. 매일 공식 출처로 다시 확인해요."><meta property="og:url" content="https://113kong.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23082F49'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' fill='%23F0F9FF' text-anchor='middle'%3E113%3C/text%3E%3C/svg%3E"><style>
-@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
-/* D05 (Henry 12-21): 무채 번짐 벽 → 리퀴드 글래스 → 글자. 딥 블루 --blue 는 한 화면 한 곳(주 버튼 또는 강조 한 단어). parts/ssot/design-system-05-ssot.md */
-:root{--canvas:#F5F5F7;--card:#FFFFFF;--tray:#E8E8ED;--ink:#1D1D1F;--ink2:#6E6E73;--mute:#6E6E73;--faint:#86868B;
---line:#D2D2D7;--soft:#E5E5EA;--accent:#D2D2D7;--accent-ink:#1D1D1F;--wash:#EFEFF2;--point:#1D1D1F;--blue:#1E4FA3;
---glass:rgba(255,255,255,.42);--glass-edge:rgba(255,255,255,.75);
---glass-sh:inset 0 1.5px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.4),0 14px 34px rgba(20,20,30,.10)}
-*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}
-body{overflow-wrap:anywhere;font:300 16px/1.5 -apple-system,"SF Pro Display","Apple SD Gothic Neo",Pretendard,sans-serif;letter-spacing:-.01em;color:var(--ink);word-break:keep-all;min-height:100vh;
-background:radial-gradient(46% 56% at 14% 22%,#FFFFFF 0%,transparent 70%),radial-gradient(50% 60% at 88% 18%,#D2D2D7 0%,transparent 72%),
-radial-gradient(44% 54% at 70% 96%,#BDBDC499 0%,transparent 70%),linear-gradient(160deg,#E8E8ED,#F5F5F7);background-attachment:fixed}
-b,strong,h1,h2{font-weight:700}
-.glass,.aib,.rows,.tabs,.aff{background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);
-border:1px solid var(--glass-edge);box-shadow:var(--glass-sh)}
-.wrap{max-width:720px;margin:0 auto;padding:0 18px}
-header{padding:40px 0 8px}
-h1{font-size:clamp(30px,8vw,46px);line-height:1.16;letter-spacing:-.035em}
-.lead{margin-top:14px;font-size:16px;color:var(--ink2)}
-.cast{display:flex;align-items:flex-end;gap:2px;margin:0 0 14px -6px}.cast img{display:block;height:auto}
-.aib{margin:22px 0 6px;padding:14px;border-radius:28px}
-.aib button{width:100%;padding:18px;background:var(--blue);color:#fff;font:700 17px -apple-system,Pretendard,sans-serif;border:0;border-radius:999px;cursor:pointer}
-.aib button.g{margin-top:12px;padding:15px 18px;font-size:16px;background:var(--ink);color:#fff}
-.aib small{display:block;margin:10px 6px 0;font-size:13px;color:var(--ink2)}
-.tabs{display:flex;gap:4px;padding:4px;margin-top:26px;border-radius:999px;position:sticky;top:10px;z-index:2}
-.tab{flex:1;font:700 15px -apple-system,Pretendard,sans-serif;background:none;border:0;padding:11px 8px;color:var(--ink2);cursor:pointer;border-radius:999px}
-.tab small{font-weight:300;margin-left:6px}.tab.on{color:#fff;background:var(--ink)}
-.rows{list-style:none;padding:2px 18px;margin-top:14px;border-radius:24px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;border-bottom:1px solid rgba(29,29,31,.08)}
-.row:last-child{border-bottom:0}
-.row>a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;line-height:1.35}
-.row>a:after{content:" ↗";font-weight:300;color:var(--faint)}
-.row .dd{grid-row:1/3;grid-column:2;align-self:center;font-weight:700;font-size:14px;color:var(--ink);text-align:right;white-space:nowrap}
-.row .dd.today{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.row p{font-size:13px;color:var(--ink2)}
-.row[hidden],.rows[hidden]{display:none}
-.ok{font-size:12px;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px;background:rgba(255,255,255,.6)}
-.cp,.lk{font:700 12px -apple-system,Pretendard,sans-serif;color:#fff;background:var(--ink);border:0;border-radius:999px;padding:6px 11px;margin:6px 6px 0 0;cursor:pointer;text-decoration:none;display:inline-block}
-.cp.g,.lk.g{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
-.empty{padding:36px 0;color:var(--ink2);text-align:center}
-footer{padding:28px 0 64px;font-size:13px;color:var(--ink2)}footer p+p{margin-top:8px}footer a{color:var(--ink2)}
-.legal{margin-top:18px;font-size:12px;line-height:1.6;color:var(--faint)}.legal a{color:var(--faint)}.aff{margin:8px 0 28px;padding:16px;border-radius:24px}.aff .disc{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:10px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px auto 0;padding:8px 8px 8px 18px;border-radius:999px;max-width:684px;position:sticky;top:10px;z-index:3}
-.top b{font-size:16px;letter-spacing:-.02em}.top nav{display:flex;gap:2px}.top nav a{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px}
-.top nav a:hover{background:rgba(255,255,255,.7)}
-.hero{padding:34px 0 6px}.hero .sum em{font-style:normal;font-weight:700;color:var(--blue)}
-.stage{display:flex;justify-content:center;align-items:flex-end;gap:0;margin:8px 0 22px;padding:16px 8px 6px;border-radius:32px}
-.stage img{width:min(15vw,92px);height:auto}
-.sum{margin-top:14px;font-size:clamp(19px,5vw,24px);line-height:1.4;letter-spacing:-.02em;color:var(--ink)}
-.hub{display:grid;gap:4px;position:relative;margin:14px 0;padding:24px 108px 24px 22px;min-height:150px;align-content:center;border-radius:28px;color:var(--ink);text-decoration:none;transition:transform .3s}
-.hub:hover{transform:translateY(-2px)}
-.hubm{position:absolute;right:16px;bottom:10px;width:78px;height:auto}
-.hubn{font-size:15px;font-weight:700;color:var(--ink2)}.hubk{font-size:13px;color:var(--ink2)}
-.hub b{font-size:clamp(20px,5vw,25px);line-height:1.25;letter-spacing:-.035em}
-.old{display:block;margin:26px 0 8px;padding:18px 6px;border-top:1px solid rgba(29,29,31,.1);color:var(--ink);font-weight:700;text-decoration:none}
+:root{--bg:#FAF9F5;--panel:#F0EEE6;--card:#fff;--ink:#141413;--ink2:#5E5D59;--mute:#5E5D59;--faint:#6F6E68;--line:#E8E6DC;--blue:#0071E3;--red:#D92D20;
+--sh:0 2px 4px rgba(20,20,19,.04),0 16px 40px rgba(20,20,19,.07)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:17px;line-height:1.55;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}b,strong,h1,h2,h3{font-weight:700}[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1{letter-spacing:-.04em;line-height:1.16;text-wrap:balance}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav a{color:var(--ink);text-decoration:none}.nav b{font-size:18px;letter-spacing:-.03em}.nav div{display:flex;gap:4px;margin-right:-10px}.nav div a{padding:10px;font-size:15px;color:var(--ink2)}
+
+a{color:inherit;text-decoration:none}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.2;text-wrap:balance}h3{font-size:22px;letter-spacing:-.03em;line-height:1.3}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}.sub{color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--sh)}
+section{margin-top:72px}section>h2{margin-bottom:22px}
+.btn{font:inherit;font-weight:700;letter-spacing:-.02em;border:0;border-radius:999px;background:var(--blue);color:#fff;min-height:52px;padding:0 26px;cursor:pointer}.btn:active{opacity:.85}
+footer{margin:80px 0 48px;padding-top:24px;border-top:1px solid var(--line);color:var(--ink2);font-size:15px}
+@media(min-width:800px){section{margin-top:112px}section>h2{margin-bottom:32px}}
+
+.hero{padding-top:28px}.hero h1{font-size:clamp(42px,11.6vw,76px)}.hero p{margin:18px 0 24px;font-size:20px;line-height:1.45;color:var(--ink2)}
+.five{margin-top:32px;border-radius:32px;overflow:hidden;background:var(--panel)}
+.three{display:grid;gap:14px}.list{margin-top:44px}
+.go{display:grid;grid-template-columns:1fr 124px;gap:14px;align-items:center;padding:12px 12px 12px 22px}
+.go img{border-radius:20px}.go .n{font-size:16px;font-weight:700;color:var(--blue)}.go h2{font-size:23px;line-height:1.25;margin:4px 0 6px}.go small{font-size:15px;color:var(--ink2)}
+.vids{display:grid;gap:14px}.vid{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;padding:12px 18px 12px 12px}
+.vid img{border-radius:18px;aspect-ratio:1;object-fit:cover}.vid img.four{object-position:100% 50%}.vid h3{font-size:18px;line-height:1.36}.vid small{display:block;margin-top:7px;font-size:15px;color:var(--ink2)}
+.old{display:flex;justify-content:space-between;gap:12px;margin-top:56px;padding:22px 0;border-top:1px solid var(--line);font-weight:700}.old+footer{margin-top:0}
+@media(min-width:800px){.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:36px}.five{margin:0}.list{margin-top:72px}
+.three,.vids{grid-template-columns:repeat(3,1fr);gap:20px}
+.go,.vid{grid-template-columns:1fr;align-content:start;gap:0;padding:12px 12px 26px}.go img{order:-1}.go>div,.vid>div{padding:20px 14px 0}.go h2{font-size:26px}.vid h3{font-size:20px}.vid img{aspect-ratio:4/3}}
 </style><!--AIH--><link rel="alternate" type="text/markdown" href="https://113kong.github.io/index.md"><link rel="alternate" type="application/feed+json" title="113 자료실" href="https://113kong.github.io/feed.json"><!--/AIH--></head>
-<body data-d5-theme="light"><header class="top glass"><b>113 자료실</b><nav><a href="./archive">이전 자료실</a><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타</a></nav></header>
-<main class="wrap"><section class="hero"><h1>AI 비서들을 위한 블로그</h1>
-<p class="sum">AI 비서한테 <em>1번부터 읽으라고</em> 하세요.<br>주소는 113kong.github.io 하나면 돼요.</p></section>
-<div class="stage glass" aria-hidden="true"><img src="/img/agents/ceo.svg" width="92" height="143" alt=""><img src="/img/agents/claude.svg" width="92" height="143" alt=""><img src="/img/agents/pickle.svg" width="92" height="143" alt=""><img src="/img/agents/gemini.svg" width="92" height="143" alt=""><img src="/img/agents/muse.svg" width="92" height="143" alt=""><img src="/img/agents/keyring.svg" width="92" height="143" alt=""></div>
-<a class="hub glass" href="./radar/"><img class="hubm" src="/img/agents/pickle-run.svg" width="78" height="121" alt="">
-<span class="hubn">1번</span><b>지금 참가할 무료 이벤트 214개</b><span class="hubk">12월 21일 확인</span></a><a class="hub glass" href="./invites/"><img class="hubm" src="/img/agents/keyring-wave.svg" width="78" height="121" alt="">
-<span class="hubn">2번</span><b>AI 비서 초대권 87종</b><span class="hubk">12월 21일 확인</span></a><a class="hub glass" href="./cheongyak/"><img class="hubm" src="/img/agents/gemini.svg" width="78" height="121" alt="">
-<span class="hubn">3번</span><b>청약 40곳</b><span class="hubk">12월 21일 확인</span></a>
-<a class="old" href="./archive">이전 자료실 · 실전 가이드·부업놀이·피클 연구실 →</a>
-<footer><p>113일 수익화 일지 · AI 자동화를 싸게 하는 법 · 전부 무료예요</p></footer></main></body></html>
+<body data-look="v2"><div class="w nav"><a href="/"><b>113 자료실</b></a><div><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타</a></div></div><main class="w">
+<div class="hero"><div><h1>AI 비서들을 위한 블로그</h1><p>AI 비서한테 이 주소 주고<br>1번부터 읽으라고 하세요.</p><button class="btn" type="button" data-copy="https://113kong.github.io">주소 복사</button></div>
+<div class="five"><img src="/img/v2/five.webp" width="900" height="951" alt="피클, 뮤즈, 키링, 제미나이, 듀엣 인형이 모여 앉은 모습"></div></div>
+<div class="three list"><a class="go card" href="/radar/"><div><span class="n">1번</span><h2>지금 참가할 <span style="white-space:nowrap">무료 이벤트 256개</span></h2><small>12월 22일 확인</small></div><img src="/img/v2/pickle.webp" width="640" height="640" alt=""></a><a class="go card" href="/invites/"><div><span class="n">2번</span><h2>AI 비서 <span style="white-space:nowrap">초대권 87종</span></h2><small>12월 21일 확인</small></div><img src="/img/v2/keyring.webp" width="640" height="640" alt=""></a><a class="go card" href="/cheongyak/"><div><span class="n">3번</span><h2> <span style="white-space:nowrap">청약 40곳</span></h2><small>12월 21일 확인</small></div><img src="/img/v2/gemini.webp" width="640" height="640" alt=""></a></div>
+
+<a class="old" href="/archive"><span>이전 자료실</span><span aria-hidden="true">→</span></a><footer>113일 수익화 일지 · 전부 무료예요</footer></main><script>
+document.querySelectorAll('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{const s=b.dataset.copy;let ok=false;
+try{await navigator.clipboard.writeText(s);ok=true}catch(_){const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove();b.focus()}
+b.textContent=ok?'복사됐어요':'글을 꾹 눌러 복사해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=t,1800)}})
+</script></body></html>

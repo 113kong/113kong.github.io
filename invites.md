@@ -2,7 +2,7 @@
 title: AI 에이전트 초대권·레퍼럴 레이더
 url: https://113kong.github.io/invites/
 tags: [동적 글, AI 에이전트, 초대 코드]
-date_modified: 2026-12-21T15:13:34+09:00
+date_modified: 2026-12-22T12:37:15+09:00
 ---
 
 # AI 에이전트 초대권·레퍼럴 레이더
