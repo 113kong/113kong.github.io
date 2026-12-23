@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>오디오북 스튜디오 · 113 자료실</title>
+<meta name="description" content="설치하면 내 원고가 장마다 나뉜 오디오북이 돼요.">
+<meta name="theme-color" content="#FAF9F5">
+<script>
+/* Before paint: no flash. Without JS the footnotes simply stay open. */
+(function(c){c.add('js');try{if(localStorage.getItem('113-studio-first')==='1')c.add('first')}catch(e){}})(document.documentElement.classList);
+</script>
+<style>
+:root{--bg:#FAF9F5;--panel:#F0EEE6;--card:#fff;--ink:#141413;--ink2:#5E5D59;--line:#E8E6DC;--line2:#D5D2C5;--blue:#0071E3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:18px;line-height:1.6;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,b{font-weight:700}
+ol,ul{list-style:none} i{font-style:normal} a{color:var(--blue)}
+button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+header a{color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:-.03em}
+.sw{display:none;align-items:center;gap:10px;min-height:44px}
+.js .sw{display:flex}
+.sw i{position:relative;width:50px;height:30px;border-radius:15px;background:#8A8880}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+.first .sw i{background:var(--ink)}
+.first .sw i::after{transform:translateX(20px)}
+section{margin-top:112px}
+h1,h2{font-size:clamp(32px,8.4vw,52px);letter-spacing:-.045em;line-height:1.2;text-wrap:balance}
+h2{margin-bottom:36px}
+h3{font-size:24px;letter-spacing:-.035em;line-height:1.3}
+.hero{margin-top:24px;display:grid;gap:24px;justify-items:center;text-align:center}
+
+/* path diagram */
+.path li{position:relative;display:flex;align-items:center;gap:18px;min-height:84px;font-size:22px;letter-spacing:-.03em}
+.path li:not(:last-child)::after{content:"";position:absolute;left:26px;top:68px;height:32px;width:2px;background:var(--line2)}
+.path i{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);font-size:22px;font-weight:700}
+.path .end i{width:54px;height:72px;margin:6px 0;border-radius:14px;border:0;background:var(--blue)}
+
+.step+.step{margin-top:52px}
+.step h3{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.step h3 i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);font-size:17px}
+.paste{background:var(--card);border:1px solid var(--line2);border-radius:20px;padding:20px}
+.paste pre{font:inherit;font-size:16px;line-height:1.6;white-space:pre-wrap}
+.sm pre{font-size:15px;color:var(--ink2)}
+.cp{display:none;width:100%;min-height:50px;margin-top:16px;border-radius:25px;background:var(--ink);color:#fff;font-weight:700}
+.js .cp{display:block} .cp:active{opacity:.85}
+.fn{margin-top:14px;padding:16px 18px;border-radius:16px;background:var(--panel);font-size:16px}
+.fn li+li{margin-top:10px}
+.js:not(.first) .fn{display:none}
+
+footer{height:96px}
+@media(min-width:760px){
+section{margin-top:152px}
+.hero{margin-top:56px;grid-template-columns:320px 1fr;gap:64px;align-items:center;text-align:left}
+.path{display:grid;grid-template-columns:repeat(5,1fr)}
+.path li{flex-direction:column;justify-content:flex-start;text-align:center;gap:16px;font-size:20px;line-height:1.35;padding:0 6px}
+.path li:not(:last-child)::after{left:calc(50% + 42px);top:35px;width:calc(100% - 84px);height:2px}
+.path i{margin:9px 0} .path .end i{margin:0}
+.steps{max-width:720px}
+.cp{width:auto;min-width:160px;padding:0 28px}
+}
+.hero audio{width:100%;max-width:420px}
+.hero .in{display:grid;gap:22px;justify-items:center;width:100%}
+.hero img{display:block;width:min(100%,300px);aspect-ratio:1;border-radius:24px}
+.tr{width:100%;max-width:420px;border-top:1px solid var(--line2)}
+.tr button{display:flex;width:100%;min-height:52px;align-items:center;justify-content:space-between;gap:16px;text-align:left;border-bottom:1px solid var(--line2);padding:8px 2px}
+.tr button[aria-pressed=true]{color:var(--blue);font-weight:700}
+.time{color:var(--ink2)}
+#deep p{color:var(--ink2)}
+.used{margin-top:14px;font-size:16px}
+.now{margin-top:88px} .now h3{font-size:clamp(24px,6.4vw,32px);line-height:1.25} .now p{margin-top:8px}
+@media(min-width:760px){.hero .in{justify-items:start}.hero img{width:320px}.path.p4{grid-template-columns:repeat(4,1fr)}.hero.wide{grid-template-columns:420px 1fr}.now{margin-top:112px}}
+</style></head>
+<body>
+<header><div class="w"><a href="https://113kong.github.io/">113 자료실</a>
+<button class="sw" type="button" role="switch" aria-checked="false">처음이에요<i></i></button></div></header>
+<main class="w">
+<!-- section 1, slot A: our best result, made with production tools. The line under the headline says which. The steps below do not give this. -->
+<section class="hero" id="best"><div class="in"><img src="/studio/audiobook-best.jpg" alt="벽에 시계가 가득한 골목 수리점에서 주인이 시계를 고치는 오디오북 표지"><audio controls preload="metadata" src="/studio/audiobook-best-1.mp3" aria-label="오디오북 스튜디오 최고 견본"></audio><div class="tr"><button type="button" data-src="/studio/audiobook-best-1.mp3" aria-pressed="true"><span>1장. 멈춘 시계</span><span>1:25</span></button><button type="button" data-src="/studio/audiobook-best-2.mp3" aria-pressed="false"><span>2장. 고치는 데 걸리는 시간</span><span>1:33</span></button><button type="button" data-src="/studio/audiobook-best-3.mp3" aria-pressed="false"><span>3장. 다시 가는 시계</span><span>1:50</span></button></div></div><div><h1>우리가 제일 잘 만든 오디오북이에요</h1><p class="time used">Qwen3-TTS · Flow Music · 효과음 · Google Flow</p></div></section>
+<section id="path"><h2>4단계면 끝나요</h2><ol class="path"><li><i>1</i><b>새 폴더 열기</b></li><li><i>2</i><b>설치 글 붙여넣기</b></li><li><i>3</i><b>원고 붙여넣기</b></li><li><i>4</i><b>앞부분 듣고 “좋아”</b></li><li class="end"><i></i><b>오디오북 완성</b></li></ol></section>
+<section id="paste"><h2>복사해서 클로드 코드에 붙여넣으세요</h2><div class="steps"><div class="step"><h3><i>1</i>새 폴더 열기</h3><p><a href="https://code.claude.com/docs/ko/quickstart">클로드 코드가 없다면 먼저 설치</a></p><ul class="fn"><li>클로드 코드: 내 컴퓨터에서 파일을 만들고 프로그램을 돌려 주는 AI예요. 설치하고 로그인해 두세요.</li><li>폴더: 파일을 모아 두는 곳이에요. 바탕화면에 새로 만들고, 클로드 코드로 그 폴더를 여세요. 오디오북이 여기에 모여요.</li><li>맥(macOS 13 이상)과 윈도우 10·11에서 써요. 빈 공간이 2GB 있어야 해요. 가입이나 API 키는 필요 없어요.</li></ul></div><div class="step"><h3><i>2</i>설치 글 붙여넣기</h3><div class="paste"><pre>이 폴더에 오디오북 스튜디오를 설치해줘.
+받는 주소: https://113kong.github.io/studio/audiobook-studio.zip
+
+1. 이 폴더에 GUIDE.md가 없으면, 위 주소의 zip을 받아 이 폴더에 바로 풀어줘.
+2. GUIDE.md를 끝까지 읽고 "설치"를 그대로 해줘.
+3. 시험 소리를 네가 먼저 확인하고, 나한테도 틀어서 들려줘.
+
+가입이나 돈이 드는 일은 하지 마. 막히면 네가 고치고, 내가 꼭 해야 할 일만 한 번에 하나씩 쉬운 말로 물어봐.
+다 되면 "설치 끝"이라고 말해줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>클로드 코드에서 글자를 치는 줄에 붙여넣고 엔터를 누르세요. 맥은 Command+V, 윈도우는 Ctrl+V예요.</li><li>클로드가 해도 되는지 물어보면 읽어 보고 Yes를 고르세요.</li><li>처음 한 번은 1GB쯤 내려받아요. 인터넷이 느리면 10분 넘게 걸려요. 창을 닫지 말고 기다리세요.</li><li>클로드가 “설치 끝”이라고 하고 짧은 시험 소리가 열리면 성공이에요.</li></ul></div><div class="step"><h3><i>3</i>원고 붙여넣기</h3><div class="paste"><pre>이 폴더의 GUIDE.md를 읽고 내 원고로 오디오북을 만들어줘.
+내가 썼거나 써도 되는 글이야. 글은 한 글자도 바꾸지 마.
+장이 맞게 나뉘었는지 보여주고, 앞부분을 먼저 들려줘. 내가 좋다고 하면 끝까지 만들어줘.
+다 되면 첫 장을 틀어줘.
+
+원고 파일: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>원고 파일(txt, 워드)을 그 폴더에 먼저 넣고, 맨 끝 “원고 파일:” 뒤에 파일 이름을 적으세요.</li><li>내가 썼거나 써도 되는 글만 넣으세요. 남의 책은 안 돼요.</li></ul></div><div class="step"><h3><i>4</i>앞부분 듣고 “좋아”</h3><div class="paste"><pre>좋아. 끝까지 만들어줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>목소리가 마음에 안 들면 “다른 목소리도 들려줘”라고 하세요. 열 가지가 있어요.</li><li>잘못 읽은 곳은 “3장에서 이 말을 이렇게 읽어줘”처럼 말로 고치세요.</li><li>서점마다 AI 목소리를 받는 규칙이 달라요. 올리기 전에 확인하세요.</li></ul></div><div class="step"><h3>막히면</h3><div class="paste sm"><pre>오디오북 스튜디오가 막혔어. 이 폴더의 GUIDE.md를 읽고, 방금 나온 오류를 네가 직접 확인해서 고쳐줘.
+오류가 안 보이면 멈춘 명령을 다시 돌려서 찾아줘.
+고친 다음에는 멈춘 곳부터 이어서 끝내줘. 같은 방법이 두 번 안 되면 다른 방법을 써줘.
+내가 할 일이 있으면 한 번에 하나씩, 쉬운 말로 알려줘.
+
+이상한 점: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>오류는 읽지 않아도 돼요. 창을 닫았으면 같은 폴더를 다시 열고 붙여넣으세요.</li><li>맨 끝에 이상한 점을 한 줄 적으면 더 좋아요. “소리가 안 나와”처럼요.</li></ul></div></div>
+<!-- slot B: what the pasted steps give. Untouched output of this kit. -->
+<div class="hero now wide"><div class="in"><audio controls preload="metadata" src="/studio/audiobook-sample-1.mp3" aria-label="오디오북 스튜디오 4단계 결과"></audio><div class="tr"><button type="button" data-src="/studio/audiobook-sample-1.mp3" aria-pressed="true"><span>1장. 멈춘 시계</span><span>1:13</span></button><button type="button" data-src="/studio/audiobook-sample-2.mp3" aria-pressed="false"><span>2장. 고치는 데 걸리는 시간</span><span>1:27</span></button><button type="button" data-src="/studio/audiobook-sample-3.mp3" aria-pressed="false"><span>3장. 다시 가는 시계</span><span>1:30</span></button></div></div><div><h3>4단계를 마치면 이 오디오북이 나와요</h3><p class="time">4분짜리 책을 노트북에서 3분 반 만에 만들었어요</p></div></div></section>
+<!-- deeper steps: start (empty placeholder, stage 2) -->
+<section id="deep"><h2>심화</h2><p>준비 중이에요</p></section>
+<!-- deeper steps: end -->
+</main><footer></footer>
+<script>
+(function(){
+var R=document.documentElement.classList, sw=document.querySelector('.sw');
+function sync(){sw.setAttribute('aria-checked',R.contains('first'))} sync();
+/* the switch opens every footnote and keeps the reader's place */
+sw.onclick=function(){
+  var at=[].filter.call(document.querySelectorAll('h1,h2,h3,.paste,.path'),function(e){return e.getBoundingClientRect().bottom>60})[0];
+  var y=at&&at.getBoundingClientRect().top; R.toggle('first'); sync();
+  if(at&&scrollY>0)scrollBy(0,at.getBoundingClientRect().top-y);
+  try{localStorage.setItem('113-studio-first',R.contains('first')?'1':'0')}catch(e){}
+};
+/* sample lists: tap a row, hear it; the next one follows. One sound at a time. */
+var A=[].slice.call(document.querySelectorAll('audio'));
+A.forEach(function(au){
+  au.onplay=function(){A.forEach(function(x){if(x!==au)x.pause()})};
+  var T=[].slice.call(au.parentNode.querySelectorAll('.tr button'));
+  function pick(b){T.forEach(function(x){x.setAttribute('aria-pressed',x===b)});if(b.dataset.cover){var g=au.parentNode.querySelector('img');g.src=b.dataset.cover;g.alt=b.dataset.alt}au.src=b.dataset.src;au.play().catch(function(){})}
+  T.forEach(function(b){b.onclick=function(){pick(b)}});
+  if(T.length)au.onended=function(){var n=T[T.findIndex(function(x){return x.getAttribute('aria-pressed')==='true'})+1];if(n)pick(n)};
+});
+function legacy(t){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+[].forEach.call(document.querySelectorAll('.cp'),function(b){
+  var t=b.parentNode.querySelector('pre').textContent, timer; b.setAttribute('aria-live','polite');
+  function say(ok){b.textContent=ok?'복사했어요':'글을 길게 눌러 복사하세요';clearTimeout(timer);timer=setTimeout(function(){b.textContent='복사'},2000)}
+  b.onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){say(true)},function(){say(legacy(t))});else say(legacy(t))};
+});
+})();
+</script>
+</body></html>
