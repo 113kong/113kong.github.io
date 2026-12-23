@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>애니 스튜디오 · 113 자료실</title>
+<meta name="description" content="애니 스튜디오를 끝까지 하면 이런 애니가 나와요.">
+<meta name="theme-color" content="#FAF9F5">
+<script>
+/* Before paint: no flash. Without JS the footnotes simply stay open. */
+(function(c){c.add('js');try{if(localStorage.getItem('113-studio-first')==='1')c.add('first')}catch(e){}})(document.documentElement.classList);
+</script>
+<style>
+:root{--bg:#FAF9F5;--panel:#F0EEE6;--card:#fff;--ink:#141413;--ink2:#5E5D59;--line:#E8E6DC;--line2:#D5D2C5;--blue:#0071E3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:18px;line-height:1.6;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,b{font-weight:700}
+ol,ul{list-style:none} i{font-style:normal} a{color:var(--blue)}
+button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+header a{color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:-.03em}
+.sw{display:none;align-items:center;gap:10px;min-height:44px}
+.js .sw{display:flex}
+.sw i{position:relative;width:50px;height:30px;border-radius:15px;background:#8A8880}
+.sw i::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+.first .sw i{background:var(--ink)}
+.first .sw i::after{transform:translateX(20px)}
+section{margin-top:112px}
+h1,h2{font-size:clamp(32px,8.4vw,52px);letter-spacing:-.045em;line-height:1.2;text-wrap:balance}
+h2{margin-bottom:36px}
+h3{font-size:24px;letter-spacing:-.035em;line-height:1.3}
+.best{margin:0;display:grid;gap:12px;justify-items:center}.best figcaption{font-size:14px;line-height:1.5;opacity:.6;max-width:320px;text-align:center;word-break:keep-all}
+.hero{margin-top:24px;display:grid;gap:24px;justify-items:center;text-align:center}
+video{display:block;width:min(100%,300px);aspect-ratio:9/16;border-radius:24px;background:#111}
+
+/* path diagram */
+.path li{position:relative;display:flex;align-items:center;gap:18px;min-height:84px;font-size:22px;letter-spacing:-.03em}
+.path li:not(:last-child)::after{content:"";position:absolute;left:26px;top:68px;height:32px;width:2px;background:var(--line2)}
+.path i{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);font-size:22px;font-weight:700}
+.path .end i{width:54px;height:72px;margin:6px 0;border-radius:14px;border:0;background:var(--blue)}
+
+.step+.step{margin-top:52px}
+.step h3{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.step h3 i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);font-size:17px}
+.paste{background:var(--card);border:1px solid var(--line2);border-radius:20px;padding:20px}
+.paste pre{font:inherit;font-size:16px;line-height:1.6;white-space:pre-wrap}
+.sm pre{font-size:15px;color:var(--ink2)}
+.cp{display:none;width:100%;min-height:50px;margin-top:16px;border-radius:25px;background:var(--ink);color:#fff;font-weight:700}
+.js .cp{display:block} .cp:active{opacity:.85}
+.fn{margin-top:14px;padding:16px 18px;border-radius:16px;background:var(--panel);font-size:16px}
+.fn li+li{margin-top:10px}
+.js:not(.first) .fn{display:none}
+
+.now{position:relative;margin-top:64px;display:grid;gap:20px;justify-items:center;text-align:center}
+.now video{width:min(100%,220px);border-radius:20px}
+#best{scroll-margin-top:84px}
+footer{height:96px}
+@media(min-width:760px){
+section{margin-top:152px}
+.hero{margin-top:56px;grid-template-columns:320px 1fr;gap:64px;align-items:center;text-align:left} video{width:320px}
+.path{display:grid;grid-template-columns:repeat(5,1fr)}
+.path li{flex-direction:column;justify-content:flex-start;text-align:center;gap:16px;font-size:20px;line-height:1.35;padding:0 6px}
+.path li:not(:last-child)::after{left:calc(50% + 42px);top:35px;width:calc(100% - 84px);height:2px}
+.path i{margin:9px 0} .path .end i{margin:0}
+.steps{max-width:720px}
+.now{margin-top:88px;grid-template-columns:240px 1fr;gap:48px;align-items:center;justify-items:start;text-align:left} .now video{width:240px} .now h3{font-size:30px}
+.cp{width:auto;min-width:160px;padding:0 28px}
+}
+
+/* this family: wide results */
+.wide .hero{grid-template-columns:1fr;gap:28px}
+.wide .hero video,.wide .now video{width:100%;max-width:860px;aspect-ratio:16/9}
+.wide .now,.now.t3{display:grid;grid-template-columns:1fr;justify-items:center;text-align:center;gap:24px}
+.wide .path .end i{width:84px;height:54px}
+.two{display:grid;gap:16px;justify-items:center;width:100%}
+.wide .two .v,.wide .hero .two .v,.wide .now .two .v{width:min(62%,240px);aspect-ratio:9/16}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%} .trio video,.now .trio video{width:100%;max-width:none;border-radius:16px}
+.time{color:var(--ink2);margin-top:8px}
+.soon{display:grid;place-items:center;min-height:120px;border:2px dashed var(--line2);border-radius:24px;color:var(--ink2)}
+@media(min-width:760px){
+.wide .hero{text-align:center} .path.n6{grid-template-columns:repeat(6,1fr)}
+.two{grid-template-columns:1fr auto;align-items:center} .wide .hero .two .v,.wide .now .two .v{width:auto;height:430px}
+.trio{gap:24px;max-width:780px} .hero.t3{grid-template-columns:1fr;text-align:center;gap:32px}
+}
+</style></head>
+<body class="wide">
+<header><div class="w"><a href="https://113kong.github.io/">113 자료실</a>
+<button class="sw" type="button" role="switch" aria-checked="false">처음이에요<i></i></button></div></header>
+<main class="w">
+<!-- 1. slot A: best result -->
+<section class="hero" id="best">
+<video class="" controls autoplay muted loop playsinline preload="metadata" src="/studio/animation-best.mp4#t=0.001" aria-label="애니 스튜디오로 만든 영상"></video>
+<div><h1>애니 스튜디오를 끝까지&nbsp;하면 이런 애니가 나와요</h1><p class="time">쓴 것: 코드로 그린 인물, Flow 배경, Qwen3-TTS 목소리 셋, Flow Music, earshot 효과음</p></div>
+</section>
+<!-- 2. steps -->
+<section id="path"><h2>4단계면 끝나요</h2><ol class="path n5"><li><i>1</i><b>새 폴더 열기</b></li><li><i>2</i><b>설치 글 붙여넣기</b></li><li><i>3</i><b>이야기 붙여넣기</b></li><li><i>4</i><b>줄거리 보고 “좋아”</b></li><li class="end"><i></i><b>애니 완성</b></li></ol></section>
+<!-- 3. paste blocks -->
+<section id="paste"><h2>복사해서 클로드 코드에 붙여넣으세요</h2><div class="steps"><div class="step"><h3><i>1</i>새 폴더 열기</h3><p><a href="https://code.claude.com/docs/ko/quickstart">클로드 코드가 없다면 먼저 설치</a></p><ul class="fn"><li>클로드 코드: 내 컴퓨터에서 파일을 만들고 프로그램을 돌려 주는 AI예요. 설치하고 로그인해 두세요.</li><li>폴더: 파일을 모아 두는 곳이에요. 바탕화면에 새로 만들고, 클로드 코드로 그 폴더를 여세요. 영상이 여기에 모여요.</li><li>맥(macOS 13 이상)과 윈도우 10·11에서 써요. 빈 공간이 2GB 있어야 해요. 가입이나 API 키는 필요 없어요.</li></ul></div><div class="step"><h3><i>2</i>설치 글 붙여넣기</h3><div class="paste"><pre>이 폴더에 애니 스튜디오를 설치해줘.
+받는 주소: https://113kong.github.io/studio/animation-studio.zip
+
+1. 이 폴더에 GUIDE.md가 없으면, 위 주소의 zip을 받아 이 폴더에 바로 풀어줘.
+2. GUIDE.md를 끝까지 읽고 "설치"를 그대로 해줘.
+3. 시험 영상을 네가 먼저 확인하고, 나한테도 열어서 보여줘.
+
+가입이나 돈이 드는 일은 하지 마. 막히면 네가 고치고, 내가 꼭 해야 할 일만 한 번에 하나씩 쉬운 말로 물어봐.
+다 되면 "설치 끝"이라고 말해줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>클로드 코드에서 글자를 치는 줄에 붙여넣고 엔터를 누르세요. 맥은 Command+V, 윈도우는 Ctrl+V예요.</li><li>클로드가 해도 되는지 물어보면 읽어 보고 Yes를 고르세요.</li><li>처음 한 번은 1GB쯤 내려받아요. 한참 조용할 수 있어요. 창을 닫지 말고 기다리세요.</li><li>클로드가 “설치 끝”이라고 하면 성공이에요.</li></ul></div><div class="step"><h3><i>3</i>이야기 붙여넣기</h3><div class="paste"><pre>이 폴더의 GUIDE.md를 읽고 애니메이션 단편을 만들어줘.
+줄거리와 대사를 먼저 보여주고, 내가 좋다고 하면 영상까지 끝내줘.
+미리보기 그림은 네가 직접 보고, 어색한 장면은 고친 다음에 완성해줘.
+다 되면 영상을 열어줘.
+
+이야기: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>맨 끝 “이야기:” 뒤에 한 줄 적으세요. 아래 영상은 “편의점 앞에 사는 길고양이가 비 오는 밤에 우산을 하나 줍는다”라고 적었어요.</li></ul></div><div class="step"><h3><i>4</i>줄거리 보고 “좋아”</h3><div class="paste"><pre>좋아. 영상까지 끝내줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>마음에 안 드는 곳은 “두 번째를 더 짧게”처럼 말로 고치세요.</li><li>“고양이를 더 크게”처럼 말로 고칠 수 있어요.</li><li>올릴 때는 영상 옆에 있는 “올릴 때 붙여넣을 글”을 설명 칸에 넣으세요. AI 목소리라고 밝히는 문장은 지우지 마세요.</li></ul></div><div class="step"><h3>막히면</h3><div class="paste sm"><pre>애니 스튜디오가 막혔어. 이 폴더의 GUIDE.md를 읽고, 방금 나온 오류를 네가 직접 확인해서 고쳐줘.
+오류가 안 보이면 멈춘 명령을 다시 돌려서 찾아줘.
+고친 다음에는 멈춘 곳부터 이어서 끝내줘. 같은 방법이 두 번 안 되면 다른 방법을 써줘.
+내가 할 일이 있으면 한 번에 하나씩, 쉬운 말로 알려줘.
+
+이상한 점: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>오류는 읽지 않아도 돼요. 창을 닫았으면 같은 폴더를 다시 열고 붙여넣으세요.</li><li>맨 끝에 이상한 점을 한 줄 적으면 더 좋아요. “소리가 안 나와”처럼요.</li></ul></div></div>
+<!-- slot B: what the steps give -->
+<div class="now"><video class="" controls playsinline preload="metadata" src="/studio/animation-sample.mp4#t=0.001" aria-label="애니 스튜디오로 만든 영상"></video><div><h3>4단계를 마치면 이 영상이 나와요</h3><p class="time">영상을 뽑는 데 노트북에서 3~6분 걸려요</p></div></div></section>
+<!-- 4. deeper steps: placeholder -->
+<section id="deep"><h2>심화</h2><div class="soon">준비 중이에요</div></section>
+</main><footer></footer>
+<script>
+(function(){
+var R=document.documentElement.classList, sw=document.querySelector('.sw'), v=document.querySelector('.hero video');
+function sync(){sw.setAttribute('aria-checked',R.contains('first'))} sync();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+/* the switch opens every footnote and keeps the reader's place */
+sw.onclick=function(){
+  var at=[].filter.call(document.querySelectorAll('h1,h2,h3,.paste,.path'),function(e){return e.getBoundingClientRect().bottom>60})[0];
+  var y=at&&at.getBoundingClientRect().top; R.toggle('first'); sync();
+  if(at&&scrollY>0)scrollBy(0,at.getBoundingClientRect().top-y);
+  try{localStorage.setItem('113-studio-first',R.contains('first')?'1':'0')}catch(e){}
+};
+function legacy(t){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+[].forEach.call(document.querySelectorAll('.cp'),function(b){
+  var t=b.parentNode.querySelector('pre').textContent, timer; b.setAttribute('aria-live','polite');
+  function say(ok){b.textContent=ok?'복사했어요':'글을 길게 눌러 복사하세요';clearTimeout(timer);timer=setTimeout(function(){b.textContent='복사'},2000)}
+  b.onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){say(true)},function(){say(legacy(t))});else say(legacy(t))};
+});
+})();
+</script>
+</body></html>
