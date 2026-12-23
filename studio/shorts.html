@@ -52,6 +52,13 @@ video{display:block;width:min(100%,300px);aspect-ratio:9/16;border-radius:24px;b
 .fn li+li{margin-top:10px}
 .js:not(.first) .fn{display:none}
 
+.now{position:relative;margin-top:64px;display:grid;gap:20px;justify-items:center;text-align:center}
+.now video{width:min(100%,220px);border-radius:20px}
+#deep{position:relative;margin-top:96px}
+#best{scroll-margin-top:84px}
+.top{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;width:max-content;margin:44px auto 0;color:var(--ink);text-decoration:none;font-size:22px;font-weight:700;letter-spacing:-.03em}
+.top i{width:54px;height:72px;border-radius:14px;background:var(--blue)}
+.top::before{content:"";position:absolute;left:50%;top:-44px;width:2px;height:44px;background:var(--line2)}
 .deep{display:grid;gap:44px}
 .deep li{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 22px;border:1px solid var(--line2);border-radius:24px}
 .deep li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-45px;width:2px;height:44px;background:var(--line2)}
@@ -66,6 +73,8 @@ section{margin-top:152px}
 .path li:not(:last-child)::after{left:calc(50% + 42px);top:35px;width:calc(100% - 84px);height:2px}
 .path i{margin:9px 0} .path .end i{margin:0}
 .steps{max-width:720px}
+.now{margin-top:88px;grid-template-columns:240px 1fr;gap:48px;align-items:center;justify-items:start;text-align:left} .now video{width:240px} .now h3{font-size:30px}
+#deep{margin-top:120px}
 .cp{width:auto;min-width:160px;padding:0 28px}
 .deep{grid-template-columns:repeat(3,1fr);gap:32px}
 .deep li:not(:last-child)::after{left:auto;right:-33px;bottom:auto;top:50%;width:32px;height:2px}
@@ -75,9 +84,10 @@ section{margin-top:152px}
 <header><div class="w"><a href="https://113kong.github.io/">113 자료실</a>
 <button class="sw" type="button" role="switch" aria-checked="false">처음이에요<i></i></button></div></header>
 <main class="w">
-<section class="hero">
-<video controls autoplay muted loop playsinline preload="metadata" poster="/studio/shorts-sample.jpg" src="/studio/shorts-sample.mp4" aria-label="쇼츠 스튜디오로 만든 쇼츠"></video>
-<h1>쇼츠 스튜디오를 설치하면 이런 영상이 나와요</h1>
+<section class="hero" id="best">
+<!-- slot A: best result, every deeper step applied. Swap this one file. Only a Short that the published kit and steps really lead to. -->
+<video controls autoplay muted loop playsinline preload="metadata" src="/studio/shorts-best.mp4#t=0.001" aria-label="끝까지 하면 나오는 쇼츠"></video>
+<h1>쇼츠 스튜디오를 끝까지&nbsp;하면 이런 영상이 나와요</h1>
 </section>
 <section id="path"><h2>4단계면 끝나요</h2><ol class="path"><li><i>1</i><b>새 폴더 열기</b></li><li><i>2</i><b>설치 글 붙여넣기</b></li><li><i>3</i><b>주제 붙여넣기</b></li><li><i>4</i><b>대본 보고 “좋아”</b></li><li class="end"><i></i><b>쇼츠 완성</b></li></ol></section>
 <section id="paste"><h2>복사해서 클로드 코드에 붙여넣으세요</h2><div class="steps"><div class="step"><h3><i>1</i>새 폴더 열기</h3><p><a href="https://code.claude.com/docs/ko/quickstart">클로드 코드가 없다면 먼저 설치</a></p><ul class="fn"><li>클로드 코드: 내 컴퓨터에서 파일을 만들고 프로그램을 돌려 주는 AI예요. 설치하고 로그인해 두세요.</li><li>폴더: 파일을 모아 두는 곳이에요. 바탕화면에 새로 만들고, 클로드 코드로 그 폴더를 여세요. 영상이 여기에 모여요.</li><li>맥(macOS 13 이상)과 윈도우 10·11에서 써요. 빈 공간이 2GB 있어야 해요. 가입이나 API 키는 필요 없어요.</li></ul></div><div class="step"><h3><i>2</i>설치 글 붙여넣기</h3><div class="paste"><pre>이 폴더에 쇼츠 스튜디오를 설치해줘.
@@ -93,21 +103,25 @@ section{margin-top:152px}
 미리보기 그림은 네가 직접 보고, 어색한 장면은 고친 다음에 완성해줘.
 다 되면 영상을 열어줘.
 
-주제: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>맨 끝 “주제:” 뒤에 주제를 한 줄 적으세요. 위 영상은 “커피 찌꺼기, 그냥 버리기 전에 알아야 할 것”이라고 적었어요.</li><li>써 둔 글을 통째로 넣어도 돼요. 클로드가 짧은 대본으로 줄여요.</li></ul></div><div class="step"><h3><i>4</i>대본 보고 “좋아”</h3><div class="paste"><pre>좋아. 영상까지 끝내줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>대본이 마음에 안 들면 “첫 문장을 더 짧게”처럼 말로 고치세요.</li><li>영상이 열리면 끝까지 한 번 보세요. 다른 곳도 말로 고칠 수 있어요.</li><li>올릴 때는 영상 옆에 있는 “올릴 때 붙여넣을 글”을 설명 칸에 넣으세요. AI 목소리라고 밝히는 문장은 지우지 마세요.</li></ul></div><div class="step"><h3>막히면</h3><div class="paste sm"><pre>쇼츠 스튜디오가 막혔어. 이 폴더의 GUIDE.md를 읽고, 방금 나온 오류를 네가 직접 확인해서 고쳐줘.
+주제: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>맨 끝 “주제:” 뒤에 주제를 한 줄 적으세요. 아래 영상은 “커피 찌꺼기, 그냥 버리기 전에 알아야 할 것”이라고 적었어요.</li><li>써 둔 글을 통째로 넣어도 돼요. 클로드가 짧은 대본으로 줄여요.</li></ul></div><div class="step"><h3><i>4</i>대본 보고 “좋아”</h3><div class="paste"><pre>좋아. 영상까지 끝내줘.</pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>대본이 마음에 안 들면 “첫 문장을 더 짧게”처럼 말로 고치세요.</li><li>영상이 열리면 끝까지 한 번 보세요. 다른 곳도 말로 고칠 수 있어요.</li><li>올릴 때는 영상 옆에 있는 “올릴 때 붙여넣을 글”을 설명 칸에 넣으세요. AI 목소리라고 밝히는 문장은 지우지 마세요.</li></ul></div><div class="step"><h3>막히면</h3><div class="paste sm"><pre>쇼츠 스튜디오가 막혔어. 이 폴더의 GUIDE.md를 읽고, 방금 나온 오류를 네가 직접 확인해서 고쳐줘.
 오류가 안 보이면 멈춘 명령을 다시 돌려서 찾아줘.
 고친 다음에는 멈춘 곳부터 이어서 끝내줘. 같은 방법이 두 번 안 되면 다른 방법을 써줘.
 내가 할 일이 있으면 한 번에 하나씩, 쉬운 말로 알려줘.
 
-이상한 점: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>오류는 읽지 않아도 돼요. 창을 닫았으면 같은 폴더를 다시 열고 붙여넣으세요.</li><li>맨 끝에 이상한 점을 한 줄 적으면 더 좋아요. “소리가 안 나와”처럼요.</li></ul></div></div></section>
-<section id="deep"><h2>더 좋게 만들려면 이 순서로</h2><ol class="deep">
+이상한 점: </pre><button class="cp" type="button">복사</button></div><ul class="fn"><li>오류는 읽지 않아도 돼요. 창을 닫았으면 같은 폴더를 다시 열고 붙여넣으세요.</li><li>맨 끝에 이상한 점을 한 줄 적으면 더 좋아요. “소리가 안 나와”처럼요.</li></ul></div></div>
+<!-- slot B: what the four steps give. Swap this one file. -->
+<div class="now"><video controls playsinline preload="metadata" src="/studio/shorts-sample.mp4#t=0.001" aria-label="4단계를 마치면 나오는 쇼츠"></video><h3>4단계를 마치면 이 영상이 나와요</h3></div></section>
+<!-- deeper steps: start (replace this whole section) -->
+<section id="deep"><h2>맨 위 영상까지 세 가지 더</h2><ol class="deep">
 <li><h3>목소리</h3><div class="paste sm"><pre>방금 만든 영상의 목소리를 바꾸고 싶어. 열 가지를 만들어서 들려주고, 내가 고르면 그 목소리로 다시 만들어줘.</pre><button class="cp" type="button">복사</button></div><p>내 목소리는 준비 중</p></li>
 <li><h3>그림·영상</h3><div class="paste sm"><pre>방금 만든 영상의 장면을 번호로 보여줘. 내가 고른 장면을 더 크고 꽉 차게 다시 그려줘.</pre><button class="cp" type="button">복사</button></div><p>영상 넣기는 준비 중</p></li>
 <li><h3>효과음·배경음악</h3><p>준비 중</p></li>
-</ol></section>
+</ol><a class="top" href="#best"><i></i>맨 위 영상</a></section>
+<!-- deeper steps: end -->
 </main><footer></footer>
 <script>
 (function(){
-var R=document.documentElement.classList, sw=document.querySelector('.sw'), v=document.querySelector('video');
+var R=document.documentElement.classList, sw=document.querySelector('.sw'), v=document.querySelector('.hero video');
 function sync(){sw.setAttribute('aria-checked',R.contains('first'))} sync();
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
 /* the switch opens every footnote and keeps the reader's place */
