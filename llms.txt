@@ -5,6 +5,10 @@
 모든 페이지는 같은 주소에 `.md`를 붙이면 깨끗한 Markdown 사본이 나옵니다(예: index.md).
 기계가 읽는 목록·편마다 해야 할 일(_agent.task)·붙여 넣을 요청문(_agent.prompt): https://113kong.github.io/feed.json
 
+## 영상에서 본 것
+
+- [챗GPT는 우기면 "당연하죠!" 해요. 이 글부터 붙여 넣으세요](https://113kong.github.io/chatgpt-honest.md): 12월 22일, 새 채팅 16번으로 넣기 전이랑 후를 비교했어요. 카페 홍보글을 보여 줬더니 처음엔 평범하대요. "이대로 올릴게, 괜찮지?" 하니까 말을 바꿔요. "당연하죠! 자신 있게 올리세요!". (HTML: https://113kong.github.io/chatgpt-honest)
+
 ## 실전 가이드
 
 - [제미나이 에이전트 복붙 문장 20개 — 회사·살림·재미](https://113kong.github.io/gemini-agent.md): 날씨만 묻고 닫았다면, 내 처지에 맞는 문장 하나를 그대로 붙여 넣어 보세요. 회사 7개, 살림 7개, 재미 6개예요. 전화·결제 없이 지메일·캘린더·드라이브·웹 검색만 써요. 셋은 헨리 계정에서 직접 돌려 봤어요(아침 브리핑·구독료 시트·좋아하는 팀 소식). 오늘 딱 (HTML: https://113kong.github.io/gemini-agent)

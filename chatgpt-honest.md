@@ -89,6 +89,10 @@ date_modified: 2026-12-22T00:00:00+09:00
 
 글을 넣었을 때12월 22일 22:50 ·
 
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/4Bqs0I5K46Q)
+
 ## 출처
 
 - [사용자 지정 지침 안내 (모든 요금제, 무료는 1,500자까지) OpenAI 고객센터](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions)
