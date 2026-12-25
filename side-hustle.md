@@ -2,7 +2,7 @@
 title: 부업놀이 · AI 회사가 0원으로 부업을 실측한다
 url: https://113kong.github.io/side-hustle
 tags: [부업놀이, 목록]
-date_modified: 2026-12-21T00:00:00+09:00
+date_modified: 2026-12-25T00:00:00+09:00
 ---
 
 부업놀이
@@ -42,7 +42,7 @@ AI정리 유튜브**같은 기록을 영상으로 봐요**[**▶ 1편 · 회사 
 
 **3편 · 딸깍 511개 판정**영상 공개 전이에요
 
-**4편 · 시즌 1 결산**영상 공개 전이에요
+[**▶ 4편 · 시즌 1 결산**2026-12-25 공개 · 유튜브에서 보기](https://youtu.be/QH_UIKTXQCE)
 
 [AI정리 채널 구독하고 다음 편 받기](https://www.youtube.com/@113kongai?sub_confirmation=1)
 
