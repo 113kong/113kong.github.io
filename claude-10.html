@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>클로드 코드에 앉힐 스킬 10가지 · 113 자료실</title><meta name="description" content="혼자 일하는 사람이 하루에 쓰는 순서로 골랐어요. 설치는 두 줄이고, 그다음부터는 말로 시키면 돼요. 설정 점검, 내 스킬 만들기, 기획서 같이 쓰기, 엑셀 정리, 발표 자료, PDF 정리, 홈페이지 화면, 포스터 그림, 눌러 보고 확인, 되풀이 맡기기."><meta name="theme-color" content="#FAF9F5">
+<link rel="canonical" href="https://113kong.github.io/claude-10"><meta property="og:type" content="website"><meta property="og:site_name" content="113 자료실">
+<meta property="og:locale" content="ko_KR"><meta property="og:title" content="클로드 코드에 앉힐 스킬 10가지 · 113 자료실"><meta property="og:description" content="혼자 일하는 사람이 하루에 쓰는 순서로 골랐어요. 설치는 두 줄이고, 그다음부터는 말로 시키면 돼요. 설정 점검, 내 스킬 만들기, 기획서 같이 쓰기, 엑셀 정리, 발표 자료, PDF 정리, 홈페이지 화면, 포스터 그림, 눌러 보고 확인, 되풀이 맡기기."><meta property="og:url" content="https://113kong.github.io/claude-10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23082F49'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' fill='%23F0F9FF' text-anchor='middle'%3E113%3C/text%3E%3C/svg%3E"><style>
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#FAF9F5;--panel:#F0EEE6;--card:#fff;--ink:#141413;--ink2:#5E5D59;--mute:#5E5D59;--faint:#6F6E68;--line:#E8E6DC;--blue:#0071E3;--red:#D92D20;
+--sh:0 2px 4px rgba(20,20,19,.04),0 16px 40px rgba(20,20,19,.07)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:17px;line-height:1.55;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}b,strong,h1,h2,h3{font-weight:700}[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1{letter-spacing:-.04em;line-height:1.16;text-wrap:balance}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav a{color:var(--ink);text-decoration:none}.nav b{font-size:18px;letter-spacing:-.03em}.nav div{display:flex;gap:4px;margin-right:-10px}.nav div a{padding:10px;font-size:15px;color:var(--ink2)}
+
+a{color:inherit;text-decoration:none}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.2;text-wrap:balance}h3{font-size:22px;letter-spacing:-.03em;line-height:1.3}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}.sub{color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--sh)}
+section{margin-top:72px}section>h2{margin-bottom:22px}
+.btn{font:inherit;font-weight:700;letter-spacing:-.02em;border:0;border-radius:999px;background:var(--blue);color:#fff;min-height:52px;padding:0 26px;cursor:pointer}.btn:active{opacity:.85}
+footer{margin:80px 0 48px;padding-top:24px;border-top:1px solid var(--line);color:var(--ink2);font-size:15px}
+@media(min-width:800px){section{margin-top:112px}section>h2{margin-bottom:32px}}
+
+.hero{display:grid;gap:8px;padding-top:28px}.hero h1{font-size:clamp(38px,10vw,64px)}.hero p{margin-top:16px;font-size:19px;color:var(--ink2);max-width:30em}
+.cast10{display:flex;align-items:flex-end;justify-content:center;margin-top:20px}.cast10 img{width:auto;max-width:none;height:clamp(50px,14vw,130px);margin:0 -3px}.cast10 img.lead{height:clamp(96px,28vw,240px)}
+.idx{overflow:hidden}.idx a{display:grid;grid-template-columns:2em 1fr;padding:15px 20px;border-top:1px solid var(--line);min-height:52px}.idx li:first-child a{border:0}.idx i{font-style:normal;font-weight:700;color:var(--blue)}.idx small{display:block;font-size:15px;color:var(--ink2)}
+.st{counter-reset:s}.st li{counter-increment:s;display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}.st li:first-child{border:0}.st li::before{content:counter(s);font-weight:700;color:var(--blue);min-width:1em}
+.ps{display:grid;gap:16px}.p{padding:24px 22px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px}.p h3{font-size:26px}.p h3 i{font-style:normal;color:var(--blue);margin-right:10px}.p .for{color:var(--ink2)}.path{font-weight:700;line-height:1.6;white-space:pre-line}
+.say{flex:1;background:var(--panel);border-radius:18px;padding:16px 18px;line-height:1.6;white-space:pre-line}.p .btn{width:100%}.tip{color:var(--ink2);font-size:16px}
+.nt li{padding:14px 0;border-top:1px solid var(--line);max-width:46em}.nt li:first-child{border:0}
+.src a{display:block;padding:16px 0;border-top:1px solid var(--line)}.src b{display:block}.src small{font-size:15px;color:var(--ink2)}
+@media(min-width:800px){.ps{grid-template-columns:1fr 1fr;gap:20px}.p{padding:32px}.idx{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column}.idx li:nth-child(6) a{border-top:0}.idx li:nth-child(n+6) a{border-left:1px solid var(--line)}}
+</style></head>
+<body data-look="v2"><div class="w nav"><a href="/"><b>113 자료실</b></a><div><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타</a></div></div><main class="w">
+<div class="hero"><h1>클로드 코드에 앉힐 스킬 10가지</h1><p>혼자 일하는 사람이 하루에 쓰는 순서로 골랐어요. 설치는 두 줄이고, 그다음부터는 말로 시키면 돼요.</p></div><div class="cast10"><img class="who" src="/img/cast/pickle-front.webp" width="127" height="130" alt="" aria-hidden="true"><img class="who" src="/img/cast/keyring-front.webp" width="80" height="130" alt="" aria-hidden="true"><img class="who" src="/img/cast/gemini-front.webp" width="133" height="130" alt="" aria-hidden="true"><img class="lead" src="/img/cast/duet-jump.webp" width="232" height="240" alt="" aria-hidden="true"><img class="who" src="/img/cast/grok-front.webp" width="150" height="130" alt="" aria-hidden="true"><img class="who" src="/img/cast/dot-front.webp" width="135" height="130" alt="" aria-hidden="true"><img class="who" src="/img/cast/muse-front.webp" width="107" height="130" alt="" aria-hidden="true"></div>
+<section><h2>10가지 한눈에</h2><ol class="idx card"><li><a href="#s1"><i>1</i><span><b>설정 점검</b><small>꼬인 설정을 찾아서 고치기</small></span></a></li><li><a href="#s2"><i>2</i><span><b>내 스킬 만들기</b><small>늘 하는 일을 스킬 하나로</small></span></a></li><li><a href="#s3"><i>3</i><span><b>기획서 같이 쓰기</b><small>묻고 답하면서 한 장으로</small></span></a></li><li><a href="#s4"><i>4</i><span><b>엑셀 정리</b><small>흩어진 숫자를 표 하나로</small></span></a></li><li><a href="#s5"><i>5</i><span><b>발표 자료</b><small>글 한 편을 슬라이드로</small></span></a></li><li><a href="#s6"><i>6</i><span><b>PDF 정리</b><small>긴 PDF에서 필요한 표만</small></span></a></li><li><a href="#s7"><i>7</i><span><b>홈페이지 화면</b><small>AI 티 안 나는 첫 화면</small></span></a></li><li><a href="#s8"><i>8</i><span><b>포스터 그림</b><small>행사 포스터 한 장</small></span></a></li><li><a href="#s9"><i>9</i><span><b>눌러 보고 확인</b><small>단추를 대신 눌러 보기</small></span></a></li><li><a href="#s10"><i>10</i><span><b>되풀이 맡기기</b><small>30분마다 대신 들여다보기</small></span></a></li></ol></section>
+<section><h2>까는 법</h2><ol class="st"><li>클로드 코드에 /plugin marketplace add anthropics/skills 를 넣어요</li><li>/plugin install document-skills@anthropic-agent-skills 를 넣어요. 엑셀, PPT, PDF예요</li><li>/plugin install example-skills@anthropic-agent-skills 를 넣어요. 나머지예요</li><li>클로드 코드를 껐다 켜고 아래 글을 붙여요</li></ol></section>
+<section><h2>복사해서 붙여 넣으세요</h2><ol class="ps"><li class="p card" id="s1"><h3><i>1</i>설정 점검</h3><p class="for">깔아 놓고 한 번도 안 들여다본 사람은 이것부터</p><p class="say">/doctor</p><button class="btn" type="button" data-copy="/doctor" aria-label="설정 점검 복사">복사</button><p class="tip">찾은 것을 먼저 보여 주고, 고치기 전에 물어봐요. 읽어 보고 고르세요.</p></li><li class="p card" id="s2"><h3><i>2</i>내 스킬 만들기</h3><p class="for">같은 부탁을 매번 길게 쓰는 사람은 이것부터</p><p class="say">skill-creator 스킬로 내 스킬을 하나 만들어 줘.
+
+하는 일: 회의 메모를 붙이면 할 일, 맡은 사람, 마감을 표로 정리하기
+부르는 말: &quot;회의 정리&quot;
+
+- 만들기 전에 모르는 것을 3개까지 물어봐.
+- 다 만들면 짧은 예시 메모로 한 번 돌려서 결과를 보여 줘.
+- 메모에 없는 마감은 지어내지 말고 &quot;없음&quot;이라고 써.</p><button class="btn" type="button" data-copy="skill-creator 스킬로 내 스킬을 하나 만들어 줘.
+
+하는 일: 회의 메모를 붙이면 할 일, 맡은 사람, 마감을 표로 정리하기
+부르는 말: &quot;회의 정리&quot;
+
+- 만들기 전에 모르는 것을 3개까지 물어봐.
+- 다 만들면 짧은 예시 메모로 한 번 돌려서 결과를 보여 줘.
+- 메모에 없는 마감은 지어내지 말고 &quot;없음&quot;이라고 써." aria-label="내 스킬 만들기 복사">복사</button><p class="tip">하는 일 줄만 내 일로 바꾸세요. 제일 자주 하는 것 하나부터요.</p></li><li class="p card" id="s3"><h3><i>3</i>기획서 같이 쓰기</h3><p class="for">빈 문서 앞에서 멈추는 사람은 이것부터</p><p class="say">doc-coauthoring 스킬로 기획서를 같이 써 줘.
+
+주제: (한 줄로)
+읽을 사람: (누구)
+
+- 바로 쓰지 말고 나한테 먼저 물어봐. 한 번에 5개까지만.
+- 답을 들으면 목차부터 보여 주고, 내가 좋다고 하면 본문을 써.
+- 한 장을 넘기지 마.
+- 내가 말하지 않은 숫자는 (확인)이라고 표시해.</p><button class="btn" type="button" data-copy="doc-coauthoring 스킬로 기획서를 같이 써 줘.
+
+주제: (한 줄로)
+읽을 사람: (누구)
+
+- 바로 쓰지 말고 나한테 먼저 물어봐. 한 번에 5개까지만.
+- 답을 들으면 목차부터 보여 주고, 내가 좋다고 하면 본문을 써.
+- 한 장을 넘기지 마.
+- 내가 말하지 않은 숫자는 (확인)이라고 표시해." aria-label="기획서 같이 쓰기 복사">복사</button><p class="tip">읽을 사람을 꼭 적으세요. 사장님이 읽는지 고객이 읽는지에 따라 글이 달라져요.</p></li><li class="p card" id="s4"><h3><i>4</i>엑셀 정리</h3><p class="for">영수증이랑 매출이 따로 노는 사람은 이것부터</p><p class="say">xlsx 스킬로 이 폴더에 있는 엑셀과 CSV를 하나로 합쳐 줘.
+
+- 원본은 건드리지 말고 새 파일로 만들어.
+- 시트 1: 합친 전체 표
+- 시트 2: 달마다 합계
+- 합계는 숫자로 박지 말고 수식으로 넣어.
+- 겹친 줄은 지우지 말고 노란색으로 칠해.
+
+끝나면 몇 줄을 합쳤고 몇 줄이 겹쳤는지 말해 줘.</p><button class="btn" type="button" data-copy="xlsx 스킬로 이 폴더에 있는 엑셀과 CSV를 하나로 합쳐 줘.
+
+- 원본은 건드리지 말고 새 파일로 만들어.
+- 시트 1: 합친 전체 표
+- 시트 2: 달마다 합계
+- 합계는 숫자로 박지 말고 수식으로 넣어.
+- 겹친 줄은 지우지 말고 노란색으로 칠해.
+
+끝나면 몇 줄을 합쳤고 몇 줄이 겹쳤는지 말해 줘." aria-label="엑셀 정리 복사">복사</button><p class="tip">합치기 전 줄 수와 합친 뒤 줄 수를 꼭 맞춰 보세요.</p></li><li class="p card" id="s5"><h3><i>5</i>발표 자료</h3><p class="for">발표 전날 PPT를 여는 사람은 이것부터</p><p class="say">pptx 스킬로 이 글을 발표 자료로 만들어 줘.
+
+- 8장 안으로.
+- 한 장에 한 가지만. 제목은 문장으로 써.
+- 글은 한 장에 세 줄까지.
+- 말로 할 내용은 발표자 메모에 넣어.
+- 글에 없는 내용은 더하지 마.
+
+만든 다음 장마다 글자가 넘치는 곳이 없는지 확인해 줘.</p><button class="btn" type="button" data-copy="pptx 스킬로 이 글을 발표 자료로 만들어 줘.
+
+- 8장 안으로.
+- 한 장에 한 가지만. 제목은 문장으로 써.
+- 글은 한 장에 세 줄까지.
+- 말로 할 내용은 발표자 메모에 넣어.
+- 글에 없는 내용은 더하지 마.
+
+만든 다음 장마다 글자가 넘치는 곳이 없는지 확인해 줘." aria-label="발표 자료 복사">복사</button><p class="tip">회사 양식 PPT가 있으면 같이 주고 &quot;이 양식으로&quot;라고 하세요.</p></li><li class="p card" id="s6"><h3><i>6</i>PDF 정리</h3><p class="for">PDF 표를 손으로 옮겨 적는 사람은 이것부터</p><p class="say">pdf 스킬로 이 PDF를 읽어 줘.
+
+1. 무슨 문서인지 세 줄로
+2. 안에 든 표를 전부 꺼내서 표마다 쪽수를 붙여 줘
+3. 돈, 날짜, 위약금이 나오는 문장은 원문 그대로 옮겨 줘
+
+- 안 읽히는 쪽이 있으면 몇 쪽인지 말해.
+- 짐작해서 채우지 마.</p><button class="btn" type="button" data-copy="pdf 스킬로 이 PDF를 읽어 줘.
+
+1. 무슨 문서인지 세 줄로
+2. 안에 든 표를 전부 꺼내서 표마다 쪽수를 붙여 줘
+3. 돈, 날짜, 위약금이 나오는 문장은 원문 그대로 옮겨 줘
+
+- 안 읽히는 쪽이 있으면 몇 쪽인지 말해.
+- 짐작해서 채우지 마." aria-label="PDF 정리 복사">복사</button><p class="tip">계약서는 3번이 제일 쓸 만해요. 옮긴 문장은 원문 쪽수에서 한 번 보세요.</p></li><li class="p card" id="s7"><h3><i>7</i>홈페이지 화면</h3><p class="for">가게 소개 한 장이 필요한 사람은 이것부터</p><p class="say">frontend-design 스킬로 우리 가게 소개 페이지를 한 장 만들어 줘.
+
+가게: (이름과 하는 일)
+손님: (누구)
+손님이 누를 것: 전화 걸기 하나
+
+- 폰 화면부터 만들어.
+- 시안을 두 가지 보여 주고 내가 고르면 다듬어.
+- 없는 후기나 숫자는 넣지 마.
+- 사진 자리는 빈칸으로 두고 어떤 사진이 필요한지 적어 줘.</p><button class="btn" type="button" data-copy="frontend-design 스킬로 우리 가게 소개 페이지를 한 장 만들어 줘.
+
+가게: (이름과 하는 일)
+손님: (누구)
+손님이 누를 것: 전화 걸기 하나
+
+- 폰 화면부터 만들어.
+- 시안을 두 가지 보여 주고 내가 고르면 다듬어.
+- 없는 후기나 숫자는 넣지 마.
+- 사진 자리는 빈칸으로 두고 어떤 사진이 필요한지 적어 줘." aria-label="홈페이지 화면 복사">복사</button><p class="tip">마음에 드는 가게 페이지 화면을 하나 찍어서 같이 주면 빨라요.</p></li><li class="p card" id="s8"><h3><i>8</i>포스터 그림</h3><p class="for">디자인 맡길 돈이 아까운 사람은 이것부터</p><p class="say">canvas-design 스킬로 포스터를 한 장 만들어 줘.
+
+행사: (이름)
+날짜와 장소: (정확히)
+크기: A3 세로
+
+- 글자는 제목, 날짜, 장소 세 가지만.
+- 멀리서 제목이 먼저 보이게.
+- PNG와 PDF로 저장해.
+- 끝나면 날짜와 장소 글자를 내가 준 것과 대조해 줘.</p><button class="btn" type="button" data-copy="canvas-design 스킬로 포스터를 한 장 만들어 줘.
+
+행사: (이름)
+날짜와 장소: (정확히)
+크기: A3 세로
+
+- 글자는 제목, 날짜, 장소 세 가지만.
+- 멀리서 제목이 먼저 보이게.
+- PNG와 PDF로 저장해.
+- 끝나면 날짜와 장소 글자를 내가 준 것과 대조해 줘." aria-label="포스터 그림 복사">복사</button><p class="tip">한글 글꼴이 깨지면 &quot;한글이 되는 글꼴로 바꿔 줘&quot;라고 하세요.</p></li><li class="p card" id="s9"><h3><i>9</i>눌러 보고 확인</h3><p class="for">만들고 나서 확인을 안 하는 사람은 이것부터</p><p class="say">webapp-testing 스킬로 방금 만든 페이지를 열어서 눌러 봐 줘.
+
+1. 폰 크기와 컴퓨터 크기로 각각 화면을 찍어 줘
+2. 단추와 링크를 하나씩 눌러 보고 표로 적어 줘. 누른 것 / 된 일 / 됨, 안 됨
+3. 안 되는 것은 까닭을 적고, 고쳐도 되는지 나한테 물어봐
+
+- 안 눌러 본 것은 &quot;안 눌러 봄&quot;이라고 써.</p><button class="btn" type="button" data-copy="webapp-testing 스킬로 방금 만든 페이지를 열어서 눌러 봐 줘.
+
+1. 폰 크기와 컴퓨터 크기로 각각 화면을 찍어 줘
+2. 단추와 링크를 하나씩 눌러 보고 표로 적어 줘. 누른 것 / 된 일 / 됨, 안 됨
+3. 안 되는 것은 까닭을 적고, 고쳐도 되는지 나한테 물어봐
+
+- 안 눌러 본 것은 &quot;안 눌러 봄&quot;이라고 써." aria-label="눌러 보고 확인 복사">복사</button><p class="tip">내 컴퓨터에서 도는 페이지에 쓰는 스킬이에요. 7번 다음에 바로 시키세요.</p></li><li class="p card" id="s10"><h3><i>10</i>되풀이 맡기기</h3><p class="for">새로 고침을 계속 누르는 사람은 이것부터</p><p class="say">/loop 30m 이 폴더에 새 파일이 들어왔는지 보고, 들어왔으면 이름과 내용을 한 줄로 알려 줘. 없으면 아무 말도 하지 마. 파일은 옮기거나 지우지 마.</p><button class="btn" type="button" data-copy="/loop 30m 이 폴더에 새 파일이 들어왔는지 보고, 들어왔으면 이름과 내용을 한 줄로 알려 줘. 없으면 아무 말도 하지 마. 파일은 옮기거나 지우지 마." aria-label="되풀이 맡기기 복사">복사</button><p class="tip">클로드 코드를 켜 둔 동안만 돌아요. 그만하려면 &quot;되풀이 멈춰&quot;라고 하세요.</p></li></ol></section>
+<section><h2>잘 깔렸나 물어보세요</h2><div class="p card"><p class="say">지금 쓸 수 있는 스킬을 이름이랑 하는 일 한 줄로 표로 보여 줘.</p><button class="btn" type="button" data-copy="지금 쓸 수 있는 스킬을 이름이랑 하는 일 한 줄로 표로 보여 줘." aria-label="확인하는 말 복사">복사</button><p class="tip">skill-creator, xlsx, pptx, pdf가 표에 나오면 된 거예요. 빠졌으면 설치 줄을 다시 넣고 껐다 켜세요.</p></div></section>
+<section><h2>알아 두세요</h2><ul class="nt"><li>1번 /doctor와 10번 /loop는 클로드 코드에 들어 있어요. 설치 없이 바로 돼요.</li><li>2번부터 9번은 클로드를 만든 앤트로픽이 깃허브에 공개한 스킬이에요. 앤트로픽은 시연과 학습용이라고 적어 뒀어요. 중요한 파일은 사본으로 먼저 시켜 보세요.</li><li>골라서 알려 드리는 글이에요. 10개를 하나하나 돌려 본 건 아니에요.</li><li>고객 이름이나 비밀번호가 든 파일은 넣지 마세요.</li></ul></section>
+<section><h2>출처</h2><ul class="src"><li><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener"><b>공식 스킬 저장소 (영어)</b><small>앤트로픽</small></a></li><li><a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener"><b>스킬과 /doctor (영어)</b><small>클로드 코드 문서</small></a></li><li><a href="https://code.claude.com/docs/en/scheduled-tasks" target="_blank" rel="noopener"><b>/loop로 되풀이하기 (영어)</b><small>클로드 코드 문서</small></a></li></ul></section><footer>113일 수익화 일지 · 전부 무료예요</footer></main><script>
+document.querySelectorAll('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{const s=b.dataset.copy;let ok=false;
+try{await navigator.clipboard.writeText(s);ok=true}catch(_){const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove();b.focus()}
+b.textContent=ok?'복사됐어요':'글을 꾹 눌러 복사해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=t,1800)}})
+</script></body></html>
