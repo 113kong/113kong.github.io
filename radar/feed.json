@@ -4,9 +4,9 @@
  "home_page_url": "https://113kong.github.io/radar/",
  "feed_url": "https://113kong.github.io/radar/feed.json",
  "language": "ko",
- "description": "공식 무료 이벤트 277건. 로그인 없이 바로 응모하는 것 40건, 로그인·추가 조건이 있는 것 237건. 갱신 시각은 generatedAt. 각 item._agent에 마감·받는 정보·안전 등급·정답.",
+ "description": "공식 무료 이벤트 297건. 로그인 없이 바로 응모하는 것 46건, 로그인·추가 조건이 있는 것 251건. 갱신 시각은 generatedAt. 각 item._agent에 마감·받는 정보·안전 등급·정답.",
  "schemaVersion": "113kong-radar-feed/1",
- "generatedAt": "2026-12-26T22:58:37+09:00",
+ "generatedAt": "2026-12-26T23:40:37+09:00",
  "_agent": {
   "item_schema": "https://113kong.github.io/radar/item.schema.json",
   "items_json": "https://113kong.github.io/radar/items.json",
@@ -24,13 +24,13 @@
     "개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.",
     "끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유)."
    ],
-   "prompt_template": "「AI정리 투데이스 레이더」 오늘 목록에서 내 정보로 응모까지 해 줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 목록)\n\n[내 정보] (내가 직접 적어요. 이 페이지는 저장하지 않아요)\n이름: ___\n전화번호: ___\n\n[시작 전에] 응모할 목록을 먼저 보여 주고, 내가 '진행'이라고 하면 시작해.\n\n[규칙]\n1. 오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only, _agent.entry_ok = true)만 다룬다. 마감(_agent.deadline)이 지났으면 건너뛴다.\n2. 각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.\n3. 한 사람이 한 이벤트에 한 번만 응모한다. 같은 _agent.event_key는 같은 응모다: 한 번만 한다. 이미 응모한 건 다시 하지 않는다.\n4. 캡차·로그인 화면이 나오면 풀거나 로그인하지 말고 건너뛴다.\n5. 퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).\n6. 개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.\n7. 끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유).\n\n[오늘 '이름·전화번호만' 목록 · 2026-12-26 · 29건]\n- 온리원 × 큰별쌤 최태성 기대평 이벤트 | 비상교육 온리원 | 마감 12월 31일 | https://www.only1.co.kr/promotion/lecture/2026/1201_12030/\n- 청년정책 확인하고 이디야 받기 | 교육부 | 마감 12월 27일 | https://campaign.daum-kg.net/shineyouth/\n- 홈페이지 오픈 댓글 이벤트 | 국립항공박물관 | 마감 12월 31일 18:00 | https://www.aviation.or.kr/kor/51/event\n- 서울 모두를 위한 기본교육 캠페인 | 서울특별시교육청 | 마감 12월 31일 | 퀴즈 답 기본·협력 | https://campaign.daum-kg.net/edu4all/\n- 노년 자살예방 영상 시청 퀴즈 | 서울시자살예방센터 | 마감 12월 28일 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | SK브로드밴드 | 마감 12월 31일 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 연안상식 퀴즈 이벤트 | 해양수산부 해양공간정책과 | 마감 12월 28일 | 퀴즈 답 ④ 해수욕장 시설 이용료 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 한국투자신탁운용(ACE ETF) | 마감 12월 31일 | 퀴즈 답 앤트로픽 | https://www.aceetf.co.kr/cs/notice/7544\n- 강남문화재단 12월 홍보 만족도 조사 | 강남문화재단 | 마감 12월 27일 | https://pf.kakao.com/_exiDcxd/contents/posts/115213122\n- 에어코리아 고객만족도 조사 | 한국환경공단 | 마감 12월 31일 | https://airkorea.or.kr/web/eventPopup\n- 국가정상화 프로젝트 영상 만족도 | 대한민국 정부 | 마감 12월 31일 | https://form.naver.com/response/ELzF1DEjgGU\n- 전력퀴즈 2차 | 한국전력공사 | 마감 12월 31일 | 퀴즈 답 평균 11년에 1회 정전 · 연간 정전시간 약 9분 · CES 2026 혁신상 5관왕 | https://kepcoquiz.kr/\n- 오늘밤 서울은? 온라인 캠페인 3종 | 서울특별시 | 마감 12월 31일 | https://campaign.daum-kg.net/seoul24open\n- 뉴스민 올해의 좋은 기사 투표 | 뉴스민 | 마감 12월 27일 | https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform\n- 금천하모니축제 구민 의견조사 | 금천문화재단(금천구) | 마감 12월 28일 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 해양환경교육센터 이용 만족도 설문 | 해양환경공단 | 마감 12월 29일 18:00 | https://form.naver.com/response/AfJ4VwFUBhq\n- 한박웃음 뒤집어라 이달의 장면 | 국립한글박물관 | 마감 12월 31일 | https://forms.gle/oh439xrLYqgJxYjX8\n- 제주 관광 데이터 5문항 퀴즈 | 제주관광공사 | 마감 12월 27일 | https://form.naver.com/response/6HNYBNx9kx1\n- 외교부 공공데이터 수요조사 | 외교부 | 마감 12월 31일 | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 한박웃음 12월호 소식지 퀴즈 | 국립한글박물관 | 마감 12월 31일 | https://www.hangeul.go.kr/webzine/202612/sub3_1.html\n- 한박웃음 12월호 사진 짝맞추기 | 국립한글박물관 | 마감 12월 31일 | https://www.hangeul.go.kr/webzine/202612/sub3_2.html\n- SPC 가로세로 낱말퍼즐 | SPC그룹 상미당 뉴스룸 | 마감 12월 31일 | https://www.smdnewsroom.co.kr/spc-event-2026-1210/\n- 농어촌공사 웹진 독자 퀴즈 | 한국농어촌공사 | 마감 12월 31일 | 퀴즈 답 ② 옥구서부수리조합 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 오븐마루 크리스마스 밸런스게임 | 오븐마루치킨 | 마감 12월 27일 | https://www.ovenmaru.com/board/index.php?board=notice_01&idx=526&type=view\n- 서울의회 웹진 290호 낱말퀴즈 | 서울특별시의회 | 마감 12월 30일 | 퀴즈 답 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력(weak) | https://webzine.smc.seoul.kr/2026/12/event.html\n- 군포시청소년재단 SNS 2차 만족도 조사 | 군포시청소년재단 | 마감 12월 27일 | https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n- 경북교육청 고령도서관 12월 독서퀴즈 | 경상북도교육청 고령도서관 | 마감 12월 27일 | https://www.gbelib.kr/gr/module/quizReq/index.do?menu_idx=41\n- 행복한교육 겨울호 빈칸 퀴즈 | 교육부 | 마감 12월 31일 | 퀴즈 답 사회정서 | https://happyedu.moe.go.kr/happy/bbs/selectBoardArticleInfo.do?bbsId=BBSMSTR_000000005200&nttId=14918\n- 12월 재정 퀴즈 | 국회예산정책처 | 마감 12월 31일 | 퀴즈 답 3번 2030년 | https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n\n마지막 줄은 이렇게: 모두 응모 마쳤습니다: N건 (목록)\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+   "prompt_template": "「AI정리 투데이스 레이더」 오늘 목록에서 내 정보로 응모까지 해 줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 목록)\n\n[내 정보] (내가 직접 적어요. 이 페이지는 저장하지 않아요)\n이름: ___\n전화번호: ___\n\n[시작 전에] 응모할 목록을 먼저 보여 주고, 내가 '진행'이라고 하면 시작해.\n\n[규칙]\n1. 오늘 레이더의 '이름·전화번호만' 건(feed.json에서 _agent.page_tab = name_phone_only, _agent.entry_ok = true)만 다룬다. 마감(_agent.deadline)이 지났으면 건너뛴다.\n2. 각 이벤트 원문의 유의사항부터 연다. 자동·매크로·대리 응모를 금지하거나, 로그인·본인인증·주소·생년월일·계좌를 요구하면 응모하지 않고 이유와 함께 건너뛴다.\n3. 한 사람이 한 이벤트에 한 번만 응모한다. 같은 _agent.event_key는 같은 응모다: 한 번만 한다. 이미 응모한 건 다시 하지 않는다.\n4. 캡차·로그인 화면이 나오면 풀거나 로그인하지 말고 건너뛴다.\n5. 퀴즈 답은 feed의 _agent.quiz_answer에 있는 것만 쓰고, 그 밖의 답·의견·후기는 지어내지 않는다(모르면 건너뛴다).\n6. 개인정보 수집 동의는 응모에 꼭 필요한 항목만 체크하고, 마케팅 수신 동의는 체크하지 않는다.\n7. 끝나면 번호 목록으로 정리한다: '응모 완료 N건' (제목 · 주최) / '건너뜀 M건' (제목 · 주최 · 이유).\n\n[오늘 '이름·전화번호만' 목록 · 2026-12-26 · 34건]\n- 온리원 × 큰별쌤 최태성 기대평 이벤트 | 비상교육 온리원 | 마감 12월 31일 | https://www.only1.co.kr/promotion/lecture/2026/1201_12030/\n- 청년정책 확인하고 이디야 받기 | 교육부 | 마감 12월 27일 | https://campaign.daum-kg.net/shineyouth/\n- 홈페이지 오픈 댓글 이벤트 | 국립항공박물관 | 마감 12월 31일 18:00 | https://www.aviation.or.kr/kor/51/event\n- 서울 모두를 위한 기본교육 캠페인 | 서울특별시교육청 | 마감 12월 31일 | 퀴즈 답 기본·협력 | https://campaign.daum-kg.net/edu4all/\n- 노년 자살예방 영상 시청 퀴즈 | 서울시자살예방센터 | 마감 12월 28일 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- B world 리뉴얼 경품 응모 | SK브로드밴드 | 마감 12월 31일 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 연안상식 퀴즈 이벤트 | 해양수산부 해양공간정책과 | 마감 12월 28일 | 퀴즈 답 ④ 해수욕장 시설 이용료 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 한국투자신탁운용(ACE ETF) | 마감 12월 31일 | 퀴즈 답 앤트로픽 | https://www.aceetf.co.kr/cs/notice/7544\n- 강남문화재단 12월 홍보 만족도 조사 | 강남문화재단 | 마감 12월 27일 | https://pf.kakao.com/_exiDcxd/contents/posts/115213122\n- 에어코리아 고객만족도 조사 | 한국환경공단 | 마감 12월 31일 | https://airkorea.or.kr/web/eventPopup\n- 국가정상화 프로젝트 영상 만족도 | 대한민국 정부 | 마감 12월 31일 | https://form.naver.com/response/ELzF1DEjgGU\n- 전력퀴즈 2차 | 한국전력공사 | 마감 12월 31일 | 퀴즈 답 평균 11년에 1회 정전 · 연간 정전시간 약 9분 · CES 2026 혁신상 5관왕 | https://kepcoquiz.kr/\n- 오늘밤 서울은? 온라인 캠페인 3종 | 서울특별시 | 마감 12월 31일 | https://campaign.daum-kg.net/seoul24open\n- 뉴스민 올해의 좋은 기사 투표 | 뉴스민 | 마감 12월 27일 | https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform\n- 금천하모니축제 구민 의견조사 | 금천문화재단(금천구) | 마감 12월 28일 | https://www.geumcheon.go.kr/portal/selectBbsNttView.do?bbsNo=4&key=293&nttNo=272283\n- 해양환경교육센터 이용 만족도 설문 | 해양환경공단 | 마감 12월 29일 18:00 | https://form.naver.com/response/AfJ4VwFUBhq\n- 한박웃음 뒤집어라 이달의 장면 | 국립한글박물관 | 마감 12월 31일 | https://forms.gle/oh439xrLYqgJxYjX8\n- 한박웃음 12월호 퀴즈 (weak) | 국립한글박물관 | 마감 12월 31일 | 퀴즈 답 세벌식·공안과·컴퓨터 | https://docs.google.com/forms/d/e/1FAIpQLSeofwjAnOHAH0snZfxhuxIJ7PSq3GvrReXtZ0bR1y-GbjZw8g/viewform\n- 제주 관광 데이터 5문항 퀴즈 | 제주관광공사 | 마감 12월 27일 | https://form.naver.com/response/6HNYBNx9kx1\n- 외교부 공공데이터 수요조사 | 외교부 | 마감 12월 31일 | https://www.mofa.go.kr/www/brd/m_4075/view.do?seq=369480\n- 한박웃음 12월호 소식지 퀴즈 | 국립한글박물관 | 마감 12월 31일 | https://www.hangeul.go.kr/webzine/202612/sub3_1.html\n- 한박웃음 12월호 사진 짝맞추기 | 국립한글박물관 | 마감 12월 31일 | https://www.hangeul.go.kr/webzine/202612/sub3_2.html\n- SPC 가로세로 낱말퍼즐 | SPC그룹 상미당 뉴스룸 | 마감 12월 31일 | https://www.smdnewsroom.co.kr/spc-event-2026-1210/\n- 농어촌공사 웹진 독자 퀴즈 | 한국농어촌공사 | 마감 12월 31일 | 퀴즈 답 ② 옥구서부수리조합 | https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html\n- 오븐마루 크리스마스 밸런스게임 | 오븐마루치킨 | 마감 12월 27일 | https://www.ovenmaru.com/board/index.php?board=notice_01&idx=526&type=view\n- 사랑의열매 12월 웹진 이모지 퀴즈 | 사회복지공동모금회 | 마감 12월 31일 | 퀴즈 답 트리 (weak) | https://nanumnews.or.kr/event/event.html\n- 서울의회 웹진 290호 낱말퀴즈 | 서울특별시의회 | 마감 12월 30일 | 퀴즈 답 가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력(weak) | https://webzine.smc.seoul.kr/2026/12/event.html\n- 군포시청소년재단 SNS 2차 만족도 조사 | 군포시청소년재단 | 마감 12월 27일 | https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform\n- 경북교육청 고령도서관 12월 독서퀴즈 | 경상북도교육청 고령도서관 | 마감 12월 27일 | https://www.gbelib.kr/gr/module/quizReq/index.do?menu_idx=41\n- 성주도서관 저학년 독서퀴즈 | 경상북도교육청 성주도서관 | 마감 12월 29일 | https://www.gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41\n- 행복한교육 겨울호 빈칸 퀴즈 | 교육부 | 마감 12월 31일 | 퀴즈 답 사회정서 | https://happyedu.moe.go.kr/happy/bbs/selectBoardArticleInfo.do?bbsId=BBSMSTR_000000005200&nttId=14918\n- 12월 재정 퀴즈 | 국회예산정책처 | 마감 12월 31일 | 퀴즈 답 3번 2030년 | https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n- 울진도서관 어린이 독서퀴즈 | 경상북도교육청 울진도서관 | 마감 12월 31일 | https://www.gbelib.kr/uj/module/quizReq/index.do?menu_idx=41\n- 점촌가은분관 알쏭달쏭 독서퀴즈 | 경상북도교육청 점촌도서관가은분관 | 마감 12월 31일 | https://www.gbelib.kr/jcge/module/quizReq/index.do?menu_idx=24\n\n마지막 줄은 이렇게: 모두 응모 마쳤습니다: N건 (목록)\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
    "note": "Only when the user asks and supplies their own name/phone in the conversation. This site never stores or prefills personal data and never submits."
   },
   "attribution": "출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
-  "new_today": 0,
+  "new_today": 20,
   "sort": "minutes per winner ascending",
-  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-26]\n- T day 에이닷올 퀴즈 럭키찬스 | 마감 12월 30일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://news.sktelecom.com/234089\n- S-OIL 50주년 매일 낮12시 퀴즈 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://www.s-oilbonus.com/event/mass2026\n- 연말 안전 퀴즈 풀기 | 마감 12월 31일 | 이름·전화번호 · 양식 확인 필요 | https://dbins-promy.com/event202611\n- 청춘 피지컬 타자왕 챌린지 | 마감 12월 27일 00:00 | 닉네임·전화번호 · 양식 확인 필요 | https://idbins-promotion.com/cheongchun/index.do\n- U+one 12월 앱 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://www.lguplus.com/benefit-event/ongoing/82627\n- 교육시설 이용자 만족도 | 마감 12월 26일 | 연락처 (확인 필요) · 대상 제한 | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 사이버진로교육센터 강의명 빈칸 퀴즈 | 마감 12월 27일 | 이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/cyberedu_keis/p/DhMXKeLxLRI/\n- 하나원큐 놀이터 12월 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 이마트 12월 출석체크 e머니·이마티콘 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://eapp.emart.com/event/detail/emartAttendanceImprove202612.do\n- 공영홈쇼핑 12월 출석 랜덤 적립금 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://m.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2029\n- SOL 광통신 ETF 상장 퀴즈 | 마감 12월 31일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://blog.naver.com/soletf/224509473002\n- NH농협은행 올원 연말 감사제 댓글 | 마감 12월 31일 | SNS계정 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DgqxiTFgnDm/\n- 전자랜드 12월 꽝 없는 룰렛 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 현장 참여 · 양식 확인 필요 | https://www.etlandmall.co.kr/pc/event/eventView.do?EVT_MST_IDX=11422\n- 코레일 베스트 서비스 투표 | 마감 12월 31일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 기대 투자테마 댓글 이벤트 | 마감 12월 31일 | SNS아이디·연락처 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DgoMy3qExoA/\n- 중앙대의료원 팔로우 이벤트 | 마감 1월 14일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg6TGM4ymVI/\n- 대한민국 정부 인스타 20만 감사 이벤트 | 마감 12월 27일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9o7qDh1f-/\n- 정부24 인스타 팔로우 이벤트 | 마감 12월 30일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DgzGTRGT6hf/\n- 가치체계 공유도 설문조사 | 마감 12월 31일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DhFEOVRhpRr/\n- 경북 보이소TV 12월 댓글 | 마감 12월 31일 | SNS id · 로그인(구글) | https://www.youtube.com/watch?v=fsPjfvGZlPw\n- 양극화 완화 정책제안 공모 설문 이벤트 | 마감 1월 1일 | 네이버 ID·전화번호 | https://form.naver.com/response/Gd9NxO7tNxg\n- 해태 오예스 YES Moment | 마감 1월 31일 | 이름·전화번호 · 양식 확인 필요 | https://promotion.ht.co.kr/?eventPk=26\n- 대전 중구 인스타 팔로우 이벤트 | 마감 12월 30일 | 이름·전화번호·SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9VDAmhFQp/\n- GMO 완전표시제 퀴즈 이벤트 | 마감 12월 27일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://www.ecoop.or.kr/DureShop/event/event.do?returnTypeGb=event&returnNo=139\n- 온리원 × 큰별쌤 최태성 기대평 이벤트 | 마감 12월 31일 | 이름·전화번호 | https://www.only1.co.kr/promotion/lecture/2026/1201_12030/\n- 나주 정책 선호 고르기 | 마감 12월 28일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DhO4cYkkhjg/\n- 전주대 2026 콘텐츠 어워즈 댓글 이벤트 | 마감 12월 29일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DhASXYJE_O7\n- 레스틸렌 차주영 검색 응모 | 마감 12월 27일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dgyoo9uTJSV/\n- 2027 간절곶 해맞이 소원 댓글 | 마감 12월 27일 18:00 | 이름·전화번호·SNS아이디 · 로그인(구글) | https://www.youtube.com/watch?v=H4sdZ_Cd1U0\n- 청년정책 확인하고 이디야 받기 | 마감 12월 27일 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 원-윈도우 홈페이지 만족도 설문 | 마감 12월 27일 | 양식 미확인 | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- DB손해보험 펫블리타운 검색 이벤트 | 마감 12월 27일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://m.blog.naver.com/dongbu_promy/224502393689\n- 대한체육회 국민 참여 이벤트 | 마감 12월 28일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg8zFOBoM4p/\n- 평창 스노우아카데미 삼행시 | 마감 12월 29일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DhM7k4uEQed/\n- 정부24 개선의견 이벤트 | 마감 12월 30일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://blog.naver.com/korea_gov/224511579543\n- 정부24 개선의견 이벤트 | 마감 12월 30일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DgyfBMrTKid/\n- 홈페이지 오픈 댓글 이벤트 | 마감 12월 31일 18:00 | 이름 | https://www.aviation.or.kr/kor/51/event\n- 카톡채널 친구추가 응모 | 마감 12월 31일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://m.blog.naver.com/preedlife_official/224499442966\n- 크리넥스 더 마스터 키친타월 체험 댓글 | 마감 12월 31일 | 인스타아이디 · 로그인(인스타) | https://www.instagram.com/p/DhCKXqtSjOc/\n- NH지갑참견 3편 지출 고민 댓글 | 마감 12월 31일 | SNS계정·이름·전화번호 · 로그인(구글) | https://www.youtube.com/watch?v=_XHOlzfp_4Y\n- 인천 공공디자인 진흥계획 설문 | 마감 1월 6일 | 양식 미확인 | https://www.incheon.go.kr/\n- 서울 모두를 위한 기본교육 캠페인 | 마감 12월 31일 | 이름·전화번호 | https://campaign.daum-kg.net/edu4all/\n- EBS 고객만족도 설문조사 | 마감 12월 28일 | EBS 회원정보(연락처) · 로그인 · 양식 확인 필요 | https://ebr.ebs.co.kr/customer/service/event/progressionofevent/1354589277556\n- 카드고릴라 새해 소원 이벤트 | 마감 12월 31일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/Dg9qD2Wn931/\n- 실전 연금상담소 기말고사 | 마감 12월 28일 | SNS계정·이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/Dg7FP-hk-lc/\n- 울주군 간절곶 소원을 말해봐 | 마감 12월 27일 18:00 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://form.naver.com/response/AwvifdJ9qM\n- 노년 자살예방 영상 시청 퀴즈 | 마감 12월 28일 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- 국가아동권리보장원 자립청년 응원 댓글 | 마감 12월 30일 | SNS아이디 · 로그인 · 양식 확인 필요 | https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380761\n- B world 리뉴얼 경품 응모 | 마감 12월 31일 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 오서니아 귀건강 초성퀴즈 | 마감 12월 31일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DgYhdAOCTwL/\n- 진천 연말 SNS 친구 설문 | 마감 12월 31일 | 이름·전화번호·SNS id · 로그인(인스타) | https://www.instagram.com/p/DgtafvLySZm/\n- 신협 어부바즈 CF 댓글 이벤트 | 마감 12월 27일 | 전화번호·닉네임 · 로그인(구글) | https://www.youtube.com/watch?v=CPmAo6r5KWg\n- 케이뱅크 돈 희로애락 리포트 퀴즈 | 마감 12월 27일 | SNS계정·이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/Dg7NKQdIP21/\n- 산타 몰리에게 소원 빌기 | 마감 12월 27일 | SNS계정 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DhCrrklE3lY/\n- 2027 시청자 새해 소망 댓글 이벤트 | 마감 12월 27일 | 댓글(아이디·닉네임) · 로그인 · 양식 확인 필요 | https://program.kbs.co.kr/1tv/culture/2027hanbandonetwork/pc/detail.html?smenu=83802b&bbs_loc=T2026-0683-02-101914,list,none,1,1\n- 라네즈 크림 스킨 100인 모집 | 마감 12월 27일 | SNS 아이디 · 로그인(구글) | https://www.youtube.com/shorts/JMUgbnT9Iys\n- 서울시교육청 내 알고리즘에 서울교육 ON | 마감 12월 28일 23:30 | 이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/Dgod42PjWbi/\n- 연안상식 퀴즈 이벤트 | 마감 12월 28일 | 이름·전화번호 | https://coast.mof.go.kr/coastScene/event/quiz.do\n- AiLET 오픈 가입 이벤트 | 마감 12월 28일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/Dg7DLw-Eqgk/\n- ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 | 마감 12월 31일 | 이름·전화번호 | https://www.aceetf.co.kr/cs/notice/7544\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
+  "prompt": "「AI정리 투데이스 레이더」에서 오늘 나한테 맞는 무료 이벤트를 골라 응모를 도와줘.\n\n[목록·기계용] https://113kong.github.io/radar/feed.json  (못 열면 https://raw.githubusercontent.com/113kong/113kong.github.io/main/radar/feed.json, 그래도 안 되면 아래 요약)\n\n[내 조건] (고쳐 써도 돼요)\n- 로그인·본인인증 없는 것\n- 받는 정보는 이름·전화번호까지\n- 마감 빠른 순\n\n[해 줄 것]\n1. feed.json의 items에서 _agent.login_required·id_verify·data_collected·deadline을 보고 내 조건에 맞는 것만 골라 표로 보여 줘(제목·마감·받는 정보·원문 주소).\n2. 내가 고른 것만, 원문 페이지를 열어 마감·조건을 다시 확인해 줘.\n3. 양식을 채울 수 있으면 내 정보(이름·전화번호는 내가 알려 줄게)로 채우되, 제출 직전에 멈추고 나한테 확인받아. 확인 없이 제출하지 마.\n4. 본인인증·주소·계좌를 요구하면 그 건은 건너뛰고 알려 줘.\n\n[오늘 목록 요약 · 2026-12-26]\n- T day 에이닷올 퀴즈 럭키찬스 | 마감 12월 30일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://news.sktelecom.com/234089\n- S-OIL 50주년 매일 낮12시 퀴즈 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://www.s-oilbonus.com/event/mass2026\n- 연말 안전 퀴즈 풀기 | 마감 12월 31일 | 이름·전화번호 · 양식 확인 필요 | https://dbins-promy.com/event202611\n- 청춘 피지컬 타자왕 챌린지 | 마감 12월 27일 00:00 | 닉네임·전화번호 · 양식 확인 필요 | https://idbins-promotion.com/cheongchun/index.do\n- U+one 12월 앱 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://www.lguplus.com/benefit-event/ongoing/82627\n- 하나원큐 연말 선물 뽑기 | 마감 12월 27일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://www.hanabank.com/cont/news/news02/1529884_115431.jsp\n- 교육시설 이용자 만족도 | 마감 12월 26일 | 연락처 (확인 필요) · 대상 제한 | https://forms.gle/TDAKVjyeWMfMhgnXA\n- 사이버진로교육센터 강의명 빈칸 퀴즈 | 마감 12월 27일 | 이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/cyberedu_keis/p/DhMXKeLxLRI/\n- 하나원큐 놀이터 12월 출석체크 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://kebhana.com/cont/news/news02/1529760_115431.jsp\n- 이마트 12월 출석체크 e머니·이마티콘 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://eapp.emart.com/event/detail/emartAttendanceImprove202612.do\n- 공영홈쇼핑 12월 출석 랜덤 적립금 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 양식 확인 필요 | https://m.gongyoungshop.kr/event/selectEventDetail.do?eventNo=2029\n- SOL 광통신 ETF 상장 퀴즈 | 마감 12월 31일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://blog.naver.com/soletf/224509473002\n- NH농협은행 올원 연말 감사제 댓글 | 마감 12월 31일 | SNS계정 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DgqxiTFgnDm/\n- 전자랜드 12월 꽝 없는 룰렛 | 마감 12월 31일 | 받는 정보 없음 · 로그인 · 현장 참여 · 양식 확인 필요 | https://www.etlandmall.co.kr/pc/event/eventView.do?EVT_MST_IDX=11422\n- 코레일 베스트 서비스 투표 | 마감 12월 31일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27715\n- 기대 투자테마 댓글 이벤트 | 마감 12월 31일 | SNS아이디·연락처 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DgoMy3qExoA/\n- 중앙대의료원 팔로우 이벤트 | 마감 1월 14일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg6TGM4ymVI/\n- 대한민국 정부 인스타 20만 감사 이벤트 | 마감 12월 27일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9o7qDh1f-/\n- 정부24 인스타 팔로우 이벤트 | 마감 12월 30일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DgzGTRGT6hf/\n- 가치체계 공유도 설문조사 | 마감 12월 31일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DhFEOVRhpRr/\n- 경북 보이소TV 12월 댓글 | 마감 12월 31일 | SNS id · 로그인(구글) | https://www.youtube.com/watch?v=fsPjfvGZlPw\n- 경북 보이소TV 12월 댓글 이벤트 | 마감 12월 31일 | SNS id · 로그인(구글) | https://www.youtube.com/watch?v=tO7oFpGfTu4\n- 양극화 완화 정책제안 공모 설문 이벤트 | 마감 1월 1일 | 네이버 ID·전화번호 | https://form.naver.com/response/Gd9NxO7tNxg\n- 해태 오예스 YES Moment | 마감 1월 31일 | 이름·전화번호 · 양식 확인 필요 | https://promotion.ht.co.kr/?eventPk=26\n- 대전 중구 인스타 팔로우 이벤트 | 마감 12월 30일 | 이름·전화번호·SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/Dg9VDAmhFQp/\n- GMO 완전표시제 퀴즈 이벤트 | 마감 12월 27일 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://www.ecoop.or.kr/DureShop/event/event.do?returnTypeGb=event&returnNo=139\n- 온리원 × 큰별쌤 최태성 기대평 이벤트 | 마감 12월 31일 | 이름·전화번호 | https://www.only1.co.kr/promotion/lecture/2026/1201_12030/\n- 나주 정책 선호 고르기 | 마감 12월 28일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DhO4cYkkhjg/\n- 전주대 2026 콘텐츠 어워즈 댓글 이벤트 | 마감 12월 29일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DhASXYJE_O7\n- 레스틸렌 차주영 검색 응모 | 마감 12월 27일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dgyoo9uTJSV/\n- 2027 간절곶 해맞이 소원 댓글 | 마감 12월 27일 18:00 | 이름·전화번호·SNS아이디 · 로그인(구글) | https://www.youtube.com/watch?v=H4sdZ_Cd1U0\n- 청년정책 확인하고 이디야 받기 | 마감 12월 27일 | 이름·전화번호 | https://campaign.daum-kg.net/shineyouth/\n- 원-윈도우 홈페이지 만족도 설문 | 마감 12월 27일 | 양식 미확인 | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714\n- DB손해보험 펫블리타운 검색 이벤트 | 마감 12월 27일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://m.blog.naver.com/dongbu_promy/224502393689\n- 대한체육회 국민 참여 이벤트 | 마감 12월 28일 | 이름·전화번호 · 로그인(인스타) | https://www.instagram.com/p/Dg8zFOBoM4p/\n- 평창 스노우아카데미 삼행시 | 마감 12월 29일 | SNS아이디 · 로그인(인스타) | https://www.instagram.com/p/DhM7k4uEQed/\n- 정부24 개선의견 이벤트 | 마감 12월 30일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://blog.naver.com/korea_gov/224511579543\n- 정부24 개선의견 이벤트 | 마감 12월 30일 | 양식 미확인 · 로그인(인스타) | https://www.instagram.com/p/DgyfBMrTKid/\n- 홈페이지 오픈 댓글 이벤트 | 마감 12월 31일 18:00 | 이름 | https://www.aviation.or.kr/kor/51/event\n- 비즈뿌리오 고객 설문 | 마감 12월 31일 | 전화번호 · 양식 확인 필요 | https://blog.bizppurio.com/bizppurio-customer-survey-2026\n- 카톡채널 친구추가 응모 | 마감 12월 31일 | 이름·전화번호 · 로그인 · 양식 확인 필요 | https://m.blog.naver.com/preedlife_official/224499442966\n- 크리넥스 더 마스터 키친타월 체험 댓글 | 마감 12월 31일 | 인스타아이디 · 로그인(인스타) | https://www.instagram.com/p/DhCKXqtSjOc/\n- NH지갑참견 3편 지출 고민 댓글 | 마감 12월 31일 | SNS계정·이름·전화번호 · 로그인(구글) | https://www.youtube.com/watch?v=_XHOlzfp_4Y\n- 인천 공공디자인 진흥계획 설문 | 마감 1월 6일 | 양식 미확인 | https://www.incheon.go.kr/\n- 서울 모두를 위한 기본교육 캠페인 | 마감 12월 31일 | 이름·전화번호 | https://campaign.daum-kg.net/edu4all/\n- EBS 고객만족도 설문조사 | 마감 12월 28일 | EBS 회원정보(연락처) · 로그인 · 양식 확인 필요 | https://ebr.ebs.co.kr/customer/service/event/progressionofevent/1354589277556\n- 카드고릴라 새해 소원 이벤트 | 마감 12월 31일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/Dg9qD2Wn931/\n- 실전 연금상담소 기말고사 | 마감 12월 28일 | SNS계정·이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/Dg7FP-hk-lc/\n- 울주군 간절곶 소원을 말해봐 | 마감 12월 27일 18:00 | 양식 미확인 · 로그인 · 양식 확인 필요 | https://form.naver.com/response/AwvifdJ9qM\n- 노년 자살예방 영상 시청 퀴즈 | 마감 12월 28일 | 이름·전화번호 | https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform\n- 국가아동권리보장원 자립청년 응원 댓글 | 마감 12월 30일 | SNS아이디 · 로그인 · 양식 확인 필요 | https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380761\n- 인사혁신처 국민추천제 홍보 문구 공모 | 마감 12월 31일 | 양식 미확인 · 양식 확인 필요 | https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1931\n- B world 리뉴얼 경품 응모 | 마감 12월 31일 | 이름·전화번호 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry\n- 오서니아 귀건강 초성퀴즈 | 마감 12월 31일 | 받는 정보 없음 · 로그인(인스타) | https://www.instagram.com/p/DgYhdAOCTwL/\n- 진천 연말 SNS 친구 설문 | 마감 12월 31일 | 이름·전화번호·SNS id · 로그인(인스타) | https://www.instagram.com/p/DgtafvLySZm/\n- 신협 어부바즈 CF 댓글 이벤트 | 마감 12월 27일 | 전화번호·닉네임 · 로그인(구글) | https://www.youtube.com/watch?v=CPmAo6r5KWg\n- 케이뱅크 돈 희로애락 리포트 퀴즈 | 마감 12월 27일 | SNS계정·이름·전화번호 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/Dg7NKQdIP21/\n- 산타 몰리에게 소원 빌기 | 마감 12월 27일 | SNS계정 (확인 필요) · 로그인(인스타) | https://www.instagram.com/p/DhCrrklE3lY/\n- 2027 시청자 새해 소망 댓글 이벤트 | 마감 12월 27일 | 댓글(아이디·닉네임) · 로그인 · 양식 확인 필요 | https://program.kbs.co.kr/1tv/culture/2027hanbandonetwork/pc/detail.html?smenu=83802b&bbs_loc=T2026-0683-02-101914,list,none,1,1\n- 라네즈 크림 스킨 100인 모집 | 마감 12월 27일 | SNS 아이디 · 로그인(구글) | https://www.youtube.com/shorts/JMUgbnT9Iys\n\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)",
   "refresh": "see generatedAt (KST)"
  },
  "items": [
@@ -304,6 +304,59 @@
     "data_text": "받는 정보 없음",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: U+one 12월 앱 출석체크 (LG유플러스)\n원문: https://www.lguplus.com/benefit-event/ongoing/82627\n마감 12월 31일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#42a9003cae",
+   "url": "https://113kong.github.io/radar/#42a9003cae",
+   "external_url": "https://www.hanabank.com/cont/news/news02/1529884_115431.jsp",
+   "title": "하나원큐 연말 선물 뽑기",
+   "summary": "하나은행 · 투썸 스초생 300명·운세쿠폰 1,000명·랜덤캐시 · 마감 12월 27일 · 예상 1분 · 받는 정보 받는 정보 없음 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "금융사",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "하나은행",
+    "deadline": "2026-12-27T23:59+09:00",
+    "prize": "투썸 스초생 300명·운세쿠폰 1,000명·랜덤캐시",
+    "winners": 1300,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "하나원큐 손님·놀이터 구독·돈통 보유, 매주 1회 최대 3회",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": true,
+     "one_per_person": false
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:hanabank.com/cont/news/news02/1529884_115431.jsp",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.0008,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "투썸 스초생 300명·운세쿠폰 1,000명·랜덤캐시",
+    "data_text": "받는 정보 없음",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 하나원큐 연말 선물 뽑기 (하나은행)\n원문: https://www.hanabank.com/cont/news/news02/1529884_115431.jsp\n마감 12월 27일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -1128,6 +1181,61 @@
     "data_text": "SNS id",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 경북 보이소TV 12월 댓글 (경상북도)\n원문: https://www.youtube.com/watch?v=fsPjfvGZlPw\n마감 12월 31일 · 받는 정보 SNS id · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#ada5bac51f",
+   "url": "https://113kong.github.io/radar/#ada5bac51f",
+   "external_url": "https://www.youtube.com/watch?v=tO7oFpGfTu4",
+   "title": "경북 보이소TV 12월 댓글 이벤트",
+   "summary": "경상북도 · 메가커피 아메리카노 200명 · 마감 12월 31일 · 예상 1분 · 받는 정보 SNS id · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "SNS 댓글",
+    "시청·군청 SNS 지방",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "경상북도",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "메가커피 아메리카노 200명",
+    "winners": 200,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "SNS id"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "12월 업로드 영상에 관련 댓글, 복수 댓글 가능",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "SNS 댓글",
+    "status": "new",
+    "event_key": "web:youtube.com/watch?v=tO7oFpGfTu4",
+    "login_provider": "google",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.005,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "메가커피 아메리카노 200명",
+    "data_text": "SNS id",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 경북 보이소TV 12월 댓글 이벤트 (경상북도)\n원문: https://www.youtube.com/watch?v=tO7oFpGfTu4\n마감 12월 31일 · 받는 정보 SNS id · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -2062,6 +2170,60 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#d2dc51afa9",
+   "url": "https://113kong.github.io/radar/#d2dc51afa9",
+   "external_url": "https://blog.bizppurio.com/bizppurio-customer-survey-2026",
+   "title": "비즈뿌리오 고객 설문",
+   "summary": "비즈뿌리오 · 네이버페이 5천원 선착순 200명 · 마감 12월 31일 · 예상 2분 · 받는 정보 전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "구글폼·설문",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "비즈뿌리오",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "네이버페이 5천원 선착순 200명",
+    "winners": 200,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "전화번호"
+    ],
+    "minutes": 2,
+    "quiz_answer": null,
+    "conditions": "이용 고객사 담당자, 선착순 마감 가능 · 1인 1회",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": true
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:blog.bizppurio.com/bizppurio-customer-survey-2026",
+    "ai_state": "unverified",
+    "one_per_person": true,
+    "entry_ok": false,
+    "entry_blocked": [
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.01,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "네이버페이 5천원 선착순 200명",
+    "data_text": "전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 비즈뿌리오 고객 설문 (비즈뿌리오)\n원문: https://blog.bizppurio.com/bizppurio-customer-survey-2026\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#d043dad14f",
    "url": "https://113kong.github.io/radar/#d043dad14f",
    "external_url": "https://m.blog.naver.com/preedlife_official/224499442966",
@@ -2661,6 +2823,60 @@
     "data_text": "SNS아이디",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 국가아동권리보장원 자립청년 응원 댓글 (국가아동권리보장원)\n원문: https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380761\n마감 12월 30일 · 받는 정보 SNS아이디 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#a950ad9a46",
+   "url": "https://113kong.github.io/radar/#a950ad9a46",
+   "external_url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1931",
+   "title": "인사혁신처 국민추천제 홍보 문구 공모",
+   "summary": "인사혁신처 · 커피 쿠폰 1만원 165명·최우수 10만원 2점·우수 5만원 3점 · 마감 12월 31일 · 예상 3분 · 받는 정보 미확인 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "넓게 찾기",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "인사혁신처",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "커피 쿠폰 1만원 165명·최우수 10만원 2점·우수 5만원 3점",
+    "winners": 165,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "?"
+    ],
+    "minutes": 3,
+    "quiz_answer": null,
+    "conditions": "대표20자·부가50자·사유300자, 2027년 1월 발표",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "nform:8KdmBcTRjYg",
+    "ai_state": "unverified",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.0182,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "커피 쿠폰 1만원 165명·최우수 10만원 2점·우수 5만원 3점",
+    "data_text": "미확인",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 인사혁신처 국민추천제 홍보 문구 공모 (인사혁신처)\n원문: https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1931\n마감 12월 31일 · 받는 정보 미확인 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -3934,6 +4150,117 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#caed565076",
+   "url": "https://113kong.github.io/radar/#caed565076",
+   "external_url": "https://nodam.kr/plus/",
+   "title": "나만의 금연구독 PLUS 찾기 이벤트",
+   "summary": "보건복지부 · LG 스탠바이미2 1명·CGV 2인 패키지 10명·GS25 5천원 30명 · 마감 1월 8일 · 예상 1분 · 받는 정보 이름·전화번호 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "중앙부처·공공기관",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "보건복지부",
+    "deadline": "2027-01-08T23:59+09:00",
+    "prize": "LG 스탠바이미2 1명·CGV 2인 패키지 10명·GS25 5천원 30명",
+    "winners": 41,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "6문항 미니테스트, 중복 참여 가능, 발표 01-29",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:nodam.kr/plus",
+    "sns_action_required": true,
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "sns"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.0244,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "LG 스탠바이미2 1명·CGV 2인 패키지 10명·GS25 5천원 30명",
+    "data_text": "이름·전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 나만의 금연구독 PLUS 찾기 이벤트 (보건복지부)\n원문: https://nodam.kr/plus/\n마감 1월 8일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#8b52ba2d1b",
+   "url": "https://113kong.github.io/radar/#8b52ba2d1b",
+   "external_url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6",
+   "title": "국토안전관리원 안전점검 시설 유형 조사",
+   "summary": "국토안전관리원 · 편의점 모바일 상품권 5천원 40명 · 마감 12월 28일 18:00 · 예상 1분 · 받는 정보 미확인 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "넓게 찾기",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "국토안전관리원",
+    "deadline": "2026-12-28T18:00+09:00",
+    "prize": "편의점 모바일 상품권 5천원 40명",
+    "winners": 40,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "?"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "12.23 16:00~12.28 18:00, 모두의 광장(소통24) 로그인, 취약시설 유형 5개 선택",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "web:modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.025,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "편의점 모바일 상품권 5천원 40명",
+    "data_text": "미확인",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 국토안전관리원 안전점검 시설 유형 조사 (국토안전관리원)\n원문: https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6\n마감 12월 28일 18:00 · 받는 정보 미확인 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#afbec3fa3a",
    "url": "https://113kong.github.io/radar/#afbec3fa3a",
    "external_url": "https://airkorea.or.kr/web/eventPopup",
@@ -4368,6 +4695,63 @@
     "data_text": "SNS id·이름",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: GIST 2026 연말결산 EVENT (광주과학기술원)\n원문: https://www.gist.ac.kr/kr/event/event.html\n마감 12월 27일 · 받는 정보 SNS id·이름 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#01a9003670",
+   "url": "https://113kong.github.io/radar/#01a9003670",
+   "external_url": "https://www.ksponco.or.kr/gallery.es?act=view&b_list_cnt=10&bid=0028&keyField=&keyWord=&list_no=8124&mid=a10201020000&nPage=1&ord=&tag=",
+   "title": "올림픽공원 공연장 인지도 조사",
+   "summary": "한국체육산업개발(주) · 커피 기프티콘 100명 · 마감 12월 28일 15:00 · 예상 3분 · 받는 정보 성별·연령대·거주지·전화번호 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "문화재단·축제",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "한국체육산업개발(주)",
+    "deadline": "2026-12-28T15:00+09:00",
+    "prize": "커피 기프티콘 100명",
+    "winners": 100,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "성별",
+     "연령대",
+     "거주지",
+     "전화번호"
+    ],
+    "minutes": 3,
+    "quiz_answer": null,
+    "conditions": "12/22~12/28 15:00, 7페이지 설문, 개인정보 동의 필수(비동의 시 추첨 제외), 발표 2027-01-04(weak)",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "nform:7hjqyk9l8hE",
+    "ai_state": "unverified",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.03,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "커피 기프티콘 100명",
+    "data_text": "성별·연령대·거주지·전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 올림픽공원 공연장 인지도 조사 (한국체육산업개발(주))\n원문: https://www.ksponco.or.kr/gallery.es?act=view&b_list_cnt=10&bid=0028&keyField=&keyWord=&list_no=8124&mid=a10201020000&nPage=1&ord=&tag=\n마감 12월 28일 15:00 · 받는 정보 성별·연령대·거주지·전화번호 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -6348,6 +6732,60 @@
     "data_text": "이름·전화번호",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 한박웃음 뒤집어라 이달의 장면 (국립한글박물관)\n원문: https://forms.gle/oh439xrLYqgJxYjX8\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#99b368f2cc",
+   "url": "https://113kong.github.io/radar/#99b368f2cc",
+   "external_url": "https://docs.google.com/forms/d/e/1FAIpQLSeofwjAnOHAH0snZfxhuxIJ7PSq3GvrReXtZ0bR1y-GbjZw8g/viewform",
+   "title": "한박웃음 12월호 퀴즈 (weak)",
+   "summary": "국립한글박물관 · 네이버페이 포인트 5,000원권 20명 · 마감 12월 31일 · 예상 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "구글폼",
+    "구글폼·설문",
+    "안전 A",
+    "퀴즈"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "국립한글박물관",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "네이버페이 포인트 5,000원권 20명",
+    "winners": 20,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": "세벌식·공안과·컴퓨터",
+    "conditions": "3문항, 문항당 30초 제한",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "구글폼",
+    "status": "new",
+    "event_key": "gform:1FAIpQLSeofwjAnOHAH0snZfxhuxIJ7PSq3GvrReXtZ0bR1y-GbjZw8g",
+    "ai_state": "predicted_ok",
+    "one_per_person": false,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": 0.05,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "네이버페이 포인트 5,000원권 20명",
+    "data_text": "이름·전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 한박웃음 12월호 퀴즈 (weak) (국립한글박물관)\n원문: https://docs.google.com/forms/d/e/1FAIpQLSeofwjAnOHAH0snZfxhuxIJ7PSq3GvrReXtZ0bR1y-GbjZw8g/viewform\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -8782,6 +9220,117 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#d253c72872",
+   "url": "https://113kong.github.io/radar/#d253c72872",
+   "external_url": "https://www.youtube.com/watch?v=eRaTLiTNKTI",
+   "title": "부산 블루푸드 먹는법 댓글",
+   "summary": "부산광역시 · 다이소 모바일상품권 1만원 10명 · 마감 12월 28일 · 예상 1분 · 받는 정보 SNS id · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "SNS 댓글",
+    "시청·군청 SNS 지방",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "부산광역시",
+    "deadline": "2026-12-28T23:59+09:00",
+    "prize": "다이소 모바일상품권 1만원 10명",
+    "winners": 10,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "SNS id"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "구독 공개+좋아요+음식·먹는법 한 문장 이상 댓글",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "SNS 댓글",
+    "status": "new",
+    "event_key": "web:youtube.com/watch?v=eRaTLiTNKTI",
+    "login_provider": "google",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.1,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "다이소 모바일상품권 1만원 10명",
+    "data_text": "SNS id",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 부산 블루푸드 먹는법 댓글 (부산광역시)\n원문: https://www.youtube.com/watch?v=eRaTLiTNKTI\n마감 12월 28일 · 받는 정보 SNS id · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#13cfd6e24c",
+   "url": "https://113kong.github.io/radar/#13cfd6e24c",
+   "external_url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438",
+   "title": "부산 연안정화 대상지 투표",
+   "summary": "해양수산부 · 소정의 기프티콘 10명 · 마감 12월 29일 · 예상 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "정부 캠페인",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "해양수산부",
+    "deadline": "2026-12-29T23:59+09:00",
+    "prize": "소정의 기프티콘 10명",
+    "winners": 10,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "국민생각함 1곳 투표 (weak)",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "web:epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438",
+    "captcha": "recaptcha_v2",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "captcha"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.1,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "소정의 기프티콘 10명",
+    "data_text": "이름·전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 부산 연안정화 대상지 투표 (해양수산부)\n원문: https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438\n마감 12월 29일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#a4f44848a9",
    "url": "https://113kong.github.io/radar/#a4f44848a9",
    "external_url": "https://www.instagram.com/p/DhPCYl5oFmu",
@@ -8889,6 +9438,61 @@
     "data_text": "SNS 아이디",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: Seagate FireCuda Forge 댓글 (Seagate)\n원문: https://event.danawa.com/seagate1_261223/\n마감 12월 29일 · 받는 정보 SNS 아이디 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#21cc592b17",
+   "url": "https://113kong.github.io/radar/#21cc592b17",
+   "external_url": "https://spac.sfac.or.kr/event/",
+   "title": "서울문화재단 SPAC 설문",
+   "summary": "서울문화재단 · 메가커피 1만원 모바일 쿠폰 10명 · 마감 12월 29일 · 예상 1분 · 받는 정보 전화번호 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "문화재단·축제",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "서울문화재단",
+    "deadline": "2026-12-29T23:59+09:00",
+    "prize": "메가커피 1만원 모바일 쿠폰 10명",
+    "winners": 10,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "12/22~12/29, SPAC 로그인 후 설문 응답, 휴대폰번호로 경품 지급",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "web:spac.sfac.or.kr/event",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login",
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.1,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "메가커피 1만원 모바일 쿠폰 10명",
+    "data_text": "전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 서울문화재단 SPAC 설문 (서울문화재단)\n원문: https://spac.sfac.or.kr/event/\n마감 12월 29일 · 받는 정보 전화번호 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -9493,6 +10097,61 @@
     "data_text": "받는 정보 없음",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: CLIO 2026 RECAP (클리오)\n원문: https://www.instagram.com/reel/DhNG5CrTePy/\n마감 12월 31일 · 받는 정보 받는 정보 없음 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#667bf4bcb5",
+   "url": "https://113kong.github.io/radar/#667bf4bcb5",
+   "external_url": "https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?nttSn=281334194&mi=1131",
+   "title": "청년 문화공간 이용 만족도 조사",
+   "summary": "국립순천대학교 글로컬대학사업단 · 커피 쿠폰 40명 · 마감 12월 31일 · 예상 4분 · 받는 정보 미확인 · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "네이버폼",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "국립순천대학교 글로컬대학사업단",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "커피 쿠폰 40명",
+    "winners": 40,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "?"
+    ],
+    "minutes": 4,
+    "quiz_answer": null,
+    "conditions": "네이버폼 제출(naver.me/F2LlSgdS), 재학생·교직원·지역주민·방문객 대상",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "nform:D25PZOD6WD3",
+    "address_in_consent_only": true,
+    "ai_state": "unverified",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.1,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "커피 쿠폰 40명",
+    "data_text": "미확인",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 청년 문화공간 이용 만족도 조사 (국립순천대학교 글로컬대학사업단)\n원문: https://www.scnu.ac.kr/SCNU/na/ntt/selectNttInfo.do?nttSn=281334194&mi=1131\n마감 12월 31일 · 받는 정보 미확인 · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -11578,6 +12237,60 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#40078be7dd",
+   "url": "https://113kong.github.io/radar/#40078be7dd",
+   "external_url": "https://nanumnews.or.kr/event/event.html",
+   "title": "사랑의열매 12월 웹진 이모지 퀴즈",
+   "summary": "사회복지공동모금회 · 커피 기프티콘 5명 · 마감 12월 31일 · 예상 1분 · 받는 정보 이름·전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "기관 페이지",
+    "방송·퀴즈 정답",
+    "안전 A",
+    "퀴즈"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "사회복지공동모금회",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "커피 기프티콘 5명",
+    "winners": 5,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": "트리 (weak)",
+    "conditions": "정답 입력 후 연락처 기재, 발표 2027-01-08, 정답은 12월호 나눔학개론 기사 힌트 기준",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "기관 페이지",
+    "status": "new",
+    "event_key": "web:nanumnews.or.kr/event/event.html",
+    "ai_state": "predicted_ok",
+    "one_per_person": false,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": 0.2,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "커피 기프티콘 5명",
+    "data_text": "이름·전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 사랑의열매 12월 웹진 이모지 퀴즈 (사회복지공동모금회)\n원문: https://nanumnews.or.kr/event/event.html\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#8fbcac4f49",
    "url": "https://113kong.github.io/radar/#8fbcac4f49",
    "external_url": "https://www.instagram.com/p/DgAgyYWNQr9/",
@@ -11962,6 +12675,61 @@
     "data_text": "이름·이메일·전화번호",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 금감원이야기 독자 퀴즈 이벤트 (금융감독원)\n원문: https://www.fsszine.or.kr/data/26_1112/event.html\n마감 2월 4일 · 받는 정보 이름·이메일·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#c9e209c1f3",
+   "url": "https://113kong.github.io/radar/#c9e209c1f3",
+   "external_url": "https://www.youtube.com/watch?v=_SEoVCNAoZU",
+   "title": "KBS교향악단 833회 초대권 댓글 이벤트",
+   "summary": "KBS교향악단 · R석 1인 2매 2명·S석 1인 2매 2명 · 마감 12월 28일 13:00 · 예상 1분 · 받는 정보 SNS ID (확인 필요) · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "SNS 댓글",
+    "방송·퀴즈 정답",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "KBS교향악단",
+    "deadline": "2026-12-28T13:00+09:00",
+    "prize": "R석 1인 2매 2명·S석 1인 2매 2명",
+    "winners": 4,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "SNS ID (weak)"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "유튜브 구독+좋아요+기대평 댓글(구독정보 공개, 참여 1회), 발표 2026-12-28 14:00, 당첨자 설문 12-29 10:00",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "SNS 댓글",
+    "status": "new",
+    "event_key": "web:youtube.com/watch?v=_SEoVCNAoZU",
+    "login_provider": "google",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.25,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "R석 1인 2매 2명·S석 1인 2매 2명",
+    "data_text": "SNS ID (확인 필요)",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: KBS교향악단 833회 초대권 댓글 이벤트 (KBS교향악단)\n원문: https://www.youtube.com/watch?v=_SEoVCNAoZU\n마감 12월 28일 13:00 · 받는 정보 SNS ID (확인 필요) · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -12407,6 +13175,62 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#ab0618cd54",
+   "url": "https://113kong.github.io/radar/#ab0618cd54",
+   "external_url": "https://www.gbelib.kr/yi/module/quizReq/index.do?menu_idx=41",
+   "title": "영일도서관 12월 독서퀴즈",
+   "summary": "경상북도교육청 영일도서관 · 상품 3명 추첨 · 마감 12월 29일 · 예상 1분 · 받는 정보 이름·학년·전화번호(학교) · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "대학·도서관",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "경상북도교육청 영일도서관",
+    "deadline": "2026-12-29T23:59+09:00",
+    "prize": "상품 3명 추첨",
+    "winners": 3,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이름",
+     "학년",
+     "전화번호(학교)"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "2문항, 관내 초등학생·도서관 정회원, 발표 12-30",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:gbelib.kr/yi/module/quizReq/index.do?menu_idx=41",
+    "ai_state": "unverified",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "unread"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.3333,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "상품 3명 추첨",
+    "data_text": "이름·학년·전화번호(학교)",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 영일도서관 12월 독서퀴즈 (경상북도교육청 영일도서관)\n원문: https://www.gbelib.kr/yi/module/quizReq/index.do?menu_idx=41\n마감 12월 29일 · 받는 정보 이름·학년·전화번호(학교) · 로그인 없음 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#ae64fd6d95",
    "url": "https://113kong.github.io/radar/#ae64fd6d95",
    "external_url": "https://www.onetheclub.com/mo/event/detail?boardCode=NEW_EVT&boardPostSeq=6226&companyCd=all&boardPostType=ATTENDANCE",
@@ -12739,6 +13563,61 @@
     "data_text": "이름·전화번호·인스타닉네임",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 사이버한국외대 12월 복권 긁기 이벤트 (사이버한국외국어대학교)\n원문: https://www.instagram.com/p/Dgo61bZEjbB/\n마감 12월 27일 · 받는 정보 이름·전화번호·인스타닉네임 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#694d7968c1",
+   "url": "https://113kong.github.io/radar/#694d7968c1",
+   "external_url": "https://www.youtube.com/watch?v=6JA7AWZuh2A",
+   "title": "울산시청TV 식탐기행 댓글",
+   "summary": "울산광역시 · 스타벅스 아이스아메리카노 톨 2명 · 마감 12월 27일 · 예상 1분 · 받는 정보 SNS id · 안전 B",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "SNS 댓글",
+    "시청·군청 SNS 지방",
+    "안전 B"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "울산광역시",
+    "deadline": "2026-12-27T23:59+09:00",
+    "prize": "스타벅스 아이스아메리카노 톨 2명",
+    "winners": 2,
+    "login_required": true,
+    "id_verify": false,
+    "data_collected": [
+     "SNS id"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "구독+좋아요+댓글, 발표일 구독 유지",
+    "safety_grade": "B",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": false,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "SNS 댓글",
+    "status": "new",
+    "event_key": "web:youtube.com/watch?v=6JA7AWZuh2A",
+    "login_provider": "google",
+    "ai_state": "blocked",
+    "one_per_person": false,
+    "entry_ok": false,
+    "entry_blocked": [
+     "login"
+    ],
+    "page_tab": "needs_more",
+    "minutes_per_winner": 0.5,
+    "minutes_source": "estimate",
+    "login_free": false,
+    "prize_text": "스타벅스 아이스아메리카노 톨 2명",
+    "data_text": "SNS id",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 울산시청TV 식탐기행 댓글 (울산광역시)\n원문: https://www.youtube.com/watch?v=6JA7AWZuh2A\n마감 12월 27일 · 받는 정보 SNS id · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -13886,6 +14765,58 @@
    }
   },
   {
+   "id": "https://113kong.github.io/radar/#2151b90087",
+   "url": "https://113kong.github.io/radar/#2151b90087",
+   "external_url": "https://www.gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41",
+   "title": "성주도서관 저학년 독서퀴즈",
+   "summary": "경상북도교육청 성주도서관 · 상품 미표기 · 마감 12월 29일 · 예상 1분 · 받는 정보 전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "대학·도서관",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "경상북도교육청 성주도서관",
+    "deadline": "2026-12-29T23:59+09:00",
+    "prize": "상품 미표기",
+    "winners": null,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "3문항, 초등 저학년(1~3학년), 발표 12-30 · 1인 1회",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": true
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41",
+    "ai_state": "predicted_ok",
+    "one_per_person": true,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": null,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "상품 미표기",
+    "data_text": "전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 성주도서관 저학년 독서퀴즈 (경상북도교육청 성주도서관)\n원문: https://www.gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41\n마감 12월 29일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
    "id": "https://113kong.github.io/radar/#ab193cc4c3",
    "url": "https://113kong.github.io/radar/#ab193cc4c3",
    "external_url": "https://bucketstore.com/event/169",
@@ -14045,6 +14976,110 @@
     "data_text": "이름·전화번호",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 12월 재정 퀴즈 (국회예산정책처)\n원문: https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020\n마감 12월 31일 · 받는 정보 이름·전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#9cca4dd58d",
+   "url": "https://113kong.github.io/radar/#9cca4dd58d",
+   "external_url": "https://www.gbelib.kr/uj/module/quizReq/index.do?menu_idx=41",
+   "title": "울진도서관 어린이 독서퀴즈",
+   "summary": "경상북도교육청 울진도서관 · 상품 미표기 · 마감 12월 31일 · 예상 1분 · 받는 정보 전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "대학·도서관",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "경상북도교육청 울진도서관",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "상품 미표기",
+    "winners": null,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "3문항, 어린이 대상, 발표 2027-01-06 · 1인 1회",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": true
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:gbelib.kr/uj/module/quizReq/index.do?menu_idx=41",
+    "ai_state": "predicted_ok",
+    "one_per_person": true,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": null,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "상품 미표기",
+    "data_text": "전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 울진도서관 어린이 독서퀴즈 (경상북도교육청 울진도서관)\n원문: https://www.gbelib.kr/uj/module/quizReq/index.do?menu_idx=41\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#54eb831f86",
+   "url": "https://113kong.github.io/radar/#54eb831f86",
+   "external_url": "https://www.gbelib.kr/jcge/module/quizReq/index.do?menu_idx=24",
+   "title": "점촌가은분관 알쏭달쏭 독서퀴즈",
+   "summary": "경상북도교육청 점촌도서관가은분관 · 상품 미표기 · 마감 12월 31일 · 예상 1분 · 받는 정보 전화번호 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "대학·도서관",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "경상북도교육청 점촌도서관가은분관",
+    "deadline": "2026-12-31T23:59+09:00",
+    "prize": "상품 미표기",
+    "winners": null,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "전화번호"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "3문항, 어린이 독서퀴즈, 발표 2027-01-05 · 1인 1회",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": true
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:gbelib.kr/jcge/module/quizReq/index.do?menu_idx=24",
+    "ai_state": "predicted_ok",
+    "one_per_person": true,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "name_phone_only",
+    "minutes_per_winner": null,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "상품 미표기",
+    "data_text": "전화번호",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 점촌가은분관 알쏭달쏭 독서퀴즈 (경상북도교육청 점촌도서관가은분관)\n원문: https://www.gbelib.kr/jcge/module/quizReq/index.do?menu_idx=24\n마감 12월 31일 · 받는 정보 전화번호 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   },
   {
@@ -15248,6 +16283,58 @@
     "data_text": "미확인",
     "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
     "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 지샘터 올림픽공원도서관 한줄 서평 이벤트 (지샘터올림픽공원도서관)\n원문: https://www.ksponco.or.kr/lib/board.es?act=view&bid=0030&list_no=86169&mid=b30301000000\n마감 1월 24일 · 받는 정보 미확인 · 로그인 필요 · 안전 B\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
+   }
+  },
+  {
+   "id": "https://113kong.github.io/radar/#8d38f46c29",
+   "url": "https://113kong.github.io/radar/#8d38f46c29",
+   "external_url": "https://utilpick.com/events/idea",
+   "title": "유틸픽 개선 의견 이벤트 (weak)",
+   "summary": "유틸픽 · 커피 기프티콘 인원 · 마감 1월 31일 · 예상 1분 · 받는 정보 이메일 · 안전 A",
+   "date_published": "2026-12-26T00:00:00+09:00",
+   "date_modified": "2026-12-26T00:00:00+09:00",
+   "tags": [
+    "브랜드 페이지",
+    "구글폼·설문",
+    "안전 A"
+   ],
+   "language": "ko",
+   "_agent": {
+    "host": "유틸픽",
+    "deadline": "2027-01-31T23:59+09:00",
+    "prize": "커피 기프티콘 인원 ?",
+    "winners": null,
+    "login_required": false,
+    "id_verify": false,
+    "data_collected": [
+     "이메일"
+    ],
+    "minutes": 1,
+    "quiz_answer": null,
+    "conditions": "경품 인원 미표기, 의견 20자 이상",
+    "safety_grade": "A",
+    "safety_checks": {
+     "official_host": true,
+     "no_id_verify": true,
+     "minimal_data": true,
+     "retention_stated": false,
+     "one_per_person": false
+    },
+    "form_type": "브랜드 페이지",
+    "status": "new",
+    "event_key": "web:utilpick.com/events/idea",
+    "ai_state": "predicted_ok",
+    "one_per_person": false,
+    "entry_ok": true,
+    "entry_blocked": [],
+    "page_tab": "needs_more",
+    "minutes_per_winner": null,
+    "minutes_source": "estimate",
+    "login_free": true,
+    "prize_text": "커피 기프티콘 인원",
+    "data_text": "이메일",
+    "task": "Check the official page, then tell the user how to enter themself. Never enter for them.",
+    "prompt": "이 이벤트가 나한테 맞는지 확인해 줘: 유틸픽 개선 의견 이벤트 (weak) (유틸픽)\n원문: https://utilpick.com/events/idea\n마감 1월 31일 · 받는 정보 이메일 · 로그인 없음 · 안전 A\n원문을 열어 마감·응모 조건·개인정보 보유 기간을 확인하고, 응모 순서를 3줄로 알려 줘. 응모는 내가 직접 할게.\n출처: AI정리 투데이스 레이더 (113kong.github.io/radar)"
    }
   }
  ]
