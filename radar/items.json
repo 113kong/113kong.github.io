@@ -1279,53 +1279,6 @@
   "measured": ""
  },
  {
-  "id": "17e717fe8a",
-  "title": "2027 간절곶 해맞이 소원 댓글",
-  "host": "울주군",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/watch?v=H4sdZ_Cd1U0",
-  "deadline": "2026-12-27T18:00+09:00",
-  "prize": "편의점 모바일기프티콘 1만원 200명",
-  "winners": 200,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호",
-   "SNS아이디"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "(weak) 소원 댓글+캡처·설문 제출, 설문 항목 미확인",
-  "angle": "지역 축제",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023",
-   "2023-Muse",
-   "2023-키링",
-   "2023-피클",
-   "7538",
-   "7538-Muse",
-   "7538-제미나이"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.youtube.com/watch?v=H4sdZ_Cd1U0",
-  "redirect_chain": [],
-  "event_key": "web:youtube.com/watch?v=H4sdZ_Cd1U0",
-  "login_provider": "google",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "4f2091e8d2",
   "title": "청년정책 확인하고 이디야 받기",
   "host": "교육부",
@@ -1447,6 +1400,45 @@
   "redirect_chain": [],
   "event_key": "web:blog.naver.com/dongbu_promy/224502393689",
   "unread": "no entry form found",
+  "measured": ""
+ },
+ {
+  "id": "903f327198",
+  "title": "봉화 산타마을 소원댓글",
+  "host": "봉화군",
+  "form_type": "SNS 댓글",
+  "url": "https://www.youtube.com/watch?v=pfTPt5jbp3M",
+  "deadline": "2026-12-27T23:59+09:00",
+  "prize": "CU 5천원 50명, 투썸 1만원 30명, BBQ세트 20명",
+  "winners": 100,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "? (weak)"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "유튜브 구독+소원댓글+네이버폼, 구독취소 시 제외, 폼 항목 미확인 (weak)",
+  "angle": "시청·군청 SNS 지방",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "status": "new",
+  "sources": [
+   "7538-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  },
+  "destination_url": "https://www.youtube.com/watch?v=pfTPt5jbp3M",
+  "redirect_chain": [],
+  "event_key": "web:youtube.com/watch?v=pfTPt5jbp3M",
+  "login_provider": "google",
+  "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
  },
  {
@@ -2250,44 +2242,6 @@
   "event_key": "web:instagram.com/nrichpr/p/DhUgkfJkQkw",
   "login_provider": "instagram",
   "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "6f3a45ef0e",
-  "title": "울주군 간절곶 소원을 말해봐",
-  "host": "울주군",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/AwvifdJ9qM",
-  "deadline": "2026-12-27T18:00+09:00",
-  "prize": "편의점 상품권 1만원권 200명",
-  "winners": 200,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "(weak) SNS 댓글+인증샷 제출, 받는정보 미확인",
-  "angle": "네이버폼 공공·교육",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://form.naver.com/response/AwvifdJ9qM",
-  "redirect_chain": [],
-  "event_key": "nform:AwvifdJ9qM",
-  "unread": "robots",
   "measured": ""
  },
  {
@@ -4694,6 +4648,44 @@
   "alias_key": "nform:8pXfjd8D7eK",
   "event_key": "web:naver.me/FkaiFaoS",
   "measured": "4192"
+ },
+ {
+  "id": "6eeb8fb93c",
+  "title": "예산군 10대 뉴스 투표",
+  "host": "예산군",
+  "form_type": "기관 페이지",
+  "url": "https://www.yesan.go.kr/bbs/BBSMSTR_000000000047/view.do?nttId=B000000182423Ac3gE2",
+  "deadline": "2026-12-31T18:00+09:00",
+  "prize": "배달의민족 모바일상품권 1만원권 30명",
+  "winners": 30,
+  "login_required": true,
+  "id_verify": false,
+  "data_collected": [
+   "? (weak)"
+  ],
+  "minutes": 1,
+  "quiz_answer": null,
+  "conditions": "네이버폼 후보 20건 중 3건 선택, 폼 항목 미확인 (weak)",
+  "angle": "시청·군청 SNS 지방",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "status": "new",
+  "sources": [
+   "7538-Muse"
+  ],
+  "safety_grade": "B",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": false,
+   "retention_stated": false,
+   "one_per_person": false
+  },
+  "destination_url": "https://www.yesan.go.kr/bbs/BBSMSTR_000000000047/view.do?nttId=B000000182423Ac3gE2",
+  "redirect_chain": [],
+  "event_key": "web:yesan.go.kr/bbs/BBSMSTR_000000000047/view.do?nttId=B000000182423Ac3gE2",
+  "unread": "robots",
+  "measured": ""
  },
  {
   "id": "d0993e373b",
@@ -9280,7 +9272,7 @@
   "form_type": "기관 페이지",
   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
   "deadline": "2026-12-31T23:59+09:00",
-  "prize": "네이버페이 포인트 5천원권 20명",
+  "prize": "네이버페이 포인트 5,000원 20명",
   "winners": 20,
   "login_required": false,
   "id_verify": false,
@@ -9289,8 +9281,8 @@
    "전화번호"
   ],
   "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "30초 제한 3문제, 당첨 개별 연락",
+  "quiz_answer": "1 세벌식·2 공안과·3 컴퓨터 (weak)",
+  "conditions": "30초 글자판 퀴즈 3문항, 모두 맞히면 구글폼 열림, 정답은 12월호 공병우 기사, 개별 연락",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-27",
