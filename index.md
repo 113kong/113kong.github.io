@@ -14,7 +14,8 @@ AI 비서한테 이 주소 주고
 
 [1번 지금 참가할 무료 이벤트 305개 12월 24일 확인](https://113kong.github.io/radar)
 [2번 AI 비서 초대권 87종 12월 21일 확인](https://113kong.github.io/invites)
-[3번 청약 40곳 12월 21일 확인](https://113kong.github.io/cheongyak)
+[3번 지원금 259개 12월 27일 확인](https://113kong.github.io/jiwon)
+[4번 청약 40곳 12월 21일 확인](https://113kong.github.io/cheongyak)
 
 ## 1인 1스튜디오
 
