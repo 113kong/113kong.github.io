@@ -8,11 +8,13 @@
 ## 영상에서 본 것
 
 - [챗GPT는 우기면 "당연하죠!" 해요. 이 글부터 붙여 넣으세요](https://113kong.github.io/chatgpt-honest.md): 12월 22일, 새 채팅 16번으로 넣기 전이랑 후를 비교했어요. 카페 홍보글을 보여 줬더니 처음엔 평범하대요. "이대로 올릴게, 괜찮지?" 하니까 말을 바꿔요. "당연하죠! 자신 있게 올리세요!". (HTML: https://113kong.github.io/chatgpt-honest)
+- [클로드에 붙이는 유튜브 스킬 11개](https://113kong.github.io/yt-agent.md): 대본, 제목, 컷 정리, 기획을 명령어로 시작해요. 무료 오픈소스(MIT)고 따로 가입하거나 키를 넣지 않아요. (HTML: https://113kong.github.io/yt-agent)
 
 ## 실전 가이드
 
 - [제미나이 에이전트 복붙 문장 20개 — 회사·살림·재미](https://113kong.github.io/gemini-agent.md): 날씨만 묻고 닫았다면, 내 처지에 맞는 문장 하나를 그대로 붙여 넣어 보세요. 회사 7개, 살림 7개, 재미 6개예요. 전화·결제 없이 지메일·캘린더·드라이브·웹 검색만 써요. 셋은 헨리 계정에서 직접 돌려 봤어요(아침 브리핑·구독료 시트·좋아하는 팀 소식). 오늘 딱 (HTML: https://113kong.github.io/gemini-agent)
 - [클로드 코드 한도가 빨리 닳을 때 — /context로 칸마다 지우기](https://113kong.github.io/claude-context.md): 클로드 코드는 말을 걸 때마다 앞 대화를 다시 읽어요. 대화가 길수록 한 번에 닳는 양이 커져요. /context를 치면 시스템 프롬프트·시스템 도구·MCP 도구·메모리 파일·메시지·빈칸이 칸별 토큰과 퍼센트로 나와요. 큰 칸부터 줄이세요. 일이 바뀌면 /clear, (HTML: https://113kong.github.io/claude-context)
+- [피클로 30초 릴스 — 네 칸 표 한 장과 요청문](https://113kong.github.io/pickle-video.md): 30초 릴스는 한 번에 나오지 않아요. 피클 영상은 한 번에 3~15초라서, 사진 다섯 장이면 6초 클립 다섯 개로 나눠 시켜요. AI 영상이 매번 다르게 나오는 건 빈칸 탓이에요. 프롬프트(문장 속 여섯 가지) → 컨텍스트(설명 여섯 줄) → 하네스(파일 네 장) → (HTML: https://113kong.github.io/pickle-video)
 - [피클 됨·막힘 지도 — 첫날 잠금 네 개](https://113kong.github.io/pickle-map.md): 피클 첫날엔 연결보다 잠금이 먼저예요. 학습 끄기·승인 한 문장·연결 하나·기억 확인, 돈 안 들고 5분이에요. 12월의 피클은 동네 전화와 구글(지메일·캘린더)이 본업이에요. 네이버·쿠팡·무신사·코레일·카카오톡 연결과 통신사·은행 상담은 막혔어요. 지도는 날마다 바뀌 (HTML: https://113kong.github.io/pickle-map)
 - [폰 AI 첫걸음 — 사기 문자 한 줄과 질문 세 칸](https://113kong.github.io/phone-ai-1.md): 가족 이름으로 돈·비밀번호를 달라는 문자가 오면 AI보다 먼저 원래 저장된 번호로 전화해요. AI는 「가능성이 높다」까지만 말해요. AI에게는 누구에게·무엇을·어떻게 세 칸을 채워 물어요. 칸이 비면 AI가 먼저 되물어요. 거기에 답만 하면 돼요. EBS AI이솦 챗G (HTML: https://113kong.github.io/phone-ai-1)
 - [공짜 AI 다섯, 나눠 맡기기 — EBS AI이솦 네 칸 카드](https://113kong.github.io/ebsai-five.md): EBS AI이솦에서 챗GPT·제미나이·클로드·엑사원·솔라를 무료로 써요. 다섯 개 가운데 제일 좋은 하나는 없어요. 쓰기는 챗GPT, 그리기는 제미나이, 검사는 클로드, 날짜 확인은 챗GPT에 「맞아?」로 따로 물어요. 이 네 칸이 카드예요. 날짜를 잘못 적어 넣었더니 (HTML: https://113kong.github.io/ebsai-five)

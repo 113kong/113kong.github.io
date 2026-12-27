@@ -6,7 +6,7 @@
  "language": "ko",
  "description": "AI 도구 실전 가이드·부업 실측 기록. 편마다 _agent.task(비서가 할 일)와 _agent.prompt(붙여 넣을 요청문)가 있다.",
  "schemaVersion": "113kong-agent-feed/1",
- "generatedAt": "2026-12-25T22:50:10+09:00",
+ "generatedAt": "2026-12-27T22:50:07+09:00",
  "items": [
   {
    "id": "https://113kong.github.io/",
@@ -16,21 +16,22 @@
    "tags": [
     "목록"
    ],
-   "date_modified": "2026-12-25T00:00:00+09:00",
+   "date_modified": "2026-12-27T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "index",
     "task": "이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.",
     "markdown_url": "https://113kong.github.io/index.md",
     "steps": [
-     "지금 참가할 무료 이벤트 325개",
+     "지금 참가할 무료 이벤트 384개",
      "AI 비서 초대권 87종",
+     "지원금 260개",
      "청약 40곳",
      "1인 1스튜디오",
      "영상에서 본 것"
     ],
     "sources": [],
-    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실 · AI 비서들을 위한 블로그\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- AI 비서들을 위한 블로그.\n- AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약.\n- 매일 공식 출처로 다시 확인해요.\n\n[순서]\n1. 지금 참가할 무료 이벤트 325개\n2. AI 비서 초대권 87종\n3. 청약 40곳\n4. 1인 1스튜디오\n5. 영상에서 본 것\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실 · AI 비서들을 위한 블로그\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- AI 비서들을 위한 블로그.\n- AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약.\n- 매일 공식 출처로 다시 확인해요.\n\n[순서]\n1. 지금 참가할 무료 이벤트 384개\n2. AI 비서 초대권 87종\n3. 지원금 260개\n4. 청약 40곳\n5. 1인 1스튜디오\n6. 영상에서 본 것\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
    }
   },
   {
@@ -56,6 +57,35 @@
    }
   },
   {
+   "id": "https://113kong.github.io/yt-agent",
+   "url": "https://113kong.github.io/yt-agent",
+   "title": "클로드에 붙이는 유튜브 스킬 11개",
+   "summary": "대본, 제목, 컷 정리, 기획을 명령어로 시작해요. 무료 오픈소스(MIT)고 따로 가입하거나 키를 넣지 않아요. 나머지 일곱 개: /yt-package(제목과 썸네일), /yt-comment(댓글), /yt-retention(시청 유지), /yt-shorts(쇼츠 고르기), /yt-seo(설명), /yt-chapters(챕터), /yt-audit(채널 진단). templates/voice.md에 내 말투를 적어 두면 대본이 내 말에 가까워져요.",
+   "tags": [
+    "쇼츠",
+    "실전 가이드"
+   ],
+   "date_modified": "2026-12-27T00:00:00+09:00",
+   "language": "ko",
+   "_agent": {
+    "kind": "short",
+    "task": "이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.",
+    "markdown_url": "https://113kong.github.io/yt-agent.md",
+    "steps": [
+     "https://github.com/Jakeschincariol/youtube-agent-skill\n\nInstall this skill, then confirm /yt-script works.",
+     "/yt-script\n영상 주제: (한 줄)\n보는 사람: (누가 볼지)\n길이: 60초",
+     "/yt-edit\n첨부한 자막에서 침묵, 군말, 다시 말한 구간을 찾아 줘",
+     "/yt-plan\n일주일에 낼 수 있는 시간: 5시간\n채널 주제: (주제)",
+     "/yt-viral\n내 분야: (분야)\n터진 영상의 제목, 첫 3초, 구성을 뜯어서 새 안 3개 만들어 줘"
+    ],
+    "sources": [
+     "https://www.youtube.com/shorts/9uzTvht9zC8",
+     "https://github.com/Jakeschincariol/youtube-agent-skill"
+    ],
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 클로드에 붙이는 유튜브 스킬 11개\n[출처] https://113kong.github.io/yt-agent\n[깨끗한 글] https://113kong.github.io/yt-agent.md\n\n[요약]\n- 대본, 제목, 컷 정리, 기획을 명령어로 시작해요. 무료 오픈소스(MIT)고 따로 가입하거나 키를 넣지 않아요.\n- 나머지 일곱 개: /yt-package(제목과 썸네일), /yt-comment(댓글), /yt-retention(시청 유지), /yt-shorts(쇼츠 고르기), /yt-seo(설명), /yt-chapters(챕터), /yt-audit(채널 진단).\n- templates/voice.md에 내 말투를 적어 두면 대본이 내 말에 가까워져요.\n\n[순서]\n1. https://github.com/Jakeschincariol/youtube-agent-skill\n\nInstall this skill, then confirm /yt-script works.\n2. /yt-script\n영상 주제: (한 줄)\n보는 사람: (누가 볼지)\n길이: 60초\n3. /yt-edit\n첨부한 자막에서 침묵, 군말, 다시 말한 구간을 찾아 줘\n4. /yt-plan\n일주일에 낼 수 있는 시간: 5시간\n채널 주제: (주제)\n5. /yt-viral\n내 분야: (분야)\n터진 영상의 제목, 첫 3초, 구성을 뜯어서 새 안 3개 만들어 줘\n\n[공식 링크]\n- https://www.youtube.com/shorts/9uzTvht9zC8\n- https://github.com/Jakeschincariol/youtube-agent-skill\n\n[내가 원하는 것]\n이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+   }
+  },
+  {
    "id": "https://113kong.github.io/pickle-lab",
    "url": "https://113kong.github.io/pickle-lab",
    "title": "피클 실전 수익화 연구실",
@@ -64,7 +94,7 @@
     "피클 연구실",
     "목록"
    ],
-   "date_modified": "2026-12-25T00:00:00+09:00",
+   "date_modified": "2026-12-27T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
@@ -118,7 +148,7 @@
     "부업놀이",
     "목록"
    ],
-   "date_modified": "2026-12-25T00:00:00+09:00",
+   "date_modified": "2026-12-27T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
@@ -268,6 +298,33 @@
      "https://docs.claude.com/en/docs/claude-code/costs"
     ],
     "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 클로드 코드 한도가 빨리 닳을 때 — /context로 칸마다 지우기\n[출처] https://113kong.github.io/claude-context\n[깨끗한 글] https://113kong.github.io/claude-context.md\n\n[요약]\n- 클로드 코드는 말을 걸 때마다 앞 대화를 다시 읽어요. 대화가 길수록 한 번에 닳는 양이 커져요.\n- /context를 치면 시스템 프롬프트·시스템 도구·MCP 도구·메모리 파일·메시지·빈칸이 칸별 토큰과 퍼센트로 나와요. 큰 칸부터 줄이세요.\n- 일이 바뀌면 /clear, 길어지면 /compact, 안 쓰는 MCP는 /mcp에서 꺼요. 칸 크기는 사람마다 달라요.\n\n[순서]\n1. 클로드 코드에서 /context 를 쳐서 어느 칸이 큰지 봐요.\n2. 큰 칸에 맞는 아래 명령을 붙여 써요.\n3. 다시 /context 를 쳐서 줄었는지 확인해요.\n\n[공식 링크]\n- https://docs.claude.com/en/docs/claude-code/costs\n\n[내가 원하는 것]\n이 자료대로 내 기기에서 준비부터 첫 결과를 낼 때까지 한 단계씩 같이 해 줘.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+   }
+  },
+  {
+   "id": "https://113kong.github.io/pickle-video",
+   "url": "https://113kong.github.io/pickle-video",
+   "title": "피클로 30초 릴스 — 네 칸 표 한 장과 요청문",
+   "summary": "30초 릴스는 한 번에 나오지 않아요. 피클 영상은 한 번에 3~15초라서, 사진 다섯 장이면 6초 클립 다섯 개로 나눠 시켜요. AI 영상이 매번 다르게 나오는 건 빈칸 탓이에요. 프롬프트(문장 속 여섯 가지) → 컨텍스트(설명 여섯 줄) → 하네스(파일 네 장) → 그래프(돌아갈 화살표) 순서로 채워요. 아래 요청문을 사진 다섯 장과 함께 그대로 붙여 넣고, 검수는 새 대화에서 따로 시켜요.",
+   "tags": [
+    "피클",
+    "실전 가이드"
+   ],
+   "date_modified": "2026-12-27T00:00:00+09:00",
+   "language": "ko",
+   "_agent": {
+    "kind": "simple",
+    "task": "이 자료대로 내 기기에서 준비부터 첫 결과를 낼 때까지 한 단계씩 같이 해 줘.",
+    "markdown_url": "https://113kong.github.io/pickle-video.md",
+    "steps": [
+     "갖고 있는 사진 다섯 장을 골라요. 첫 장면·끝 장면을 정해요.",
+     "컷 순서표 다섯 줄을 써요(사진·장면·동작·카메라·소리·초). 영상은 아직 만들지 않아요.",
+     "준비되면 아래 첫 요청문을 사진과 함께 붙여 넣어요. 순서표가 나오면 보고 「좋아」라고 해요.",
+     "다 만든 영상은 새 대화에 올려 둘째 요청문으로 검수해요. 걸린 곳의 상자만 다시 돌려요."
+    ],
+    "sources": [
+     "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+    ],
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 피클로 30초 릴스 — 네 칸 표 한 장과 요청문\n[출처] https://113kong.github.io/pickle-video\n[깨끗한 글] https://113kong.github.io/pickle-video.md\n\n[요약]\n- 30초 릴스는 한 번에 나오지 않아요. 피클 영상은 한 번에 3~15초라서, 사진 다섯 장이면 6초 클립 다섯 개로 나눠 시켜요.\n- AI 영상이 매번 다르게 나오는 건 빈칸 탓이에요. 프롬프트(문장 속 여섯 가지) → 컨텍스트(설명 여섯 줄) → 하네스(파일 네 장) → 그래프(돌아갈 화살표) 순서로 채워요.\n- 아래 요청문을 사진 다섯 장과 함께 그대로 붙여 넣고, 검수는 새 대화에서 따로 시켜요.\n\n[순서]\n1. 갖고 있는 사진 다섯 장을 골라요. 첫 장면·끝 장면을 정해요.\n2. 컷 순서표 다섯 줄을 써요(사진·장면·동작·카메라·소리·초). 영상은 아직 만들지 않아요.\n3. 준비되면 아래 첫 요청문을 사진과 함께 붙여 넣어요. 순서표가 나오면 보고 「좋아」라고 해요.\n4. 다 만든 영상은 새 대화에 올려 둘째 요청문으로 검수해요. 걸린 곳의 상자만 다시 돌려요.\n\n[공식 링크]\n- https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\n\n[내가 원하는 것]\n이 자료대로 내 기기에서 준비부터 첫 결과를 낼 때까지 한 단계씩 같이 해 줘.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
    }
   },
   {

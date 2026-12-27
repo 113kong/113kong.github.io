@@ -64,6 +64,10 @@ https://github.com/Jakeschincariol/youtube-agent-skill Install this skill, then 
 - 나머지 일곱 개: /yt-package(제목과 썸네일), /yt-comment(댓글), /yt-retention(시청 유지), /yt-shorts(쇼츠 고르기), /yt-seo(설명), /yt-chapters(챕터), /yt-audit(채널 진단).
 - templates/voice.md에 내 말투를 적어 두면 대본이 내 말에 가까워져요.
 
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/M8QhPmui8w8)
+
 ## 출처
 
 - [유튜브 자동 운영 홍익인간](https://www.youtube.com/shorts/9uzTvht9zC8)
