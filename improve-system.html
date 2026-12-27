@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>클로드가 내 실수에서 배우게 하는 /improve-system · 113 자료실</title><meta name="description" content="클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요."><meta name="theme-color" content="#FAF9F5">
+<link rel="canonical" href="https://113kong.github.io/improve-system"><meta property="og:type" content="website"><meta property="og:site_name" content="113 자료실">
+<meta property="og:locale" content="ko_KR"><meta property="og:title" content="클로드가 내 실수에서 배우게 하는 /improve-system · 113 자료실"><meta property="og:description" content="클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요."><meta property="og:url" content="https://113kong.github.io/improve-system">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23082F49'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='800' fill='%23F0F9FF' text-anchor='middle'%3E113%3C/text%3E%3C/svg%3E"><style>
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Pretendard;src:url(/fonts/Pretendard-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#FAF9F5;--panel:#F0EEE6;--card:#fff;--ink:#141413;--ink2:#5E5D59;--mute:#5E5D59;--faint:#6F6E68;--line:#E8E6DC;--blue:#0071E3;--red:#D92D20;
+--sh:0 2px 4px rgba(20,20,19,.04),0 16px 40px rgba(20,20,19,.07)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:17px;line-height:1.55;letter-spacing:-.015em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}b,strong,h1,h2,h3{font-weight:700}[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1{letter-spacing:-.04em;line-height:1.16;text-wrap:balance}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav a{color:var(--ink);text-decoration:none}.nav b{font-size:18px;letter-spacing:-.03em}.nav div{display:flex;gap:4px;margin-right:-10px}.nav div a{padding:10px;font-size:15px;color:var(--ink2)}
+
+a{color:inherit;text-decoration:none}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.2;text-wrap:balance}h3{font-size:22px;letter-spacing:-.03em;line-height:1.3}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}.sub{color:var(--ink2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--sh)}
+section{margin-top:72px}section>h2{margin-bottom:22px}
+.btn{font:inherit;font-weight:700;letter-spacing:-.02em;border:0;border-radius:999px;background:var(--blue);color:#fff;min-height:52px;padding:0 26px;cursor:pointer}.btn:active{opacity:.85}
+footer{margin:80px 0 48px;padding-top:24px;border-top:1px solid var(--line);color:var(--ink2);font-size:15px}
+@media(min-width:800px){section{margin-top:112px}section>h2{margin-bottom:32px}}
+
+.hero{padding-top:28px;max-width:860px}.hero h1{font-size:clamp(34px,8.9vw,60px)}.hero h1 span{display:block;text-wrap:balance}.hero p{margin-top:16px;font-size:19px;color:var(--ink2)}
+.res{display:grid;gap:14px;margin-top:32px}.r{overflow:hidden}.r .pic{background:var(--panel)}.r .pic img{aspect-ratio:640/557;object-fit:cover;object-position:50% 0}
+.r .b{padding:22px 22px 26px}.r h2{font-size:27px;margin:12px 0 10px}.r li{padding:11px 0;border-top:1px solid var(--line)}.r li:first-child{border:0}.r p{color:var(--ink2)}
+.pill{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 13px;font-size:15px;font-weight:700;background:#E6F1FC;color:#0062C4}
+.pill.no{background:#FDEBE9;color:var(--red)}.pill.skip{background:var(--panel);color:var(--ink2)}.pill svg{width:13px;height:13px}
+.ps{display:grid;gap:14px}.p{padding:22px;display:flex;flex-direction:column;gap:14px}
+.p .say{flex:1;background:var(--panel);border-radius:18px;padding:16px 18px;line-height:1.6;white-space:pre-line}.p .btn{width:100%}
+.ph{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:4px 20px 28px;scrollbar-width:none;align-items:flex-start}.ph::-webkit-scrollbar{display:none}
+.ph li{flex:0 0 292px;scroll-snap-align:center}.ph li:only-child{flex-basis:min(350px,100%)}.scr{background:#0F1013;border:7px solid #1D1D1F;border-radius:34px;padding:12px 0;overflow:hidden;box-shadow:0 0 0 1px #D1CFC5,var(--sh)}
+.ph p{margin-top:14px;padding:0 6px;font-weight:700;line-height:1.4}.ph small{display:block;font-weight:400;font-size:15px;color:var(--ink2);margin-top:3px}
+.v{display:grid;justify-items:center;text-align:center;gap:14px;padding:44px 24px}.v svg{width:64px;height:64px}.v p{color:var(--ink2)}
+.src li{border-top:1px solid var(--line)}.src li:last-child{border-bottom:1px solid var(--line)}.src a{display:block;padding:16px 0}.src b{display:block;line-height:1.4}.src small{font-size:15px;color:var(--ink2)}.src+p{margin-top:18px}
+.p .ok{color:var(--ink2);line-height:1.5}.st+.sub,.ts+.sub{margin-top:18px;max-width:760px}
+.st{counter-reset:s;max-width:760px}.st li{counter-increment:s;display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}.st li:first-child{border:0}.st li::before{content:counter(s);font-weight:700;color:var(--ink2);min-width:1em}
+.ts li{padding:18px 0;border-top:1px solid var(--line)}.ts li:first-child{border:0}.ts b{display:block;margin-bottom:8px;line-height:1.4}.ts span{display:flex;gap:12px;color:var(--ink2);padding:3px 0}.ts span+span{color:inherit;font-weight:700}.ts span::before{content:attr(data-h);flex:0 0 3.6em;font-weight:400;color:var(--ink2)}.ts .th{display:none}
+@media(min-width:800px){.ts li,.ts .th{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;align-items:baseline}.ts b{margin:0}.ts span::before{display:none}.ts .th span{font-weight:400;color:var(--ink2)}
+.hero{padding-top:44px}.res{grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}.r .b{padding:28px 32px 32px}.ps{grid-template-columns:repeat(3,1fr);gap:20px}.ps.n1{grid-template-columns:minmax(0,530px)}.ps.n2,.ps.n4{grid-template-columns:1fr 1fr}
+.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;overflow:visible;margin:0;padding:0}.ph.n1,.ph.n2{grid-template-columns:repeat(2,360px)}.ph li{min-width:0}.src{max-width:800px}}
+
+.p h3 i{font-style:normal;color:var(--blue);margin-right:10px}.p .path{font-weight:700;line-height:1.6}.p .tip{color:var(--ink2);font-size:16px}
+.p .say{font-size:15px;max-height:340px;overflow:auto}.nt li{padding:14px 0;border-top:1px solid var(--line);max-width:46em}.nt li:first-child{border:0}
+</style></head>
+<body data-look="v2"><div class="w nav"><a href="/"><b>113 자료실</b></a><div><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타</a></div></div><main class="w">
+<div class="hero"><h1>클로드가 내 실수에서 배우게 하는 /improve-system</h1><p>클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요.</p></div>
+<section><h2>두 번만 붙여 넣으면 돼요</h2><ol class="ps n2"><li class="p card"><h3><i>1</i>스킬 만들기</h3><p>클로드 코드에 통째로 붙여 넣어요</p><p class="say">아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.
+
+---
+name: improve-system
+description: 지난 클로드 코드 대화 기록에서 반복 실수, 반복해서 한 말, 손으로 하는 반복 작업을 찾아 고칠 방법을 제안한다. 사용자가 /improve-system 이라고 치거나 &quot;내가 자꾸 반복하는 게 뭐야&quot; 라고 물을 때 쓴다.
+---
+
+# improve-system
+
+## 읽기
+- ~/.claude/projects 아래 *.jsonl 가운데 최근 7일 것만 본다. 사용자가 날짜 수를 말하면 그만큼.
+- 파일을 통째로 읽지 않는다. 짧은 파이썬으로 내가 친 말, 도구 오류, 중간에 멈춘 곳만 뽑는다.
+- 비밀번호, 토큰, 키처럼 보이는 글자는 *** 로 가린다. 어디에도 보내거나 저장하지 않는다.
+
+## 찾기
+두 번 넘게 나온 것만 센다.
+1. 내가 고쳐 달라고 다시 말한 실수
+2. 여러 대화에서 똑같이 설명한 내용
+3. 매번 손으로 순서대로 시키는 작업
+
+## 보고
+열 줄 안으로. 줄마다 날짜, 내가 한 말, 고칠 방법(CLAUDE.md에 넣을 한 줄 / 새 스킬 / 자동 실행)을 적는다. 시간을 가장 많이 아끼는 것부터.
+
+## 적용
+내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다.</p><button class="btn" type="button" data-copy="아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.
+
+---
+name: improve-system
+description: 지난 클로드 코드 대화 기록에서 반복 실수, 반복해서 한 말, 손으로 하는 반복 작업을 찾아 고칠 방법을 제안한다. 사용자가 /improve-system 이라고 치거나 &quot;내가 자꾸 반복하는 게 뭐야&quot; 라고 물을 때 쓴다.
+---
+
+# improve-system
+
+## 읽기
+- ~/.claude/projects 아래 *.jsonl 가운데 최근 7일 것만 본다. 사용자가 날짜 수를 말하면 그만큼.
+- 파일을 통째로 읽지 않는다. 짧은 파이썬으로 내가 친 말, 도구 오류, 중간에 멈춘 곳만 뽑는다.
+- 비밀번호, 토큰, 키처럼 보이는 글자는 *** 로 가린다. 어디에도 보내거나 저장하지 않는다.
+
+## 찾기
+두 번 넘게 나온 것만 센다.
+1. 내가 고쳐 달라고 다시 말한 실수
+2. 여러 대화에서 똑같이 설명한 내용
+3. 매번 손으로 순서대로 시키는 작업
+
+## 보고
+열 줄 안으로. 줄마다 날짜, 내가 한 말, 고칠 방법(CLAUDE.md에 넣을 한 줄 / 새 스킬 / 자동 실행)을 적는다. 시간을 가장 많이 아끼는 것부터.
+
+## 적용
+내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다." aria-label="스킬 만들기 복사">복사</button><p class="tip">이 글은 113에서 새로 썼어요. 영상 원작자의 파일이 아니에요.</p></li><li class="p card"><h3><i>2</i>돌리기</h3><p>일주일에 두 번</p><p class="say">/improve-system</p><button class="btn" type="button" data-copy="/improve-system" aria-label="돌리기 복사">복사</button><p class="tip">30일치를 보려면 /improve-system 30일</p></li></ol></section>
+<section><h2>알아 두세요</h2><ul class="nt"><li>클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요.</li><li>읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.</li></ul></section>
+<section><h2>출처</h2><ul class="src"><li><a href="https://www.youtube.com/shorts/ipgFGpqunxs" target="_blank" rel="noopener"><b>클로드 자가개선</b><small>홍익인간</small></a></li></ul><p class="sub">12월 27일에 공식 페이지 설명으로 확인했어요. 직접 써 본 후기는 아니에요.</p></section><footer>113일 수익화 일지 · 전부 무료예요</footer></main><script>
+document.querySelectorAll('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{const s=b.dataset.copy;let ok=false;
+try{await navigator.clipboard.writeText(s);ok=true}catch(_){const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove();b.focus()}
+b.textContent=ok?'복사됐어요':'글을 꾹 눌러 복사해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=t,1800)}})
+</script></body></html>
