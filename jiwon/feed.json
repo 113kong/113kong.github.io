@@ -5,7 +5,7 @@
  "feed_url": "https://113kong.github.io/jiwon/feed.json",
  "language": "ko",
  "description": "2027년 국가·지자체 지원금: 지역·나이·상황·소득·기타 조건, 쉬운 말 다섯 줄, 공식 원문 링크. 전체 목록이 아니며 대출 제외",
- "generatedAt": "2026-12-27T22:41:26+09:00",
+ "generatedAt": "2026-12-28T11:24:29+09:00",
  "_agent": {
   "task": "Filter by region, age_min/age_max, situations (reader must match one), then ask the user about income and other_conditions. null = no limit stated, '?' = not stated on the notice: ask, never assume. Not every program is listed. Listing only: eligibility and amounts must be confirmed on the official notice.",
   "markdown_url": "https://113kong.github.io/jiwon.md",
