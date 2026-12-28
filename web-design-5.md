@@ -2,7 +2,7 @@
 title: AI 티 빼는 클로드 디자인 도구 5가지
 url: https://113kong.github.io/web-design-5
 tags: [쇼츠, 실전 가이드]
-date_modified: 2026-12-27T00:00:00+09:00
+date_modified: 2026-12-28T00:00:00+09:00
 ---
 
 # AI 티 빼는 클로드 디자인 도구 5가지
@@ -74,6 +74,10 @@ claude plugin install unslop --marketplace heydamir/unslop
 ## 알아 두세요
 
 - 남의 도구를 설치하기 전에는 저장소를 열어 보고, 작업 폴더는 깃에 저장해 두세요.
+
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/LWbSAX93w4A)
 
 ## 출처
 

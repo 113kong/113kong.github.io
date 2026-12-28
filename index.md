@@ -24,6 +24,7 @@ AI 비서한테 이 주소 주고
 ## 영상에서 본 것
 
 [말로 시키는 컴퓨터 조작, Freefall](https://113kong.github.io/freefall)
+[AI 티 빼는 클로드 디자인 도구 5가지](https://113kong.github.io/web-design-5)
 [클로드에 붙이는 유튜브 스킬 11개](https://113kong.github.io/yt-agent)
 [챗GPT는 우기면 "당연하죠!" 해요. 이 글부터 붙여 넣으세요](https://113kong.github.io/chatgpt-honest)
 
