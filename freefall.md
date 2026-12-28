@@ -2,7 +2,7 @@
 title: 말로 시키는 컴퓨터 조작, Freefall
 url: https://113kong.github.io/freefall
 tags: [쇼츠, 실전 가이드]
-date_modified: 2026-12-27T00:00:00+09:00
+date_modified: 2026-12-28T00:00:00+09:00
 ---
 
 # 말로 시키는 컴퓨터 조작, Freefall
@@ -60,6 +60,10 @@ scroll down
 - 앱은 0원이지만 클로드, 챗GPT, 제미나이 키를 쓰면 사용료는 그 회사에 내요. 내 컴퓨터 모델(Ollama, LM Studio)은 사용료가 없어요.
 - 화면과 음성이 내가 고른 모델 회사로 나가요. 비밀번호나 은행 화면에서는 쓰지 마세요.
 - 공식 주소는 freefall.run과 github.com/walidboulanouar/freefall이에요. 이름만 같은 다른 곳에서는 받지 마세요.
+
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/CSoAqrJGjwQ)
 
 ## 출처
 
