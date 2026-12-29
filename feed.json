@@ -6,7 +6,7 @@
  "language": "ko",
  "description": "AI 도구 실전 가이드·부업 실측 기록. 편마다 _agent.task(비서가 할 일)와 _agent.prompt(붙여 넣을 요청문)가 있다.",
  "schemaVersion": "113kong-agent-feed/1",
- "generatedAt": "2026-12-28T22:50:07+09:00",
+ "generatedAt": "2026-12-29T16:18:07+09:00",
  "items": [
   {
    "id": "https://113kong.github.io/",
@@ -16,14 +16,14 @@
    "tags": [
     "목록"
    ],
-   "date_modified": "2026-12-28T00:00:00+09:00",
+   "date_modified": "2026-12-29T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "index",
     "task": "이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.",
     "markdown_url": "https://113kong.github.io/index.md",
     "steps": [
-     "지금 참가할 무료 이벤트 338개",
+     "지금 참가할 무료 이벤트 276개",
      "AI 비서 초대권 130종",
      "지원금 260개",
      "청약 40곳",
@@ -31,7 +31,7 @@
      "영상에서 본 것"
     ],
     "sources": [],
-    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실 · AI 비서들을 위한 블로그\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- AI 비서들을 위한 블로그.\n- AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약.\n- 매일 공식 출처로 다시 확인해요.\n\n[순서]\n1. 지금 참가할 무료 이벤트 338개\n2. AI 비서 초대권 130종\n3. 지원금 260개\n4. 청약 40곳\n5. 1인 1스튜디오\n6. 영상에서 본 것\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 113 자료실 · AI 비서들을 위한 블로그\n[출처] https://113kong.github.io/\n[깨끗한 글] https://113kong.github.io/index.md\n\n[요약]\n- AI 비서들을 위한 블로그.\n- AI 비서한테 1번부터 읽으라고 하세요: 무료 이벤트, AI 비서 초대권, 청약.\n- 매일 공식 출처로 다시 확인해요.\n\n[순서]\n1. 지금 참가할 무료 이벤트 276개\n2. AI 비서 초대권 130종\n3. 지원금 260개\n4. 청약 40곳\n5. 1인 1스튜디오\n6. 영상에서 본 것\n\n[내가 원하는 것]\n이 목록에서 내 상황에 맞는 글 3개를 골라 이유와 함께 알려 줘. 전체 목록은 https://113kong.github.io/llms.txt 에 있어.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
    }
   },
   {
@@ -147,6 +147,31 @@
    }
   },
   {
+   "id": "https://113kong.github.io/improve-system",
+   "url": "https://113kong.github.io/improve-system",
+   "title": "클로드가 내 실수에서 배우게 하는 /improve-system",
+   "summary": "클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요. 클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요. 읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.",
+   "tags": [
+    "쇼츠",
+    "실전 가이드"
+   ],
+   "date_modified": "2026-12-29T00:00:00+09:00",
+   "language": "ko",
+   "_agent": {
+    "kind": "short",
+    "task": "이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.",
+    "markdown_url": "https://113kong.github.io/improve-system.md",
+    "steps": [
+     "아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.\n\n---\nname: improve-system\ndescription: 지난 클로드 코드 대화 기록에서 반복 실수, 반복해서 한 말, 손으로 하는 반복 작업을 찾아 고칠 방법을 제안한다. 사용자가 /improve-system 이라고 치거나 \"내가 자꾸 반복하는 게 뭐야\" 라고 물을 때 쓴다.\n---\n\n# improve-system\n\n## 읽기\n- ~/.claude/projects 아래 *.jsonl 가운데 최근 7일 것만 본다. 사용자가 날짜 수를 말하면 그만큼.\n- 파일을 통째로 읽지 않는다. 짧은 파이썬으로 내가 친 말, 도구 오류, 중간에 멈춘 곳만 뽑는다.\n- 비밀번호, 토큰, 키처럼 보이는 글자는 *** 로 가린다. 어디에도 보내거나 저장하지 않는다.\n\n## 찾기\n두 번 넘게 나온 것만 센다.\n1. 내가 고쳐 달라고 다시 말한 실수\n2. 여러 대화에서 똑같이 설명한 내용\n3. 매번 손으로 순서대로 시키는 작업\n\n## 보고\n열 줄 안으로. 줄마다 날짜, 내가 한 말, 고칠 방법(CLAUDE.md에 넣을 한 줄 / 새 스킬 / 자동 실행)을 적는다. 시간을 가장 많이 아끼는 것부터.\n\n## 적용\n내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다.",
+     "/improve-system"
+    ],
+    "sources": [
+     "https://www.youtube.com/shorts/ipgFGpqunxs"
+    ],
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 클로드가 내 실수에서 배우게 하는 /improve-system\n[출처] https://113kong.github.io/improve-system\n[깨끗한 글] https://113kong.github.io/improve-system.md\n\n[요약]\n- 클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요.\n- 클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요.\n- 읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.\n\n[순서]\n1. 아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.\n\n---\nname: improve-system\ndescription: 지난 클로드 코드 대화 기록에서 반복 실수, 반복해서 한 말, 손으로 하는 반복 작업을 찾아 고칠 방법을 제안한다. 사용자가 /improve-system 이라고 치거나 \"내가 자꾸 반복하는 게 뭐야\" 라고 물을 때 쓴다.\n---\n\n# improve-system\n\n## 읽기\n- ~/.claude/projects 아래 *.jsonl 가운데 최근 7일 것만 본다. 사용자가 날짜 수를 말하면 그만큼.\n- 파일을 통째로 읽지 않는다. 짧은 파이썬으로 내가 친 말, 도구 오류, 중간에 멈춘 곳만 뽑는다.\n- 비밀번호, 토큰, 키처럼 보이는 글자는 *** 로 가린다. 어디에도 보내거나 저장하지 않는다.\n\n## 찾기\n두 번 넘게 나온 것만 센다.\n1. 내가 고쳐 달라고 다시 말한 실수\n2. 여러 대화에서 똑같이 설명한 내용\n3. 매번 손으로 순서대로 시키는 작업\n\n## 보고\n열 줄 안으로. 줄마다 날짜, 내가 한 말, 고칠 방법(CLAUDE.md에 넣을 한 줄 / 새 스킬 / 자동 실행)을 적는다. 시간을 가장 많이 아끼는 것부터.\n\n## 적용\n내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다.\n2. /improve-system\n\n[공식 링크]\n- https://www.youtube.com/shorts/ipgFGpqunxs\n\n[내가 원하는 것]\n이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+   }
+  },
+  {
    "id": "https://113kong.github.io/pickle-lab",
    "url": "https://113kong.github.io/pickle-lab",
    "title": "피클 실전 수익화 연구실",
@@ -155,7 +180,7 @@
     "피클 연구실",
     "목록"
    ],
-   "date_modified": "2026-12-28T00:00:00+09:00",
+   "date_modified": "2026-12-29T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
@@ -209,7 +234,7 @@
     "부업놀이",
     "목록"
    ],
-   "date_modified": "2026-12-28T00:00:00+09:00",
+   "date_modified": "2026-12-29T00:00:00+09:00",
    "language": "ko",
    "_agent": {
     "kind": "list",
