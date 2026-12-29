@@ -46,7 +46,7 @@ footer{margin:80px 0 48px;padding-top:24px;border-top:1px solid var(--line);colo
 
 .p h3 i{font-style:normal;color:var(--blue);margin-right:10px}.p .path{font-weight:700;line-height:1.6}.p .tip{color:var(--ink2);font-size:16px}
 .p .say{font-size:15px;max-height:340px;overflow:auto}.nt li{padding:14px 0;border-top:1px solid var(--line);max-width:46em}.nt li:first-child{border:0}
-</style></head>
+</style><!--AIH--><link rel="alternate" type="text/markdown" href="https://113kong.github.io/improve-system.md"><link rel="alternate" type="application/feed+json" title="113 자료실" href="https://113kong.github.io/feed.json"><!--/AIH--></head>
 <body data-look="v2"><div class="w nav"><a href="/"><b>113 자료실</b></a><div><a href="https://www.youtube.com/@113kongai" target="_blank" rel="noopener">유튜브</a><a href="https://www.instagram.com/113kong.ai" target="_blank" rel="noopener">인스타</a></div></div><main class="w">
 <div class="hero"><h1>클로드가 내 실수에서 배우게 하는 /improve-system</h1><p>클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요.</p></div>
 <section><h2>두 번만 붙여 넣으면 돼요</h2><ol class="ps n2"><li class="p card"><h3><i>1</i>스킬 만들기</h3><p>클로드 코드에 통째로 붙여 넣어요</p><p class="say">아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.
@@ -99,7 +99,7 @@ description: 지난 클로드 코드 대화 기록에서 반복 실수, 반복�
 ## 적용
 내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다." aria-label="스킬 만들기 복사">복사</button><p class="tip">이 글은 113에서 새로 썼어요. 영상 원작자의 파일이 아니에요.</p></li><li class="p card"><h3><i>2</i>돌리기</h3><p>일주일에 두 번</p><p class="say">/improve-system</p><button class="btn" type="button" data-copy="/improve-system" aria-label="돌리기 복사">복사</button><p class="tip">30일치를 보려면 /improve-system 30일</p></li></ol></section>
 <section><h2>알아 두세요</h2><ul class="nt"><li>클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요.</li><li>읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.</li></ul></section>
-<section><h2>출처</h2><ul class="src"><li><a href="https://www.youtube.com/shorts/ipgFGpqunxs" target="_blank" rel="noopener"><b>클로드 자가개선</b><small>홍익인간</small></a></li></ul><p class="sub">12월 27일에 공식 페이지 설명으로 확인했어요. 직접 써 본 후기는 아니에요.</p></section><footer>113일 수익화 일지 · 전부 무료예요</footer></main><script>
+<section><h2>영상</h2><a class="v card" href="https://www.youtube.com/shorts/awpG7EpeKIk" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F0EEE6"/><path d="M26 21.5v21L43.5 32z" fill="#87867F"/></svg><b>유튜브에서 보기</b></a></section><section><h2>출처</h2><ul class="src"><li><a href="https://www.youtube.com/shorts/ipgFGpqunxs" target="_blank" rel="noopener"><b>클로드 자가개선</b><small>홍익인간</small></a></li></ul><p class="sub">12월 27일에 공식 페이지 설명으로 확인했어요. 직접 써 본 후기는 아니에요.</p></section><footer>113일 수익화 일지 · 전부 무료예요</footer></main><script>
 document.querySelectorAll('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{const s=b.dataset.copy;let ok=false;
 try{await navigator.clipboard.writeText(s);ok=true}catch(_){const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch(_){}a.remove();b.focus()}
 b.textContent=ok?'복사됐어요':'글을 꾹 눌러 복사해 주세요';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent=t,1800)}})

@@ -2,7 +2,7 @@
 title: 클로드가 내 실수에서 배우게 하는 /improve-system
 url: https://113kong.github.io/improve-system
 tags: [쇼츠, 실전 가이드]
-date_modified: 2026-12-27T00:00:00+09:00
+date_modified: 2026-12-29T00:00:00+09:00
 ---
 
 # 클로드가 내 실수에서 배우게 하는 /improve-system
@@ -35,6 +35,10 @@ date_modified: 2026-12-27T00:00:00+09:00
 
 - 클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요.
 - 읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.
+
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/awpG7EpeKIk)
 
 ## 출처
 
