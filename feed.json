@@ -6,7 +6,7 @@
  "language": "ko",
  "description": "AI 도구 실전 가이드·부업 실측 기록. 편마다 _agent.task(비서가 할 일)와 _agent.prompt(붙여 넣을 요청문)가 있다.",
  "schemaVersion": "113kong-agent-feed/1",
- "generatedAt": "2026-12-29T17:00:06+09:00",
+ "generatedAt": "2026-12-29T22:50:07+09:00",
  "items": [
   {
    "id": "https://113kong.github.io/",
@@ -169,6 +169,34 @@
      "https://www.youtube.com/shorts/ipgFGpqunxs"
     ],
     "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 클로드가 내 실수에서 배우게 하는 /improve-system\n[출처] https://113kong.github.io/improve-system\n[깨끗한 글] https://113kong.github.io/improve-system.md\n\n[요약]\n- 클로드 코드는 대화를 내 컴퓨터의 ~/.claude/projects 폴더에 남겨요. 그 기록에서 반복 실수와 손작업을 찾게 하는 스킬이에요.\n- 클로드 코드는 오래된 기록을 지워요(기본 30일). 더 남기려면 settings.json의 cleanupPeriodDays를 늘리세요.\n- 읽은 내용은 평소 대화처럼 클로드에게 전달돼요. 기록에 비밀번호나 키를 붙여 넣은 적이 있으면 조심하세요.\n\n[순서]\n1. 아래 내용 그대로 ~/.claude/skills/improve-system/SKILL.md 파일을 만들어 줘.\n\n---\nname: improve-system\ndescription: 지난 클로드 코드 대화 기록에서 반복 실수, 반복해서 한 말, 손으로 하는 반복 작업을 찾아 고칠 방법을 제안한다. 사용자가 /improve-system 이라고 치거나 \"내가 자꾸 반복하는 게 뭐야\" 라고 물을 때 쓴다.\n---\n\n# improve-system\n\n## 읽기\n- ~/.claude/projects 아래 *.jsonl 가운데 최근 7일 것만 본다. 사용자가 날짜 수를 말하면 그만큼.\n- 파일을 통째로 읽지 않는다. 짧은 파이썬으로 내가 친 말, 도구 오류, 중간에 멈춘 곳만 뽑는다.\n- 비밀번호, 토큰, 키처럼 보이는 글자는 *** 로 가린다. 어디에도 보내거나 저장하지 않는다.\n\n## 찾기\n두 번 넘게 나온 것만 센다.\n1. 내가 고쳐 달라고 다시 말한 실수\n2. 여러 대화에서 똑같이 설명한 내용\n3. 매번 손으로 순서대로 시키는 작업\n\n## 보고\n열 줄 안으로. 줄마다 날짜, 내가 한 말, 고칠 방법(CLAUDE.md에 넣을 한 줄 / 새 스킬 / 자동 실행)을 적는다. 시간을 가장 많이 아끼는 것부터.\n\n## 적용\n내가 번호를 골라 승인한 것만 만든다. 만들기 전에 파일 내용을 먼저 보여 준다. 있던 줄은 지우지 않는다.\n2. /improve-system\n\n[공식 링크]\n- https://www.youtube.com/shorts/ipgFGpqunxs\n\n[내가 원하는 것]\n이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
+   }
+  },
+  {
+   "id": "https://113kong.github.io/claude-excel",
+   "url": "https://113kong.github.io/claude-excel",
+   "title": "엑셀 안에서 클로드에게 시키기",
+   "summary": "Claude for Excel을 붙이면 오른쪽 창에 말로 시켜 대시보드와 그래프를 만들 수 있어요. 클로드 유료 요금제(Pro 이상)가 필요해요. 유료 요금제(Pro, Max, Team, Enterprise)에서 돼요. 무료 계정은 안 돼요. Microsoft 365 엑셀(윈도, 맥, 웹)에서 돼요. 2016·2019 영구 버전, 아이패드, 안드로이드는 안 돼요. 매크로와 VBA는 못 해요. 파일 내용이 앤트로픽으로 가요. 회사 기밀이나 개인정보가 든 파일은 회사 규정부터 확인하세요.",
+   "tags": [
+    "쇼츠",
+    "실전 가이드"
+   ],
+   "date_modified": "2026-12-29T00:00:00+09:00",
+   "language": "ko",
+   "_agent": {
+    "kind": "short",
+    "task": "이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.",
+    "markdown_url": "https://113kong.github.io/claude-excel.md",
+    "steps": [
+     "Claude 검색 → Claude by Anthropic for Excel 추가 → 클로드 계정 로그인",
+     "이 시트의 데이터로 새 시트에 대시보드를 만들어 줘.\n맨 위에 제목, 그 아래 핵심 숫자 3개, 그 아래 월별 추이 그래프와 항목별 비교 그래프.\n원본 시트는 건드리지 말고, 숫자는 수식으로 원본과 연결해 줘.",
+     "이 표에서 날짜 형식을 하나로 맞추고, 중복된 줄과 빈 줄을 찾아 줘.\n고치기 전에 무엇을 바꿀지 목록부터 보여 줘.",
+     "이 대시보드를 보고 팀장에게 보낼 요약 5줄을 써 줘.\n숫자마다 어느 칸에서 왔는지 같이 적어 줘."
+    ],
+    "sources": [
+     "https://www.youtube.com/shorts/4DNk6A5H3_0",
+     "https://claude.com/docs/office-agents/excel"
+    ],
+    "prompt": "아래 자료를 읽고 나를 도와줘.\n\n[자료] 엑셀 안에서 클로드에게 시키기\n[출처] https://113kong.github.io/claude-excel\n[깨끗한 글] https://113kong.github.io/claude-excel.md\n\n[요약]\n- Claude for Excel을 붙이면 오른쪽 창에 말로 시켜 대시보드와 그래프를 만들 수 있어요. 클로드 유료 요금제(Pro 이상)가 필요해요.\n- 유료 요금제(Pro, Max, Team, Enterprise)에서 돼요. 무료 계정은 안 돼요.\n- Microsoft 365 엑셀(윈도, 맥, 웹)에서 돼요. 2016·2019 영구 버전, 아이패드, 안드로이드는 안 돼요.\n- 매크로와 VBA는 못 해요.\n- 파일 내용이 앤트로픽으로 가요. 회사 기밀이나 개인정보가 든 파일은 회사 규정부터 확인하세요.\n\n[순서]\n1. Claude 검색 → Claude by Anthropic for Excel 추가 → 클로드 계정 로그인\n2. 이 시트의 데이터로 새 시트에 대시보드를 만들어 줘.\n맨 위에 제목, 그 아래 핵심 숫자 3개, 그 아래 월별 추이 그래프와 항목별 비교 그래프.\n원본 시트는 건드리지 말고, 숫자는 수식으로 원본과 연결해 줘.\n3. 이 표에서 날짜 형식을 하나로 맞추고, 중복된 줄과 빈 줄을 찾아 줘.\n고치기 전에 무엇을 바꿀지 목록부터 보여 줘.\n4. 이 대시보드를 보고 팀장에게 보낼 요약 5줄을 써 줘.\n숫자마다 어느 칸에서 왔는지 같이 적어 줘.\n\n[공식 링크]\n- https://www.youtube.com/shorts/4DNk6A5H3_0\n- https://claude.com/docs/office-agents/excel\n\n[내가 원하는 것]\n이 자료의 [순서] 문장을 내 상황에 맞게 고쳐서 하나씩 같이 해 줘. 결제·전화·예약은 하기 전에 꼭 나한테 먼저 물어봐.\n\n먼저 내 상황(쓰는 기기·이미 가입한 서비스)을 두 가지만 물어본 뒤 시작해 줘. 출처 주소를 열 수 있으면 열어서 확인하고, 자료에 없는 내용은 추측이라고 밝혀 줘."
    }
   },
   {

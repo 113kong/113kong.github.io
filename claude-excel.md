@@ -2,7 +2,7 @@
 title: 엑셀 안에서 클로드에게 시키기
 url: https://113kong.github.io/claude-excel
 tags: [쇼츠, 실전 가이드]
-date_modified: 2026-12-27T00:00:00+09:00
+date_modified: 2026-12-29T00:00:00+09:00
 ---
 
 # 엑셀 안에서 클로드에게 시키기
@@ -53,6 +53,10 @@ Claude 검색 → Claude by Anthropic for Excel 추가 → 클로드 계정 로�
 - Microsoft 365 엑셀(윈도, 맥, 웹)에서 돼요. 2016·2019 영구 버전, 아이패드, 안드로이드는 안 돼요.
 - 매크로와 VBA는 못 해요.
 - 파일 내용이 앤트로픽으로 가요. 회사 기밀이나 개인정보가 든 파일은 회사 규정부터 확인하세요.
+
+## 영상
+
+[유튜브에서 보기](https://www.youtube.com/shorts/0McbQFq7HHY)
 
 ## 출처
 

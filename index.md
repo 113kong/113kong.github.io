@@ -24,6 +24,7 @@ AI 비서한테 이 주소 주고
 ## 영상에서 본 것
 
 [클로드가 내 실수에서 배우게 하는 /improve-system](https://113kong.github.io/improve-system)
+[엑셀 안에서 클로드에게 시키기](https://113kong.github.io/claude-excel)
 [말로 시키는 컴퓨터 조작, Freefall](https://113kong.github.io/freefall)
 [AI 티 빼는 클로드 디자인 도구 5가지](https://113kong.github.io/web-design-5)
 [클로드에 붙이는 유튜브 스킬 11개](https://113kong.github.io/yt-agent)
