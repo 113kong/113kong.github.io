@@ -54,11 +54,12 @@
   "conditions": "MY S-OIL 보너스카드 회원, 매일 12시부터, 1인 1회 증정",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
+   "2023-키링",
    "4192",
    "4192-피클",
    "7538-제미나이"
@@ -179,13 +180,14 @@
   "conditions": "만 14세 이상, 놀이터 구독자, 도장 3초 꾹 누르기, 1일 1회",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
    "4192",
-   "4192-피클"
+   "4192-피클",
+   "7538-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -255,13 +257,14 @@
   "conditions": "웹에서 공지 확인 가능, 참여는 모바일 앱·푸시 동의 필수, 2027-01-15 이내 발표",
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "4192",
    "4192-피클",
    "4832",
-   "4832-제미나이"
+   "4832-제미나이",
+   "7538-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -426,7 +429,7 @@
   "conditions": "네이버폼(form.naver.com/response/1sMoU0ZbSt3)에 10개 중 3개 투표, 1인 1회, 폼 표기 마감 12-31 14시(보도자료는 31일까지)",
   "angle": "네이버폼",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -552,7 +555,7 @@
   "conditions": "1인 1회, 응원 한 줄 30자, 발표 2027-01-08 11시",
   "angle": "편의점·카페",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -633,10 +636,11 @@
   "conditions": "공식 계정 팔로우만으로 응모",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
+   "2023-키링",
    "5864-피클"
   ],
   "safety_grade": "B",
@@ -868,10 +872,11 @@
   "conditions": "팔로워 증가 목표 달성 시 지급, 네이버폼 인증 (weak)",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
+   "2023-키링",
    "7538-Muse"
   ],
   "safety_grade": "B",
@@ -946,9 +951,10 @@
   "conditions": "공식몰 ID당 1회·공유는 공개 계정만",
   "angle": "커뮤니티 제보",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
+   "2023-키링",
    "5864-키링"
   ],
   "safety_grade": "B",
@@ -986,10 +992,11 @@
   "conditions": "QR 네이버폼으로 1문항 정답 제출 (weak)",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -1044,124 +1051,6 @@
   "measured": "4192"
  },
  {
-  "id": "439e7a75fd",
-  "title": "평창 스노우아카데미 삼행시",
-  "host": "평창유산재단",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhM7k4uEQed/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "투썸플레이스 모바일금액권 1만원 100명",
-  "winners": 100,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "공식 인스타그램 팔로우·좋아요·공유·삼행시 댓글·태그 (weak)",
-  "angle": "시청·군청 SNS 지방",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-Muse",
-   "7538-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhM7k4uEQed/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhM7k4uEQed",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "f5b6b2b32c",
-  "title": "대한항공 2027 새해 계획 댓글",
-  "host": "대한항공",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhHomn-jQlr/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "도미노피자 L+핫윙+콜라 100명",
-  "winners": 100,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 ID (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12.19~12.29, 팔로우·2027 도전 계획 댓글, 발표 2027-01-08, 1인 1회",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://www.instagram.com/p/DhHomn-jQlr/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhHomn-jQlr",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "f9f7bb74ba",
-  "title": "하나투어 말로만 떠났던 여행지 댓글",
-  "host": "하나투어",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhUq9IDC96i/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "메가MGC커피 아메리카노 100명",
-  "winners": 100,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 ID (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12.24~12.29, 팔로우·여행지 댓글, 발표 12.31, 댓글/DM",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhUq9IDC96i/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhUq9IDC96i",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "25215245c8",
   "title": "에듀코카 인스타 팔로우 이벤트",
   "host": "한국콘텐츠진흥원(에듀코카)",
@@ -1181,7 +1070,7 @@
   "conditions": "12/23~12/30, 인스타 @edu.kocca 팔로우 캡처·참여폼 제출, 1인(휴대전화번호 기준) 1회, 발표 2027-01-06·발송 01-08",
   "angle": "문화재단·축제",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -1303,7 +1192,7 @@
   "conditions": "1인 1회, 중복 참여 제외, 댓글 작성",
   "angle": "박물관·문화재단",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -1311,7 +1200,8 @@
    "2023-피클",
    "5864-제미나이",
    "5864-키링",
-   "5864-피클"
+   "5864-피클",
+   "7538-피클"
   ],
   "safety_grade": "A",
   "safety_checks": {
@@ -1664,9 +1554,10 @@
   "conditions": "객관식 1문항, 웹진에 힌트, 발표 2026-12-31 SNS 공지",
   "angle": "편의점·카페",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
+   "2023-Muse",
    "2023-키링",
    "4832-키링"
   ],
@@ -1708,10 +1599,11 @@
   "conditions": "프로필 링크 폼 제출 (weak)",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -1787,7 +1679,7 @@
   "conditions": "유튜브 구독·응원 댓글",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -1828,11 +1720,12 @@
   "conditions": "대표20자·부가50자·사유300자, 2027년 1월 발표",
   "angle": "넓게 찾기",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
    "2023-제미나이",
+   "2023-키링",
    "2023-피클"
   ],
   "safety_grade": "B",
@@ -1949,10 +1842,11 @@
   "conditions": "(weak) 카카오톡 채널 친구추가 캡처+네이버폼 설문 2문항",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
+   "2023-키링",
    "7538-Muse"
   ],
   "safety_grade": "B",
@@ -1966,47 +1860,6 @@
   "destination_url": "https://www.instagram.com/p/DgtafvLySZm/",
   "redirect_chain": [],
   "event_key": "web:instagram.com/p/DgtafvLySZm",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "8e0cc0fcd9",
-  "title": "전주대 2026 콘텐츠 어워즈 댓글 이벤트",
-  "host": "전주대학교",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhASXYJE_O7/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "배민 5만원 2명·교촌 허니콤보 10명·베라 파인트 30명·스타벅스 아메리카노 60명",
-  "winners": 102,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 계정",
-   "전화번호(당첨자)"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "@jjuniv 팔로우·후보 콘텐츠 이유 댓글, 1인 1회, 발표 2027-01-05, DM 회신 01-10까지",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "4832-피클",
-   "7538-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://www.instagram.com/p/DhASXYJE_O7/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhASXYJE_O7",
   "login_provider": "instagram",
   "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
@@ -2549,7 +2402,7 @@
   "conditions": "@mawang_official 팔로우+선택 댓글, 2027-01-08 게시물 발표, 인스타 직접 열람 차단(weak)",
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-제미나이"
@@ -2729,48 +2582,6 @@
   "measured": ""
  },
  {
-  "id": "afbec3fa3a",
-  "title": "에어코리아 고객만족도 조사",
-  "host": "한국환경공단",
-  "form_type": "기관 페이지",
-  "url": "https://www.airkorea.or.kr/web/eventPopup",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "GS25 모바일 상품권 5,000원 200명",
-  "winners": 200,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 5,
-  "quiz_answer": null,
-  "conditions": "개인정보 동의자만 추첨, 중복 참여 불가",
-  "angle": "공공기관·지자체",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "4832-Muse",
-   "4832-키링",
-   "4832-피클-A혼자",
-   "recheck-claude",
-   "seed-claude"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "alias_key": "web:airkorea.or.kr/web/eventPopup",
-  "event_key": "web:airkorea.or.kr/web/eventPopup",
-  "measured": "4192"
- },
- {
   "id": "7a362c1586",
   "title": "부천시 크리스마스 선물 댓글",
   "host": "부천시",
@@ -2789,9 +2600,10 @@
   "conditions": "공식 인스타 팔로우와 받고 싶은 선물 댓글, 발표 2027-01-06 개별 DM (weak)",
   "angle": "넓게 찾기",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
+   "2023-키링",
    "2023-피클",
    "5864-Muse"
   ],
@@ -2869,10 +2681,11 @@
   "conditions": "팔로우·좋아요·정답 댓글",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -2967,45 +2780,6 @@
   "measured": ""
  },
  {
-  "id": "c5f2b8c650",
-  "title": "경북교육청 SNS 만족도 댓글",
-  "host": "경상북도교육청",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhMQcxnhx4l/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "치킨·피자·빙수 등 6종 각 10명 총 60명",
-  "winners": 70,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "? (weak)"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "설문+팔로우·구독+응원댓글, 설문 문항수·받는정보 미확인 (weak)",
-  "angle": "시청·군청 SNS 지방",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "status": "active",
-  "sources": [
-   "7538-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhMQcxnhx4l/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhMQcxnhx4l",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "2a032fdc8e",
   "title": "전력퀴즈 2차",
   "host": "한국전력공사",
@@ -3025,7 +2799,7 @@
   "conditions": "2차 12.1~12.31, 3문항, 당첨발표 2027-01-07 개별 문자, 휴대전화번호당 1회",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
@@ -3120,7 +2894,7 @@
   "conditions": "유튜브 구독·숏드라마 감상 후 댓글, 발표 2027-01-06",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -3220,45 +2994,6 @@
   "alias_key": "nform:8KdmBcTRjYg",
   "event_key": "web:mpm.go.kr/mpm/comm/newsInnoNotice?cntId=1931&mode=view",
   "measured": "4192"
- },
- {
-  "id": "d21e172d6c",
-  "title": "킨텍스 새해 소원 댓글",
-  "host": "킨텍스",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhO4FegH3b0/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "다이소 쿠폰 5천원권 30명",
-  "winners": 30,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 ID (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12.22~12.29, 팔로우·새해 소원 댓글·DM 허용 설정, 발표 12.31",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhO4FegH3b0/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhO4FegH3b0",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
  },
  {
   "id": "8f5cff7de9",
@@ -3576,85 +3311,6 @@
   "measured": "4192"
  },
  {
-  "id": "c9958fc5cd",
-  "title": "미추홀구 새해 덕담 댓글",
-  "host": "미추홀구청",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhUDI7ATroR/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "모바일 배달앱 상품권 1만원 50명",
-  "winners": 50,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "덕담 댓글+팔로우 캡처 네이버폼 제출 (weak)",
-  "angle": "시청·구청 SNS 수도권",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "5864-Muse",
-   "7538-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhUDI7ATroR/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhUDI7ATroR",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "cf0c638923",
-  "title": "게이트맨 크리스마스 소원 댓글",
-  "host": "게이트맨",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhAUnCFAtyZ/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "스타벅스 아메리카노 Tall 20명·올리브영 모바일상품권 1만원 5명",
-  "winners": 25,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 ID (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "~12.29, 팔로우·좋아요·소원 댓글, 발표 12.30 DM, 친구 태그 시 확률 UP",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhAUnCFAtyZ/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhAUnCFAtyZ",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "9f815d385e",
   "title": "민주화운동기념관 SNS 설문",
   "host": "민주화운동기념관",
@@ -3952,9 +3608,10 @@
   "conditions": "간단 질문 답 후 금연서비스 추천, 발표 2027-01-29",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
+   "2023-Muse",
    "4832-피클"
   ],
   "safety_grade": "B",
@@ -4008,162 +3665,6 @@
   "redirect_chain": [],
   "event_key": "web:pf.kakao.com/_xoJCUG/115530671",
   "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "b0f6b069cd",
-  "title": "해양환경교육센터 이용 만족도 설문",
-  "host": "해양환경공단",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/AfJ4VwFUBhq",
-  "deadline": "2026-12-29T18:00+09:00",
-  "prize": "커피 쿠폰 90명·케이크 쿠폰 10명",
-  "winners": 100,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 5,
-  "quiz_answer": null,
-  "conditions": "25문항으로 길 수 있음",
-  "angle": "공공기관·지자체",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "4832-Muse",
-   "4832-피클-A혼자",
-   "seed-r5"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "alias_key": "nform:AfJ4VwFUBhq",
-  "event_key": "nform:AfJ4VwFUBhq",
-  "measured": "4192"
- },
- {
-  "id": "eae72eed6a",
-  "title": "이올리 12월 31일 눈 예측 댓글",
-  "host": "이올리",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhErOWwBoLr/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "스타벅스 1만원 10명·올리브영 1만원 10명",
-  "winners": 20,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우·좋아요·01 또는 02 댓글",
-  "angle": "브랜드 인스타",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "status": "active",
-  "sources": [
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhErOWwBoLr/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhErOWwBoLr",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "a3634c5ad2",
-  "title": "경북교육청 SNS 만족도 조사",
-  "host": "경상북도교육청",
-  "form_type": "SNS 댓글",
-  "url": "https://www.facebook.com/gogogbe/posts/pfbid02oxiXFH1oUa8FAkxExEkN9sbzqbzwok86VarP73X8kcpXDUujPZE9ir4kmEEwLym9l",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "음식 기프티콘 60명",
-  "winners": 60,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "(weak) 네이버폼 설문+팔로우+응원 댓글, 받는정보 미확인",
-  "angle": "네이버폼 공공·교육",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.facebook.com/gogogbe/posts/pfbid02oxiXFH1oUa8FAkxExEkN9sbzqbzwok86VarP73X8kcpXDUujPZE9ir4kmEEwLym9l",
-  "redirect_chain": [],
-  "event_key": "web:facebook.com/gogogbe/posts/pfbid02oxiXFH1oUa8FAkxExEkN9sbzqbzwok86VarP73X8kcpXDUujPZE9ir4kmEEwLym9l",
-  "login_provider": "facebook",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "3e2f024183",
-  "title": "한국폴리텍대학 크리스마스 양말 퀴즈",
-  "host": "한국폴리텍대학",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhOxWYJDxLX",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "메가MGC커피 5천원 기프티콘 40명",
-  "winners": 40,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "공식 SNS 팔로우·좋아요+영상 속 양말 번호 댓글+네이버폼 캡처 제출(네이버 로그인 필요), 정답 공식 글 미표기",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "7538-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhOxWYJDxLX",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhOxWYJDxLX",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
  },
  {
@@ -4225,9 +3726,10 @@
   "conditions": "유튜브 구독 인증 캡처 폼 제출, 폼 항목 미확인 (weak)",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
+   "2023-키링",
    "7538-Muse"
   ],
   "safety_grade": "B",
@@ -4346,11 +3848,12 @@
   "conditions": "공식 SNS 팔로우·댓글·폼 제출 (weak)",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
    "2023-Muse",
+   "2023-키링",
    "7538-Muse"
   ],
   "safety_grade": "B",
@@ -4658,7 +4161,7 @@
   "conditions": "@almondbreezekorea 팔로우+댓글, 2027-01-08 개별 DM 발표, 인스타 직접 열람 차단(weak)",
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-제미나이"
@@ -4735,10 +4238,11 @@
   "conditions": "공식 계정 팔로우와 연말 계획 댓글, 마감·경품 약한 근거 (weak)",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -4774,10 +4278,11 @@
   "conditions": "댓글에 모집 소식을 알릴 학생·청소년 친구 태그",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -4813,7 +4318,7 @@
   "conditions": "시청 인증사진과 해시태그 3개",
   "angle": "방송사",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "4832-키링",
@@ -4854,10 +4359,11 @@
   "conditions": "SNS 팔로우·소원 댓글, 캡처 네이버폼 제출 (weak)",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -5148,11 +4654,12 @@
   "conditions": "공식 SNS 팔로우와 네이버폼 투표, 참여완료 댓글, 폼 항목 미확인 (weak)",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
    "2023-Muse",
+   "2023-키링",
    "7538-Muse"
   ],
   "safety_grade": "B",
@@ -5190,7 +4697,7 @@
   "conditions": "국민생각함 1문항에서 후보 5개 이상 선택 (weak)",
   "angle": "설문형",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -5232,10 +4739,11 @@
   "conditions": "KIND 채널 1곳 팔로우·구독·의견 댓글·네이버폼 제출 (weak)",
   "angle": "정부 캠페인",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
-   "2023-Muse"
+   "2023-Muse",
+   "2023-키링"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -5413,47 +4921,6 @@
   "measured": ""
  },
  {
-  "id": "977f423620",
-  "title": "지식재산처 콘텐츠 베스트 어워즈",
-  "host": "지식재산처",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhO0plTpw0v/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "투썸플레이스 상품권 1만원권 25명",
-  "winners": 25,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS아이디",
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "최애 콘텐츠와 이유·2027년 제안 댓글 후 구글폼 인증 제출 (weak)",
-  "angle": "정부 캠페인",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhO0plTpw0v/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhO0plTpw0v",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "fa18afbb3f",
   "title": "문화상품 공모전 선정작 선호도 조사",
   "host": "국립농업박물관",
@@ -5538,86 +5005,6 @@
   "one_per_person": true,
   "surface": "form",
   "address_required": true,
-  "measured": ""
- },
- {
-  "id": "7d75edcd13",
-  "title": "KIAT 적기적소 시즌3 1화 퀴즈",
-  "host": "한국산업기술진흥원",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhSOk74k6Tp",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "신세계 5만원권 3명·배스킨라빈스 쿼터 10명·배민 1만원 20명",
-  "winners": 33,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS ID",
-   "이름",
-   "연락처 (weak)"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "KIAT 유튜브 구독·1화 좋아요·정답 댓글·구글폼, 1인 1회, 발표 12-30",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://www.instagram.com/p/DhSOk74k6Tp",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhSOk74k6Tp",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "0c02982a5a",
-  "title": "JONSBO TH-360 제품찾기",
-  "host": "브라보텍",
-  "form_type": "브랜드 페이지",
-  "url": "https://event.danawa.com/bravotec4_261223/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 1만원권 11명",
-  "winners": 11,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "다나와 댓글 참여, 1일 1회, 발표 12-30",
-  "angle": "브랜드 앱·웹",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://event.danawa.com/bravotec4_261223/",
-  "redirect_chain": [],
-  "event_key": "web:event.danawa.com/bravotec4_261223",
-  "unread": "no entry form found",
   "measured": ""
  },
  {
@@ -5734,283 +5121,6 @@
   "destination_url": "https://www.instagram.com/p/Dg9e7STkhP1/",
   "redirect_chain": [],
   "event_key": "web:instagram.com/p/Dg9e7STkhP1",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "13cfd6e24c",
-  "title": "부산 연안정화 대상지 투표",
-  "host": "해양수산부",
-  "form_type": "기관 페이지",
-  "url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000438",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "소정의 기프티콘 10명",
-  "winners": 10,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "국민생각함 1곳 투표 (weak)",
-  "angle": "정부 캠페인",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-Muse",
-   "2023-키링"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-00004",
-  "redirect_chain": [],
-  "event_key": "web:epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-00004",
-  "captcha": "recaptcha_v2",
-  "surface": "page",
-  "measured": ""
- },
- {
-  "id": "a4f44848a9",
-  "title": "CU 머랭롤 새 맛 추천 댓글 이벤트",
-  "host": "CU",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPCYl5oFmu",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "CU 모바일상품권 5천원권·10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 댓글"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "공식 인스타 팔로우 필수 · 1/5 발표 (weak — 인스타 원문 직접 못 열어 집계 페이지의 공식 링크로 확인)",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "2023-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPCYl5oFmu",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPCYl5oFmu",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "83d76a9dfd",
-  "title": "Seagate FireCuda Forge 댓글",
-  "host": "Seagate",
-  "form_type": "브랜드 페이지",
-  "url": "https://event.danawa.com/seagate1_261223/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 1만원권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "필수 키워드 포함 댓글, 1일 1회",
-  "angle": "브랜드 앱·웹",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://event.danawa.com/seagate1_261223/",
-  "redirect_chain": [],
-  "event_key": "web:event.danawa.com/seagate1_261223",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "2ba805b3f3",
-  "title": "화성시문화관광재단 초성퀴즈",
-  "host": "화성시문화관광재단",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPRFYvjihm/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "올리브영 기프트카드 1만원권 20명",
-  "winners": 20,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디",
-   "이름",
-   "전화번호(weak)"
-  ],
-  "minutes": 2,
-  "quiz_answer": "ㄲㅇ ㅁㅇㄷ(초성)",
-  "conditions": "12/22~12/29, 팔로우·릴스 좋아요·정답 댓글 후 인증 캡처 네이버폼 제출(스토리 하이라이트), 발표 12/30",
-  "angle": "문화재단·축제",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-Muse",
-   "5864-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPRFYvjihm/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPRFYvjihm",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "21cc592b17",
-  "title": "서울문화재단 SPAC 설문",
-  "host": "서울문화재단",
-  "form_type": "기관 페이지",
-  "url": "https://spac.sfac.or.kr/event/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "메가커피 1만원 모바일 쿠폰 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12/22~12/29, SPAC 로그인 후 설문 응답, 휴대폰번호로 경품 지급",
-  "angle": "문화재단·축제",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "5864-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://spac.sfac.or.kr/event/",
-  "redirect_chain": [],
-  "event_key": "web:spac.sfac.or.kr/event",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "baa0bdd7f6",
-  "title": "법제처 새령이 키우기 Level 10",
-  "host": "법제처",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPcDv5psJJ/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 쿠폰 5,000원권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "인스타그램 ID (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12.22~12.29, 팔로우·예산 퀴즈 정답 댓글, 발표 12.30 고정 댓글·DM",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPcDv5psJJ/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPcDv5psJJ",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "3b9ab4298f",
-  "title": "제주현대미술관 이모지 댓글",
-  "host": "제주현대미술관",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhO53t_j41W/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "다이소 5천원권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "12/22~12/29, 팔로우·좋아요·작품 보고 이모지 댓글, 발표 2026년 12월 중",
-  "angle": "문화재단·축제",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "5864-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhO53t_j41W/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhO53t_j41W",
   "login_provider": "instagram",
   "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
@@ -6153,7 +5263,7 @@
   "conditions": "30초 글자판 퀴즈 3문항, 모두 맞히면 구글폼 열림, 정답은 12월호 공병우 기사, 개별 연락",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -6202,7 +5312,7 @@
   "conditions": "60초 제한 사진 8쌍 짝맞추기",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -6604,7 +5714,7 @@
   "conditions": "팔로우·좋아요·친구태그·호빵 댓글, 발표 2027-01-06 (weak)",
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-제미나이"
@@ -6643,7 +5753,7 @@
   "conditions": "팔로우·좋아요·새해 소망 댓글, 발표 2027-01-07 (weak)",
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-제미나이"
@@ -6721,7 +5831,7 @@
   "conditions": "팔로우·좋아요·버킷리스트 댓글, 발표 2027-01-04 (weak)",
   "angle": "브랜드 인스타",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-제미나이"
@@ -7013,42 +6123,6 @@
   "measured": ""
  },
  {
-  "id": "05cdbaf79e",
-  "title": "금연길라잡이 새해 다짐 댓글",
-  "host": "한국건강증진개발원 금연길라잡이",
-  "form_type": "기타",
-  "url": "https://blog.naver.com/nosmokeguide9030/224516705427",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 5천원 4명·메가커피 15명",
-  "winners": 19,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "블로그 이웃 추가·댓글·좋아요, 중복 참여 불가, 발표 2027-01-05",
-  "angle": "연말 캠페인",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "active",
-  "sources": [
-   "seed-r6"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": false,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://blog.naver.com/nosmokeguide9030/224516705427",
-  "redirect_chain": [],
-  "event_key": "web:blog.naver.com/nosmokeguide9030/224516705427",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
   "id": "e2dd27aae2",
   "title": "SPC 가로세로 낱말퍼즐",
   "host": "SPC그룹 상미당 뉴스룸",
@@ -7068,7 +6142,7 @@
   "conditions": "가로 2·세로 2 낱말, 힌트 기사 링크 제공",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-피클",
@@ -7109,7 +6183,7 @@
   "conditions": "12월 4일~31일, 퀴즈 정답 제출",
   "angle": "공공기관·지자체",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -7175,46 +6249,6 @@
   "alias_key": "web:bppl.or.kr/bugae/20016/bbsPostDetail.do?postIdx=25267",
   "event_key": "web:bppl.or.kr/bugae/20016/bbsPostDetail.do?postIdx=25267",
   "measured": "4192"
- },
- {
-  "id": "ca8b902b2b",
-  "title": "경기콘텐츠진흥원 브랜드 인식 조사",
-  "host": "경기콘텐츠진흥원",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhR2WtwB278/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "CU 모바일 금액권 5천원 20명",
-  "winners": 20,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호 (weak)"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "12.23~12.29, 팔로우·프로필 링크 설문(약 3분), 발표 12.31, 1인 1회",
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://www.instagram.com/p/DhR2WtwB278/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhR2WtwB278",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
  },
  {
   "id": "570c2b39ac",
@@ -7313,7 +6347,7 @@
   "conditions": "황금마스크 테스트 결과를 시청자게시판에 게시, 발표 2027-02-17 개별통보",
   "angle": "방송사",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -7412,317 +6446,6 @@
   "redirect_chain": [],
   "event_key": "web:instagram.com/p/DhCRRX4BOU9",
   "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "419efcc947",
-  "title": "12월 신한 NOW 댓글 이벤트",
-  "host": "신한금융그룹",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPk2qNnxFx/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "투썸플레이스 1만원 모바일쿠폰 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS계정 (weak)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "@shinhangroup_official 팔로우·12월 신한 활동 중 인상 깊은 것 댓글, 발표 2027-01-05 DM",
-  "angle": "금융사",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "2023-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPk2qNnxFx/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPk2qNnxFx",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "bbbac1bde1",
-  "title": "특별전 비록소비아 기대평 이벤트",
-  "host": "대한민국역사박물관",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPzaJWD9wN/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 5천원권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS아이디"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "유튜브 구독·홍보영상 시청·기대평 댓글, 발표 미정 (weak)",
-  "angle": "박물관·문화재단",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "5864-제미나이"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPzaJWD9wN/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPzaJWD9wN",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "fe4132a144",
-  "title": "컴포즈 겨울 버킷리스트 뱅쇼 댓글",
-  "host": "컴포즈커피",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhNCmLEzizz",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "컴포즈 5,000원 금액권 · 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우+좋아요+빈칸 댓글, 친구 태그 시 확률 UP (weak)",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "4832-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhNCmLEzizz/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhNCmLEzizz",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "b27908b98a",
-  "title": "ASUS H810M-A 코잇 OX퀴즈",
-  "host": "코잇",
-  "form_type": "브랜드 페이지",
-  "url": "https://event.danawa.com/coit1_261223/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 2만원권 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "다나와 회원, 1인당 참여 제한, 타이머",
-  "angle": "브랜드 앱·웹",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://event.danawa.com/coit1_261223/",
-  "redirect_chain": [],
-  "event_key": "web:event.danawa.com/coit1_261223",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "a51e6e62d7",
-  "title": "BIWIN NV7200 제품찾기",
-  "host": "코잇",
-  "form_type": "브랜드 페이지",
-  "url": "https://event.danawa.com/coit2_261223/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 2만원권 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "SNS 아이디 간편 댓글로 정답 번호 등록",
-  "angle": "브랜드 앱·웹",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://event.danawa.com/coit2_261223/",
-  "redirect_chain": [],
-  "event_key": "web:event.danawa.com/coit2_261223",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "5168afcd46",
-  "title": "ASUS B860M-A 코잇 룰렛",
-  "host": "코잇",
-  "form_type": "브랜드 페이지",
-  "url": "https://event.danawa.com/coita_261223/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "네이버페이 포인트 2만원권 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "로그인 후 룰렛, 매일 3회 기본 참여",
-  "angle": "브랜드 앱·웹",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://event.danawa.com/coita_261223/",
-  "redirect_chain": [],
-  "event_key": "web:event.danawa.com/coita_261223",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "5dd0d03a0a",
-  "title": "세븐일레븐 만쿠만구 댓글 이벤트",
-  "host": "세븐일레븐",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/Dg8wu3Ut5qK/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "세븐일레븐 모바일상품권 1만원권 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "인스타그램 팔로우 필수, 댓글에 '만쿠만구', 발표 2027-01-06",
-  "angle": "편의점·카페",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "4832-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/Dg8wu3Ut5qK/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/Dg8wu3Ut5qK",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "de22196c04",
-  "title": "부산 40계단 댓글 이벤트",
-  "host": "부산광역시소상공인활력증진센터",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/watch?v=7enmahmRCnM",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "미미정담 앙버터떡 575g 선물세트 5명",
-  "winners": 5,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "유튜브 닉네임"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "채널 구독·영상 좋아요 후 댓글",
-  "angle": "커뮤니티 제보",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "5864-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.youtube.com/watch?v=7enmahmRCnM",
-  "redirect_chain": [],
-  "event_key": "web:youtube.com/watch?v=7enmahmRCnM",
-  "login_provider": "google",
   "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
  },
@@ -8027,7 +6750,7 @@
   "conditions": "정답 입력 후 연락처 기재, 발표 2027-01-08, 정답은 12월호 나눔학개론 기사 힌트 기준",
   "angle": "방송·퀴즈 정답",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -8109,7 +6832,7 @@
   "conditions": "GEM 모아 룰렛, ALL출석 추첨 · 1인 1회",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
@@ -8549,7 +7272,7 @@
   "conditions": "누구나 무료, 세 사건 연도순 배열 1문항",
   "angle": "문화재단·축제",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -8572,48 +7295,6 @@
   ],
   "event_key": "nform:JF5JNqldAvq",
   "unread": "robots",
-  "measured": ""
- },
- {
-  "id": "0e386a2ec2",
-  "title": "금감원이야기 독자 퀴즈 이벤트",
-  "host": "금융감독원",
-  "form_type": "기관 페이지",
-  "url": "https://www.fsszine.or.kr/data/26_1112/event.html",
-  "deadline": "2027-02-04T23:59+09:00",
-  "prize": "커피 기프티콘 1만원권 5명",
-  "winners": 5,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "이메일",
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "배송 후 즉시 파기, 자동등록방지 입력",
-  "angle": "퀴즈 정답",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-제미나이",
-   "4832-제미나이"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": true,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.fsszine.or.kr/data/26_1112/event.html",
-  "redirect_chain": [],
-  "event_key": "web:fsszine.or.kr/data/26_1112/event.html",
-  "captcha": "image",
-  "surface": "page",
   "measured": ""
  },
  {
@@ -8698,45 +7379,6 @@
   "measured": ""
  },
  {
-  "id": "9e4dd342d2",
-  "title": "알기 쉬운 입법예고 만족도 조사",
-  "host": "법제처",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhPwDr7PaC7/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "메가커피 기프티콘 5,000원 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 3,
-  "quiz_answer": null,
-  "conditions": "(weak) 받는정보·소요 미표기",
-  "angle": "설문형",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "4832-Muse"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhPwDr7PaC7/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhPwDr7PaC7",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "4bb82d4887",
   "title": "서울의회 웹진 290호 낱말퀴즈",
   "host": "서울특별시의회",
@@ -8756,7 +7398,7 @@
   "conditions": "6칸 낱말퀴즈, 힌트 기사가 정답 근거, 4칸 답은 띄어쓰기 없이, 중복 당첨 불가, 발표 2027년 1월호",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -8839,7 +7481,7 @@
   "conditions": "@tu_innovation6 팔로우·크리스마스 소원 댓글·구글폼 제출, 발표 2027-01-06",
   "angle": "대학·도서관",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -8900,125 +7542,6 @@
   "measured": ""
  },
  {
-  "id": "ab0618cd54",
-  "title": "영일도서관 12월 독서퀴즈",
-  "host": "경상북도교육청 영일도서관",
-  "form_type": "브랜드 페이지",
-  "url": "https://www.gbelib.kr/yi/module/quizReq/index.do?menu_idx=41",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "상품 3명 추첨",
-  "winners": 3,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "학년",
-   "전화번호(학교)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "2문항, 관내 초등학생·도서관 정회원, 발표 12-30",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "4832-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.gbelib.kr/yi/module/quizReq/index.do?menu_idx=41",
-  "redirect_chain": [],
-  "event_key": "web:gbelib.kr/yi/module/quizReq/index.do?menu_idx=41",
-  "unread": "robots",
-  "measured": ""
- },
- {
-  "id": "d295f342cf",
-  "title": "BNK경남은행 퀴즈왔수",
-  "host": "BNK경남은행",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhAND4CNDsd",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "컴포즈커피 아이스 아메리카노 3명",
-  "winners": 3,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우·좋아요·정답 댓글, 동일 아이디·휴대폰 1회, 당첨 2027년 1월, 비플페이 등록 필요할 수 있음",
-  "angle": "금융사",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "status": "active",
-  "sources": [
-   "7538-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhAND4CNDsd",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhAND4CNDsd",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "2b69c46d1c",
-  "title": "순수한집 연말 소원 댓글 이벤트",
-  "host": "순수한집",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhRu4jwvLPd/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "찹쌀약과+오르조 보리커피 3명",
-  "winners": 3,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우+좋아요+연말 소원 댓글, 2026-12-30 발표, 인스타 직접 열람 차단(weak)",
-  "angle": "브랜드 인스타",
-  "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "5864-제미나이"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhRu4jwvLPd/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhRu4jwvLPd",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "ae64fd6d95",
   "title": "원더클럽 12월 출석·룰렛",
   "host": "원더클럽(레저플러스)",
@@ -9035,11 +7558,12 @@
   "conditions": "앱 전용, ID당 1일 1회, 발급일로부터 30일 유효",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
-   "2023-제미나이"
+   "2023-제미나이",
+   "7538-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -9116,12 +7640,13 @@
   "conditions": "공간 이름·역할 작성, 발표 제167호 발간 시",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
    "4832-키링",
-   "5864-피클"
+   "5864-피클",
+   "7538-피클"
   ],
   "safety_grade": "A",
   "safety_checks": {
@@ -9176,6 +7701,48 @@
   ],
   "event_key": "nform:BcGfMbTjzu",
   "unread": "robots",
+  "measured": ""
+ },
+ {
+  "id": "0e386a2ec2",
+  "title": "금감원이야기 독자 퀴즈 이벤트",
+  "host": "금융감독원",
+  "form_type": "기관 페이지",
+  "url": "https://www.fsszine.or.kr/data/26_1112/event.html",
+  "deadline": "2027-02-04T23:59+09:00",
+  "prize": "커피 기프티콘 1만원권 5명",
+  "winners": 5,
+  "login_required": false,
+  "id_verify": false,
+  "data_collected": [
+   "이름",
+   "이메일",
+   "전화번호"
+  ],
+  "minutes": 2,
+  "quiz_answer": null,
+  "conditions": "배송 후 즉시 파기, 자동등록방지 입력",
+  "angle": "퀴즈 정답",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-30",
+  "status": "active",
+  "sources": [
+   "2023-제미나이",
+   "4832-제미나이"
+  ],
+  "safety_grade": "A",
+  "safety_checks": {
+   "official_host": true,
+   "no_id_verify": true,
+   "minimal_data": true,
+   "retention_stated": true,
+   "one_per_person": false
+  },
+  "destination_url": "https://www.fsszine.or.kr/data/26_1112/event.html",
+  "redirect_chain": [],
+  "event_key": "web:fsszine.or.kr/data/26_1112/event.html",
+  "captcha": "image",
+  "surface": "page",
   "measured": ""
  },
  {
@@ -9334,83 +7901,6 @@
   "measured": ""
  },
  {
-  "id": "0b678419ff",
-  "title": "펀키스 12월 펀키스 드로우",
-  "host": "펀키스",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhRdhtfu357/",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "AULA F108 키보드·ATK R1 SE+ 마우스 1명",
-  "winners": 1,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "?"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로워만, 중복 참여 불가",
-  "angle": "브랜드 인스타",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "7538-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhRdhtfu357/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhRdhtfu357",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
-  "id": "a5582121d9",
-  "title": "펀키스 12월 드로우 이벤트",
-  "host": "펀키스",
-  "form_type": "브랜드 페이지",
-  "url": "https://funkeys.co.kr/bbs/board.php?bo_table=notice&wr_id=2846",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "AULA F108 스카이 블랙+ATK R1 SE+ 1명",
-  "winners": 1,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우+해시태그 댓글, 팔로워만, 발표 12-30 DM · 1인 1회",
-  "angle": "브랜드 인스타",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "7538-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://funkeys.co.kr/bbs/board.php?bo_table=notice&wr_id=2846",
-  "redirect_chain": [],
-  "event_key": "web:funkeys.co.kr/bbs/board.php?bo_table=notice&wr_id=2846",
-  "one_per_person": true,
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
   "id": "5274db2938",
   "title": "920회차 다나와 로또(이엠텍)",
   "host": "이엠텍",
@@ -9529,126 +8019,6 @@
   "measured": "read"
  },
  {
-  "id": "d6d7b0b0e0",
-  "title": "SBS 연예대상 최고 인기 프로그램상 사전투표",
-  "host": "SBS",
-  "form_type": "브랜드 페이지",
-  "url": "https://programs.sbs.co.kr/enter/2026entertainment/vote/91230/10000001255",
-  "deadline": "2026-12-29T14:00+09:00",
-  "prize": "경품 표기 없음",
-  "winners": null,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SBS 회원정보(휴대폰)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "ID당 1회, 영상 광고 시청 후 투표 완료 버튼",
-  "angle": "방송사",
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
-  "status": "active",
-  "sources": [
-   "4832-키링"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://m.programs.sbs.co.kr/enter/2026entertainment/vote/91230/10000001255",
-  "redirect_chain": [
-   "https://m.programs.sbs.co.kr/enter/2026entertainment/vote/91230/10000001255"
-  ],
-  "event_key": "web:programs.sbs.co.kr/enter/2026entertainment/vote/91230/10000001255",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "2151b90087",
-  "title": "성주도서관 저학년 독서퀴즈",
-  "host": "경상북도교육청 성주도서관",
-  "form_type": "브랜드 페이지",
-  "url": "https://www.gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "상품 미표기",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "3문항, 초등 저학년(1~3학년), 발표 12-30 · 1인 1회",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-29",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "4832-피클"
-  ],
-  "safety_grade": "A",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": true
-  },
-  "destination_url": "https://www.gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41",
-  "redirect_chain": [],
-  "event_key": "web:gbelib.kr/sjl/module/quizReq/index.do?menu_idx=41",
-  "one_per_person": true,
-  "surface": "page",
-  "measured": ""
- },
- {
-  "id": "3ce9930d17",
-  "title": "건설근로자공제회 겨울철 낱말퀴즈",
-  "host": "건설근로자공제회",
-  "form_type": "기타",
-  "url": "https://blog.naver.com/cwmaphoto/224528163096",
-  "deadline": "2026-12-29T23:59+09:00",
-  "prize": "메가커피 상품권 (인원 미표기)",
-  "winners": null,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호"
-  ],
-  "minutes": 3,
-  "quiz_answer": "가로 방진망·난방기·제동장치·안전대·세로 방한복·손난로·제설제·작업대",
-  "conditions": "낱말 8칸(5문항 초과), 공식 블로그 QR→구글폼, 발표 2026-12-30, 12-23 게시",
-  "angle": "방송·퀴즈 정답",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-28",
-  "status": "active",
-  "sources": [
-   "2023-키링",
-   "7538-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": false,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://blog.naver.com/cwmaphoto/224528163096",
-  "redirect_chain": [],
-  "event_key": "web:blog.naver.com/cwmaphoto/224528163096",
-  "unread": "no entry form found",
-  "measured": ""
- },
- {
   "id": "ab193cc4c3",
   "title": "버킷스토어 12월 앱 출석체크",
   "host": "버킷스토어",
@@ -9665,13 +8035,14 @@
   "conditions": "앱 전용(모바일 웹·PC 참여 제한), 자동 지급, 2027-01-15 소멸",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
    "2023-제미나이",
    "4192",
-   "4192-피클"
+   "4192-피클",
+   "7538-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -9799,7 +8170,7 @@
   "conditions": "빈칸 3곳 낱말 완성 후 응모, 1인 1회",
   "angle": "방송·퀴즈 정답",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -9957,11 +8328,12 @@
   "conditions": "앱 전용, 1일 1회, 30일 후 소멸, 마케팅 수신 동의",
   "angle": "앱 이벤트",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023",
-   "2023-제미나이"
+   "2023-제미나이",
+   "7538-제미나이"
   ],
   "safety_grade": "B",
   "safety_checks": {
@@ -10462,7 +8834,7 @@
   "conditions": "매일 출석, 누적일수별 쿠폰·포인트",
   "angle": "브랜드 앱·웹",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "5864-Muse",
@@ -10891,7 +9263,7 @@
   "conditions": "우수과제 3개 선택 투표, 2027-01 중 문자 개별 통지, 개인정보 미동의 시 추첨 제외",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status": "active",
   "sources": [
    "2023-제미나이",
