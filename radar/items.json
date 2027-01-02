@@ -19,7 +19,7 @@
   "conditions": "팔로우 캡처 구글폼 제출, 받는정보 (weak)",
   "angle": "구글폼",
   "first_seen": "2026-12-20",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클",
@@ -40,43 +40,6 @@
   "login_provider": "instagram",
   "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
- },
- {
-  "id": "f9eab0bfa2",
-  "title": "양극화 완화 정책제안 공모 설문 이벤트",
-  "host": "재정경제부",
-  "form_type": "네이버폼",
-  "url": "https://form.naver.com/response/Gd9NxO7tNxg",
-  "deadline": "2027-01-01T23:59+09:00",
-  "prize": "문화상품권 2만원 200명",
-  "winners": 200,
-  "login_required": false,
-  "id_verify": false,
-  "data_collected": [
-   "네이버 ID",
-   "전화번호"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": null,
-  "angle": "넓게 찾기",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
-  "status": "active",
-  "sources": [
-   "4832-피클-A혼자"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "alias_key": "nform:Gd9NxO7tNxg",
-  "event_key": "nform:Gd9NxO7tNxg",
-  "measured": "4192"
  },
  {
   "id": "090ab75a0d",
@@ -233,45 +196,6 @@
   "measured": ""
  },
  {
-  "id": "33ac1ea24c",
-  "title": "한림대의료원 건강습관 빙고 댓글",
-  "host": "한림대학교의료원",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhFKxzuifkK/",
-  "deadline": "2027-01-01T23:59+09:00",
-  "prize": "메가MGC커피 아이스 아메리카노 50명",
-  "winners": 50,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 계정(댓글)"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "@humc_health 팔로우·빙고 한 줄 완성·번호와 다짐 댓글, 스토리 공유 시 확률↑",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
-  "status": "active",
-  "sources": [
-   "4832-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhFKxzuifkK/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhFKxzuifkK",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "78c6b119f1",
   "title": "부여 고향올래 초성퀴즈",
   "host": "백제문화재단·부여군",
@@ -410,7 +334,7 @@
   "conditions": "유튜브 구독·숏드라마 감상 후 댓글, 발표 2027-01-06",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-24",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -451,7 +375,7 @@
   "conditions": "붙임 hwpx 서식 이메일(stj1999@korea.kr) 제출, 중복 제출 추첨 미가산, 2027-02 초 발표",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-제미나이"
@@ -472,47 +396,6 @@
    "이용한 사람만: 대상 : 국민추천제 누리집 이용자"
   ],
   "unread": "no entry form found",
-  "measured": ""
- },
- {
-  "id": "17a2f6e264",
-  "title": "한림대의료원 겨울 건강주의보 OX 퀴즈",
-  "host": "한림대학교의료원",
-  "form_type": "SNS 댓글",
-  "url": "https://www.youtube.com/post/UgkxmRt5FFhO_TnM80kaXQVMPEs2nD89QLWd",
-  "deadline": "2027-01-01T23:59+09:00",
-  "prize": "메가MGC커피 아이스 아메리카노 50명",
-  "winners": 50,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "이름",
-   "전화번호 (weak)"
-  ],
-  "minutes": 2,
-  "quiz_answer": null,
-  "conditions": "유튜브 구독+커뮤니티 댓글(정답·이유)+네이버폼 제출(네이버 로그인), 발표 종료 후 1주 내, 구독 유지 필수, 정답 X(블로그 정리, 공식 미명시)",
-  "angle": "대학·도서관",
-  "first_seen": "2026-12-25",
-  "last_seen": "2027-01-01",
-  "status": "active",
-  "sources": [
-   "4832-피클",
-   "7538-피클"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": false,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.youtube.com/post/UgkxmRt5FFhO_TnM80kaXQVMPEs2nD89QLWd",
-  "redirect_chain": [],
-  "event_key": "web:youtube.com/post/UgkxmRt5FFhO_TnM80kaXQVMPEs2nD89QLWd",
-  "login_provider": "google",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
   "measured": ""
  },
  {
@@ -735,7 +618,7 @@
   "conditions": "팔로우·유튜브 소개영상 시청·프로필 링크 네이버폼, 재학생·관심자 대상, 발표 2027-01-22",
   "angle": "대학·도서관",
   "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -858,7 +741,7 @@
   "conditions": "간단 질문 답 후 금연서비스 추천, 발표 2027-01-29",
   "angle": "중앙부처·공공기관",
   "first_seen": "2026-12-24",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -923,45 +806,6 @@
   "measured": ""
  },
  {
-  "id": "26c291ad8c",
-  "title": "오스틴리드 2027 버킷리스트 댓글",
-  "host": "오스틴리드",
-  "form_type": "SNS 댓글",
-  "url": "https://www.instagram.com/p/DhSMLlqBhTi/",
-  "deadline": "2027-01-01T23:59+09:00",
-  "prize": "스타벅스 제품교환권 10명",
-  "winners": 10,
-  "login_required": true,
-  "id_verify": false,
-  "data_collected": [
-   "SNS 아이디"
-  ],
-  "minutes": 1,
-  "quiz_answer": null,
-  "conditions": "팔로우·좋아요·버킷리스트 댓글, 발표 2027-01-04 (weak)",
-  "angle": "브랜드 인스타",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-30",
-  "status": "active",
-  "sources": [
-   "5864-제미나이"
-  ],
-  "safety_grade": "B",
-  "safety_checks": {
-   "official_host": true,
-   "no_id_verify": true,
-   "minimal_data": true,
-   "retention_stated": false,
-   "one_per_person": false
-  },
-  "destination_url": "https://www.instagram.com/p/DhSMLlqBhTi/",
-  "redirect_chain": [],
-  "event_key": "web:instagram.com/p/DhSMLlqBhTi",
-  "login_provider": "instagram",
-  "note": "SNS post: caption/conditions not readable without login (unverified)",
-  "measured": ""
- },
- {
   "id": "c43a195ab1",
   "title": "(weak) 강진 새해 응원 댓글",
   "host": "강진군",
@@ -980,7 +824,7 @@
   "conditions": "(weak) 구독+10자 이상 응원댓글+네이버폼, 폼 항목·일부 인원 미확인",
   "angle": "시청·군청 SNS 지방",
   "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-Muse",
@@ -1058,7 +902,7 @@
   "conditions": "입학본부 팔로우·퀴즈 정답 댓글 캡처·네이버폼 제출, 발표 2027-01-06",
   "angle": "대학·도서관",
   "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -1097,7 +941,7 @@
   "conditions": "@yuhan_univ 팔로우·좋아요·정답 댓글, 발표 2027-01-04, 중복 계정 당첨 취소",
   "angle": "대학·도서관",
   "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -1173,7 +1017,7 @@
   "conditions": "팔로우·좋아요·OX 정답 댓글, 발표 2027-01-11",
   "angle": "대학·도서관",
   "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -1213,7 +1057,7 @@
   "conditions": "재학생·교직원·휴학생·졸업생 대상, 팔로우·구글폼 단어 제출·'참여 완료' 댓글, 발표 인스타 스토리",
   "angle": "대학·도서관",
   "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -1252,7 +1096,7 @@
   "conditions": "황금마스크 테스트 결과를 시청자게시판에 게시, 발표 2027-02-17 개별통보",
   "angle": "방송사",
   "first_seen": "2026-12-24",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -1333,7 +1177,7 @@
   "conditions": "@namhaeuni 팔로우·유튜브 구독·정답 댓글 캡처·네이버폼 제출, 발표 2027-01-05",
   "angle": "대학·도서관",
   "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "4832-피클"
@@ -1451,7 +1295,7 @@
   "conditions": "누구나 무료, 세 사건 연도순 배열 1문항",
   "angle": "문화재단·축제",
   "first_seen": "2026-12-28",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -1496,7 +1340,7 @@
   "conditions": "공간 이름·역할 작성, 발표 제167호 발간 시",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-22",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -1515,7 +1359,7 @@
   "destination_url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
   "redirect_chain": [],
   "event_key": "web:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
-  "unread": "robots",
+  "unread": "no entry form found",
   "measured": ""
  },
  {
@@ -1537,7 +1381,7 @@
   "conditions": "폼URL: form.naver.com/response/BcGfMbTjzu, @jb_sci 팔로우·좋아요·댓글, 2027-01-26 발표",
   "angle": "네이버폼",
   "first_seen": "2026-12-26",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-키링",
@@ -1580,7 +1424,7 @@
   "conditions": "배송 후 즉시 파기, 자동등록방지 입력",
   "angle": "퀴즈 정답",
   "first_seen": "2026-12-24",
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "status": "active",
   "sources": [
    "2023-제미나이",
